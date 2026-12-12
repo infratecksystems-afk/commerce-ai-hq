@@ -31,3 +31,7 @@ Not yet tested live: Wikimedia API, competitor sites, Shopify store, Anthropic A
 2026-12-12 (fifth research pass): `python -m pytest -q tests` -> **26 passed**. Import of `research/2026-12-12-fifth-pass.json` on a scratch DB -> 4 candidates, 0 errors; finance: shower head $44.99 at $40.10 CAC `not_viable` (-$17.13), shower kit $64.99 at $34.55 CAC `not_viable` (-$9.84), shower head $39.99 no ads `viable` (+$18.51), Fulton insole no ads `marginal` (+$7.87); decision: reject, reject, research_more (31), research_more (30).
 ## 2026-12-12 Daily shift setup
 - `python -m pytest -q tests`: 26 passed (docs-only change). Scheduled runs themselves: not yet run (awaiting owner switch-on).
+2026-12-12 (store build): `python -m pytest -q tests` -> **26 passed** (no Python code changed). Store checks done live
+through the Shopify connector: products, pages, menus and US shipping rate read back after each write; theme
+homepage and product page screenshotted at desktop and mobile before commit. Not tested: checkout (no payments yet),
+storefront in English (store language is still French).
