@@ -7,3 +7,4 @@
 - 2026-12-12 **Shopify auth = Dev Dashboard app + client credentials grant**, Admin GraphQL `2026-10`. Legacy custom apps can no longer be created.
 - 2026-12-12 **Owner priority: money soon.** Breadth of agents is paused after the foundation; validation and a first store come first.
 - 2026-12-12 **Scoring weights** are the brief's initial hypotheses; to be recalibrated against real test outcomes.
+- 2026-12-12 **Daily shift instead of an always-on host for now.** Two scheduled Claude runs a day (no extra hosting cost) until there are orders to watch; then a ~EUR 4.5/month VPS, with owner approval.

@@ -29,3 +29,5 @@ Not yet tested live: Wikimedia API, competitor sites, Shopify store, Anthropic A
 2026-12-12 (fourth research pass): `python -m pytest -q tests` -> **26 passed**. Import of `research/2026-12-12-fourth-pass.json` on a scratch DB -> 2 candidates, 0 errors; finance agent: cushion at $59.99 `not_viable` (expected -$2.17/order at $38.99 CAC, break-even CAC $36.82), at $44.99 `not_viable` (-$15.53); decision agent: both `reject` (26/100, confidence 0.37). Market-intel scan in the same worker run failed: wikimedia.org blocked.
 
 2026-12-12 (fifth research pass): `python -m pytest -q tests` -> **26 passed**. Import of `research/2026-12-12-fifth-pass.json` on a scratch DB -> 4 candidates, 0 errors; finance: shower head $44.99 at $40.10 CAC `not_viable` (-$17.13), shower kit $64.99 at $34.55 CAC `not_viable` (-$9.84), shower head $39.99 no ads `viable` (+$18.51), Fulton insole no ads `marginal` (+$7.87); decision: reject, reject, research_more (31), research_more (30).
+## 2026-12-12 Daily shift setup
+- `python -m pytest -q tests`: 26 passed (docs-only change). Scheduled runs themselves: not yet run (awaiting owner switch-on).

@@ -14,6 +14,7 @@
 | Simulated Shopify store | simulated, working |
 | Command Center dashboard + API | completed and verified locally |
 | Worker loop | verified locally (`worker --once`); not deployed |
+| Daily shift (scheduled morning + evening runs) | implemented-untested: created, awaiting owner switch-on |
 | Telegram, cloud deployment, Phase 5 agents | planned |
 | Product research, second pass ($45-90 band) | partial: 3 candidates with sourced retail prices; supplier + US shipping quotes blocked (aliexpress/alibaba/cjdropshipping not reachable from the Default environment) |
 | Product research, third pass (supplier quotes) | partial: AliExpress listing-level quotes (unverified) for the seat cushion + lumbar set ($15.33, free shipping, from 7 days) and a hanging double-decker cat bed ($18.99); arched pillow has none. Finance: break-even CAC $36.82 (cushion), $28.71 (perch). All `research_more`: item pages, CJ and Wikimedia blocked; CAC unknown |
