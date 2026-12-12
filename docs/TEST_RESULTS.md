@@ -1,5 +1,11 @@
 # Test results
 
+2026-12-12 (supplier confirmation): `python -m pytest -q tests` -> **61 passed** (pricing-guard test moved to the verified supplier costs:
+KW-HEAD-1 +$21.73; new test keeps the estimated-cost flag covered).
+Live this session: AliExpress item pages read in the owner's Chrome (ship to Abingdon, Virginia); CJdropshipping search stopped at a
+human-verification page (not bypassed). Shopify connector: productUpdate x2 and productOptionUpdate x1 on wnejeq-hg, userErrors empty,
+variants read back ("Shower filter" $39.99, "Starter set (filter + 2 extra cartridges)" $64.99).
+
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
 transport, order monitor, support classification/drafts, launch checklist, Telegram owner-only/once, API endpoints, Wikimedia 429 handling).

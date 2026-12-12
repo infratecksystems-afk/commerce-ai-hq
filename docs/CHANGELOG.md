@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (2026-12-12) Supplier confirmed
+- Supplier read on its own page (owner's Chrome, ship to Virginia): AliExpress 3256809230136700, Bathware Specialty Store (Choice). 20-stage inline shower filter $11.89 and refill cartridge $5.79 (sale to Dec 13; list $25.15 / $12.25), free shipping, Dec 21-28. Record: `research/2026-12-12-supplier-confirmation.md`.
+- `store/costs.json`: costs now `verified` from the supplier page (sale price, est. 6% tax), replacing search-snippet estimates.
+- Shopify (live): products renamed and rewritten to match the listing: "Kindwater Shower Filter" (variants "Shower filter", "Starter set (filter + 2 extra cartridges)"), refill copy updated. Prices unchanged; still 0 stock and tagged verify-before-launch. Supplier photos not used (copied-brand images).
+- Tests: pricing-guard test follows the verified costs; new test keeps the estimated-cost flag covered.
+
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
 - Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.

@@ -6,6 +6,7 @@ Status: **partial**. Storefront built in Shopify (theme committed, not yet publi
 | Decision | Choice | Why |
 |---|---|---|
 | Product direction | Vitamin C filtered shower head + refill cartridge, no paid ads | Only `viable` candidate in research pass 5 (`research/2026-12-12-fifth-pass-verdict.md`, PR 8) |
+| Supplier and product form (2026-12-12 18:15 UTC) | Inline 20-stage shower filter (fits the customer's own shower head) + refill cartridge from AliExpress 3256809230136700 | Only listing with matching refills and margins over the floor; handheld vitamin C heads failed the floor at repeatable prices (`research/2026-12-12-supplier-confirmation.md`) |
 | Brand name | **Kindwater** | Web search 2026-12-12 found no shower/bath brand using it ("Tidewell" collides with a Florida hospice; "Rinsewell" is a registered LLC in the same class). Not a USPTO check: do one before buying a domain or packaging. |
 | Look | Warm cream `#F6F1E9`, deep green `#1F2A26`, sage `#7C8F7A`; Fraunces headings, Karla body | Category leaders (Jolie, Canopy) use calm, warm-neutral, editorial layouts; ours is original in name, copy, palette and art |
 | Prices | Head $39.99; Starter set (head + 2 cartridges) $64.99; Refill $22.99; 2 refills $31.99 (raised from $16.99 / $29.99 on 2026-12-12 17:35 UTC to clear the margin floor, owner approved; see DECISIONS.md) | Research: AquaBliss head $36.99 / cartridge $17.99 (Walmart). Unit costs still estimates (head ~$12.82, cartridge ~$7.54, AliExpress snippets, unverified). |

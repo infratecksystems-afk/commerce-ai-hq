@@ -1,9 +1,9 @@
 {
-  "_note": "Per-SKU cost basis for the pricing guard. All figures are ESTIMATES from AliExpress search snippets (research pass 5, PR 8); none is a verified supplier quote. Replace with a verified quote once the sample is ordered.",
+  "_note": "Per-SKU cost basis for the pricing guard. 2026-12-12 18:15 UTC: read on the supplier's own page (AliExpress item 3256809230136700, Bathware Specialty Store, ship to Virginia, free shipping). Costs are the current SALE prices (Choice limited deal, ends 2026-12-13 23:59 EST); list prices are in each note. shipping_cost carries an estimated 6% US sales tax on the supplier order (shipping itself is free). Not yet checked in hand: sample pending. See research/2026-12-12-supplier-confirmation.md.",
   "costs": [
-    {"sku": "KW-HEAD-1",   "unit_cost": 12.82, "shipping_cost": 3.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/w/wholesale-vitamin-c-shower-filter.html", "note": "head from $12.82 (snippet); $3 shipping is an assumption"},
-    {"sku": "KW-SET-3",    "unit_cost": 27.90, "shipping_cost": 4.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256812634571650.html", "note": "$12.82 head + 2 x $7.54 cartridges (snippets); $4 shipping is an assumption"},
-    {"sku": "KW-REFILL-1", "unit_cost": 7.54,  "shipping_cost": 3.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256812634571650.html", "note": "cartridge $7.54 (snippet); $3 shipping is an assumption"},
-    {"sku": "KW-REFILL-2", "unit_cost": 15.08, "shipping_cost": 3.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256812634571650.html", "note": "2 x $7.54 (snippet); $3 shipping is an assumption"}
+    {"sku": "KW-HEAD-1",   "unit_cost": 11.89, "shipping_cost": 0.71, "basis": "verified", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "variant '20 Stages Water Filt' sale $11.89 (list $25.15) until Dec 13; free shipping to VA; 0.71 = est. 6% sales tax"},
+    {"sku": "KW-SET-3",    "unit_cost": 23.47, "shipping_cost": 1.41, "basis": "verified", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "housing $11.89 + 2 x cartridge '20 Stages Filter' $5.79 (list $49.65 total); free shipping; 1.41 = est. tax"},
+    {"sku": "KW-REFILL-1", "unit_cost": 5.79,  "shipping_cost": 0.35, "basis": "verified", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "variant '20 Stages Filter' sale $5.79 (list $12.25); free shipping; 0.35 = est. tax"},
+    {"sku": "KW-REFILL-2", "unit_cost": 11.58, "shipping_cost": 0.69, "basis": "verified", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "2 x '20 Stages Filter' $5.79 (list $24.50); free shipping; 0.69 = est. tax"}
   ]
 }

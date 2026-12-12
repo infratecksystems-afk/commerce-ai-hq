@@ -72,10 +72,10 @@ def test_pricing_guard_uses_costs_and_owner_floor(conn):
     assert r["status"] == "done", r["error"]
     rows = {s["sku"]: s for s in json.loads(r["result"])["skus"]}
     assert set(rows) == {"KW-HEAD-1", "KW-SET-3", "KW-REFILL-1", "KW-REFILL-2"}
-    # head: 39.99 - 15.82 landed - (1.16+0.30) fees - 1 packing - 3.20 refund reserve = 18.51 (matches research pass 5)
-    assert rows["KW-HEAD-1"]["contribution"] == pytest.approx(18.51, abs=0.01) and rows["KW-HEAD-1"]["status"] == "ok"
-    # every cost is an estimate -> flagged
-    assert conn.execute("SELECT COUNT(*) FROM ops_findings WHERE kind='estimated_cost' AND status='open'").fetchone()[0] == 4
+    # head: 39.99 - 12.60 landed (supplier page 2026-12-12 + est. tax) - (1.16+0.30) fees - 1 packing - 3.20 refund reserve = 21.73
+    assert rows["KW-HEAD-1"]["contribution"] == pytest.approx(21.73, abs=0.01) and rows["KW-HEAD-1"]["status"] == "ok"
+    # costs read on the supplier page are 'verified' -> no estimated-cost findings
+    assert conn.execute("SELECT COUNT(*) FROM ops_findings WHERE kind='estimated_cost' AND status='open'").fetchone()[0] == 0
     # with a paid-ads cost of $35/order the head falls below the floor and a safe price is suggested
     r2 = run(conn, "pricing", "check_prices", {"ad_cost_per_order": 35})
     head = {s["sku"]: s for s in json.loads(r2["result"])["skus"]}["KW-HEAD-1"]
@@ -311,3 +311,16 @@ def test_scan_stops_on_rate_limit_and_skips_fresh_topics(conn, monkeypatch):
     calls.clear()
     run(conn, "market_intel", "scan_demand", {"spacing_s": 0, "limit": 8})
     assert len(fresh) == 2 and not set(calls) & set(fresh)        # fresh topics are not fetched again this month
+
+
+def test_pricing_guard_flags_estimated_costs(conn, tmp_path):
+    store_state.import_capture(conn, str(CAPTURE))
+    data = json.loads(COSTS.read_text())
+    for c in data["costs"]:
+        c["basis"] = "estimate"
+    f = tmp_path / "est.json"
+    f.write_text(json.dumps(data))
+    store_state.load_costs(conn, str(f))
+    r = run(conn, "pricing", "check_prices")
+    assert r["status"] == "done", r["error"]
+    assert conn.execute("SELECT COUNT(*) FROM ops_findings WHERE kind='estimated_cost' AND status='open'").fetchone()[0] == 4
