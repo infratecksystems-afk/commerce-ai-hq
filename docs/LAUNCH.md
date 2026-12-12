@@ -34,3 +34,8 @@ Thread size (listing says universal 1/2 inch, not confirmed), box contents, mate
 
 ## Applied 19:01 UTC
 Filter $39.99 (unchanged), starter set $69.99, 1 refill $24.99, 2 refills $38.99. Read back from Shopify after the write.
+
+## Storefront still said "Sold out" after the admin change (fixed 19:10 UTC)
+Cause: the US market had no web presence attached and its free shipping rate had no ship-from location, so the storefront treated every variant as unavailable (`/products/*.js` "available": false, cart/add.js 422 "sold out").
+Fix (`marketUpdate`): web presence 53217853594 added to market 66410479770; location 91806433434 added as origin on rate group 410555744410. Inventory tracking also switched off on all 4 items (dropship).
+Verified from the owner's Chrome by another thread: all 4 variants "available": true, cart/add.js 200, shipping_rates.json for a VA 24210 address = "Free standard shipping" $0.00. Payment page itself not exercised; Shopify Payments "Accepting payments" confirmed from the owner's screenshot.
