@@ -2,9 +2,9 @@
 
 | Blocker | Needs | Owner action |
 |---|---|---|
-| Real Shopify store access | Dev store + Dev Dashboard app installed; `SHOPIFY_CLIENT_ID`, `SHOPIFY_CLIENT_SECRET`, `SHOPIFY_SHOP` in the `commerce-ai-hq` environment | in progress |
-| Store host on network allowlist | the store's `*.myshopify.com` address | reply with the address |
-| Live demand data in this build session | `wikimedia.org` allowed (done in `commerce-ai-hq` env); needs a session on that environment | none |
+| Real Shopify store access | all three variables in `commerce-ai-hq` env | done 2026-12-12, live check passed |
+| Store host on network allowlist | `wnejeq-hg.myshopify.com` | done 2026-12-12 |
+| Live demand data in this build session | `wikimedia.org` was dropped from the `commerce-ai-hq` allowlist on 2026-12-12 | owner re-adds it |
 | Selling for real | paid Shopify plan, payment setup, legal checklist, launch approval | later, with cost |
 | 24/7 worker | hosting choice and approval if paid | later |
 | Supplier API | supplier account (e.g. CJdropshipping) | later |
