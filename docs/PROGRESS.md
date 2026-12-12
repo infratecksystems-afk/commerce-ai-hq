@@ -32,3 +32,6 @@
 | Kindwater storefront (Shopify) | partial: theme committed not published, products held at 0 stock, policies drafted; see docs/STORE_BUILD.md |
 | AI selling skills (`.claude/skills/`: listing, launch readiness, ad creative, support reply) + tooling register (docs/AI_TOOLING.md) | implemented-untested: skill files tested for format/guardrails; not yet run on the live store (Shopify connector needs reconnect) |
 | GitHub marketing skills (14 from coreyhaines31/marketingskills, frontend-design from anthropics/skills), Markdown-only, pinned; shared context `.claude/product-marketing.md` | implemented-untested: format/licence/no-executables tests pass; not yet used on a live page |
+
+## 2026-12-12 free sales channels
+- Free channels pass: Shop app verified; Google & YouTube installed (partial, needs owner Google sign-in); Microsoft Channel blocked (market-driven shipping); 3 new guides published; free-traffic kit written. See docs/marketing/FREE_CHANNELS.md.

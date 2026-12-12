@@ -38,3 +38,6 @@
 
 ## 2026-12-12 Daily shift
 - Added two scheduled tasks (morning shift 7:47 AM ET, evening check 6:13 PM ET) and their playbook (`docs/DAILY_SHIFT.md`, `docs/SHIFT_PLAYBOOK.md`); shift log in project files. Implemented-untested: waiting for owner approval to switch on.
+
+## 2026-12-12 free sales channels
+- Added docs/marketing/FREE_CHANNELS.md and FREE_TRAFFIC_KIT.md.
