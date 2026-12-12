@@ -9,16 +9,16 @@ Written for the owner. Every line uses the project's status words:
 | What | Status | Evidence |
 |---|---|---|
 | Store "Ma boutique" (to be renamed Kindwater), Basic plan | verified | read-only store query 2026-12-12 17:20 UTC (`store/snapshots/2026-12-12T1720Z.json`) |
-| Products: shower head ($39.99 / set $64.99), refill ($16.99 / 2-pack $29.99) | verified | same snapshot: 2 products, 4 variants, 0 photos, stock 0, tagged `verify-before-launch` |
+| Products: shower head ($39.99 / set $64.99), refill ($22.99 / 2-pack $31.99 since 17:35 UTC) | verified | same snapshot: 2 products, 4 variants, 0 photos, stock 0, tagged `verify-before-launch` |
 | Orders and revenue | verified: **0 orders, $0** | same snapshot. The store cannot take orders yet (by design) |
 | Theme, pages, free US shipping | verified by the store-build thread | `docs/STORE_BUILD.md` |
 | Policies | **todo**: only a privacy policy exists and it is in French | same snapshot |
 | Payments | unknown to the system: owner-only setting | launch checklist |
 
-**The pricing guard found a real problem:** at the estimated supplier cost plus $3 shipping per order, the single refill
-($16.99) leaves about **$3.30** profit and the 2-pack ($29.99) about **$7.34**, both under your own floor ($8 and 15%).
-The shower head ($18.51 per order) and starter set ($24.71) clear it. Fix options, for the store thread and you:
-raise the single refill to about $22.54 / 2-pack to about $31.08, or sell refills only as a 2-pack or with the head.
+**The pricing guard found a real problem, now fixed:** at the estimated supplier cost plus $3 shipping per order, the single
+refill ($16.99) left about $3.30 profit and the 2-pack ($29.99) about $7.34, both under your own floor ($8 and 15%).
+With your approval they were raised to **$22.99 and $31.99** (17:35 UTC): $8.64 and $9.12 per order; the 2-pack is $16 per
+cartridge, in line with competitors (sources in DECISIONS.md). Store name now reads "Kindwater".
 Costs are still estimates from supplier search listings; the ~$20 sample order would confirm them.
 
 ## 2. What the system can do now
@@ -50,8 +50,8 @@ these as "planned" with no numbers.
 |---|---|---|---|
 | 1 | Merge the combined pull request so main has everything | owner taps approve (auto mode blocks me from merging) | $0 |
 | 2 | Order a sample of the shower head + cartridge to confirm facts, photos and real cost | owner approves | ~$20 (estimate) |
-| 3 | Rename store to Kindwater, switch language to English, paste the four policy texts from `store/policies/` | owner (admin-only settings) | $0 |
-| 4 | Fix refill prices per the pricing guard, add photos from the sample, remove `verify-before-launch` | build/store thread, then owner approves price changes | $0 |
+| 3 | Switch language to English, paste the four policy texts from `store/policies/` (store rename to Kindwater: done) | owner (admin-only settings) | $0 |
+| 4 | Add photos from the sample, remove `verify-before-launch` (refill prices: fixed 17:35 UTC) | build/store thread | $0 |
 | 5 | Pick the supplier route (AliExpress order per sale, or CJdropshipping account) and set stock/overselling | system prepares, owner approves | per order |
 | 6 | Turn on payments (bank details) | owner only | Shopify Basic card rate 2.9% + 30¢ per online sale ([Shopify pricing](https://www.shopify.com/pricing)) |
 | 7 | Remove the store password and authorise launch in the Command Center | owner | $0 |
