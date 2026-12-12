@@ -29,6 +29,10 @@ SCHEDULE = [
     ("catalog_sync", "shopify", "sync_catalog", 60),
     ("capability_check", "shopify", "capability_check", 1440),
     ("executive_report", "master", "executive_report", 1440),
+    ("store_sync", "shopify", "sync_store", 60),
+    ("catalog_audit", "product_manager", "audit_catalog", 360),
+    ("price_check", "pricing", "check_prices", 360),
+    ("order_scan", "orders", "scan_orders", 30),
 ]
 
 CAPABILITIES = [
@@ -46,7 +50,9 @@ CAPABILITIES = [
     ("shopify_admin_graphql", "archive_product", "tested", "Live on wnejeq-hg 2026-12-12 (scripts/shopify_live_check.py --draft-test)."),
     ("shopify_simulated", "read/create_draft/archive", "simulated", "Local simulated store; every row labelled SIMULATED."),
     ("cj_dropshipping", "supplier_api", "blocked", "Account + API key needed; not evaluated yet."),
-    ("telegram", "command_center", "blocked", "Bot token needed (Phase 6)."),
+    ("telegram", "command_center", "implemented_untested", "Bot code + tests done (commerce_hq/telegram.py). Needs TELEGRAM_BOT_TOKEN and TELEGRAM_OWNER_CHAT_ID in the environment, and api.telegram.org on the network allowlist."),
+    ("shopify_admin_graphql", "store_state_read", "implemented_untested", "Query validated against the live schema via the Shopify connector 2026-12-12; the Python client path is not run live from a build session (store host not allowed there)."),
+    ("shopify_admin_graphql", "variant_price_update", "implemented_untested", "Approval-gated; only tested with a mock transport."),
     ("anthropic", "ai_gateway", "implemented_untested", "AI disabled by policy; needs ANTHROPIC_API_KEY in the worker."),
 ]
 

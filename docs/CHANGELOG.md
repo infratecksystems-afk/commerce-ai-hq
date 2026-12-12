@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.0 (2026-12-12) Main plan: store operations slice
+- Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
+- Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.
+- Shopify: `STORE_QUERY` (validated on the live store), `store_state()`, `set_variant_price()` (approval-gated); plan field moved to `publicDisplayName` (displayName is deprecated).
+- New agents: Product Management (12), Pricing Guard (13), Order & Fulfilment Monitor (14), Customer Support Drafts (15). Shopify agent gains `sync_store`.
+- Launch readiness checklist (`launch.py`), owner confirmations (owner-only setting), API `/api/store`, `/api/operations`, `/api/launch`, `/api/launch/confirm`.
+- Dashboard: Launch Checklist, Live Store, Store Operations pages; approve/reject buttons; overview from real store data.
+- Telegram command center (`telegram.py`, `python -m commerce_hq telegram`).
+- CLI: `import-store`, `load-costs`, `launch`, `telegram`. `scripts/shift_cycle.py` for scheduled shifts.
+- Real data: `store/snapshots/2026-12-12T1720Z.json` (read-only capture), `store/costs.json` (estimates with sources).
+- Wikimedia: 429 retry with Retry-After and 1.5 s spacing between topics (first live run was rate-limited).
+- Tests never use live credentials (`tests/conftest.py`).
+- `docs/MAIN_PLAN.md`: status of everything, path to first sale, cloud plan with prices.
+
 ## Unreleased (2026-12-12)
 - Research fifth pass (`research/2026-12-12-fifth-pass.json`, verdict in `research/2026-12-12-fifth-pass-verdict.md`): shower filter (ads and no-ads), shower kit via Google Shopping, Fulton insole via Shopify Collective. Verdict: nothing survives paid ads; recommend a no-ad-spend shower filter test plus a free Collective margin check.
 - Research fourth pass (`research/2026-12-12-fourth-pass.json`, verdict in `research/2026-12-12-fourth-pass-verdict.md`): cushion set re-checked; adds benchmark ad cost per order ($38.99), market price band, Alibaba wholesale alternative, and test-cost list. Verdict: not yet (finance `not_viable` at $59.99 and $44.99).

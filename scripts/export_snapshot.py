@@ -17,7 +17,8 @@ def main(out):
                      ("/api/opportunities", api.opportunities), ("/api/competitors", api.competitors),
                      ("/api/decisions", api.decisions), ("/api/activity", api.activity), ("/api/health", api.health),
                      ("/api/integrations", api.integrations), ("/api/shopify", api.shopify_view),
-                     ("/api/finance", api.finance_view), ("/api/settings", api.settings)]:
+                     ("/api/finance", api.finance_view), ("/api/settings", api.settings),
+                     ("/api/store", api.store_view), ("/api/operations", api.operations_view), ("/api/launch", api.launch_view)]:
         snap[path] = fn() if path != "/api/activity" else fn(200)
     for o in snap["/api/opportunities"]:
         snap[f"/api/opportunities/{o['id']}"] = api.opportunity(o["id"])

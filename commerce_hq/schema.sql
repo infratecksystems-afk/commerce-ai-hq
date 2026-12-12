@@ -322,3 +322,104 @@ CREATE TABLE IF NOT EXISTS worker_heartbeats (
     tasks_run INTEGER NOT NULL DEFAULT 0,
     status TEXT NOT NULL
 );
+
+-- ---- Store operations (schema v2) ---------------------------------------------------------
+-- Real store state, captured by the Shopify agent (Admin API) or imported from a connector capture.
+-- `source` says how each snapshot was obtained. No customer personal data is stored here.
+CREATE TABLE IF NOT EXISTS store_snapshots (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    store TEXT NOT NULL,
+    fetched_at TEXT NOT NULL,
+    source TEXT NOT NULL,           -- admin_api | shopify_connector | test_fixture
+    shop TEXT NOT NULL,             -- JSON: name, plan, currency, timezone
+    policies TEXT NOT NULL DEFAULT '[]',  -- JSON: [{type, language}] when known
+    products_count INTEGER,
+    orders_count INTEGER,
+    simulated INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS store_products (
+    store TEXT NOT NULL,
+    gid TEXT NOT NULL,
+    snapshot_id INTEGER NOT NULL REFERENCES store_snapshots(id),
+    title TEXT NOT NULL,
+    handle TEXT,
+    status TEXT NOT NULL,
+    tags TEXT NOT NULL DEFAULT '[]',
+    total_inventory INTEGER,
+    tracks_inventory INTEGER,
+    media_count INTEGER,
+    description_chars INTEGER,
+    variants TEXT NOT NULL DEFAULT '[]',   -- JSON list: id, title, price, sku, inventoryPolicy, inventoryQuantity
+    updated_at TEXT,
+    simulated INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (store, gid)
+);
+
+-- Orders without customer details (name, email, address are never copied here).
+CREATE TABLE IF NOT EXISTS store_orders (
+    store TEXT NOT NULL,
+    gid TEXT NOT NULL,
+    name TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    financial_status TEXT,
+    fulfillment_status TEXT,
+    total REAL,
+    currency TEXT,
+    synced_at TEXT NOT NULL,
+    simulated INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (store, gid)
+);
+
+-- Cost basis per SKU for the pricing guard. basis: verified | estimate.
+CREATE TABLE IF NOT EXISTS product_costs (
+    sku TEXT PRIMARY KEY,
+    unit_cost REAL NOT NULL,
+    shipping_cost REAL NOT NULL,
+    basis TEXT NOT NULL,
+    source_url TEXT,
+    note TEXT,
+    updated_at TEXT NOT NULL
+);
+
+-- Findings raised by operations agents. One open row per (agent, kind, subject); resolved when the issue is gone.
+CREATE TABLE IF NOT EXISTS ops_findings (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    agent_id TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    subject TEXT NOT NULL,
+    severity TEXT NOT NULL,         -- info | low | medium | high | critical
+    detail TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'open',   -- open | resolved
+    first_seen TEXT NOT NULL,
+    last_seen TEXT NOT NULL,
+    resolved_at TEXT,
+    simulated INTEGER NOT NULL DEFAULT 0,
+    UNIQUE(agent_id, kind, subject)
+);
+
+-- Customer support reply drafts. Never sent by an agent: sending is an approval-gated external_message.
+CREATE TABLE IF NOT EXISTS support_drafts (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    created_at TEXT NOT NULL,
+    channel TEXT NOT NULL,
+    customer_ref TEXT,
+    message TEXT NOT NULL,
+    intent TEXT NOT NULL,
+    order_name TEXT,
+    draft TEXT NOT NULL,
+    needs_human INTEGER NOT NULL DEFAULT 0,
+    status TEXT NOT NULL DEFAULT 'draft',  -- draft | approved | sent | discarded
+    approval_id INTEGER REFERENCES approvals(id),
+    agent_id TEXT NOT NULL,
+    simulated INTEGER NOT NULL DEFAULT 0
+);
+
+-- Telegram updates already handled (so a command is never executed twice).
+CREATE TABLE IF NOT EXISTS telegram_updates (
+    update_id INTEGER PRIMARY KEY,
+    chat_id TEXT NOT NULL,
+    text TEXT,
+    handled_at TEXT NOT NULL,
+    reply TEXT
+);

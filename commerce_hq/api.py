@@ -16,12 +16,12 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import ai_gateway, db, policy, taskqueue
+from . import ai_gateway, db, launch, policy, store_state, taskqueue
 from .agents import PLANNED, REGISTRY
 from .agents.master import build_report, health_snapshot
 
 DASH = Path(__file__).with_name("dashboard")
-app = FastAPI(title="Commerce AI HQ", version="0.1.0")
+app = FastAPI(title="Commerce AI HQ", version="0.2.0")
 app.mount("/static", StaticFiles(directory=DASH), name="static")
 _conn = None
 
@@ -54,11 +54,19 @@ def index():
 def overview():
     c = conn()
     h = health_snapshot(c)
+    snap, m = store_state.latest(c), store_state.money(c)
+    lr = launch.checklist(c)
     return {
         "mode": h["mode"], "emergency_stop": h["emergency_stop"], "health": h["status"], "alerts": h["alerts"],
-        "revenue_actual": 0.0, "net_profit_actual": 0.0, "orders_today": 0,
-        "money_note": "No live store yet: revenue, profit and orders are real zeros, not simulated.",
-        "active_products": 0,
+        "revenue_actual": m["revenue"], "orders_total": m["orders_total"], "orders_today": m["orders_today"],
+        "money_note": (f"From the live store, read {snap['fetched_at']} ({snap['source']}). The store cannot take orders yet, so these are real zeros."
+                       if snap and not m["orders_total"] else
+                       f"From the live store, read {snap['fetched_at']} ({snap['source']})." if snap else "Store not read yet."),
+        "store": {"name": snap["shop"].get("name"), "domain": snap["store"], "plan": (snap["shop"].get("plan") or {}).get("publicDisplayName"),
+                  "fetched_at": snap["fetched_at"], "age_hours": snap["age_hours"], "source": snap["source"]} if snap else None,
+        "active_products": c.execute("SELECT COUNT(*) FROM store_products WHERE status='ACTIVE' AND simulated=0").fetchone()[0],
+        "launch": {"ready": lr["ready"], "counts": lr["counts"]},
+        "open_findings": {r["severity"]: r["n"] for r in db.rows(c, "SELECT severity, COUNT(*) n FROM ops_findings WHERE status='open' GROUP BY severity")},
         "opportunities": c.execute("SELECT COUNT(*) FROM opportunities WHERE simulated=0").fetchone()[0],
         "suppliers_quoted": c.execute("SELECT COUNT(DISTINCT supplier) FROM supplier_quotes").fetchone()[0],
         "ai_spend": ai_gateway.spend(c),
@@ -173,17 +181,46 @@ def integrations():
 @app.get("/api/shopify")
 def shopify_view():
     c = conn()
-    return {"stores": [{"name": "Simulated store", "type": "simulated", "status": "active (SIMULATED)"}],
+    snap = store_state.latest(c)
+    real = [{"name": f"{snap['shop'].get('name')} ({snap['store']})", "type": "live", "status": f"connected, read {snap['fetched_at']} via {snap['source']}"}] if snap else []
+    return {"stores": real + [{"name": "Simulated store", "type": "simulated", "status": "active (SIMULATED)"}],
             "products": db.rows(c, "SELECT gid, title, status, price, opportunity_id, updated_at FROM sim_products ORDER BY id DESC"),
             "changes": db.rows(c, "SELECT * FROM catalog_changes ORDER BY id DESC LIMIT 50"),
             "capabilities": db.rows(c, "SELECT * FROM integrations WHERE integration LIKE 'shopify%'")}
 
 
+@app.get("/api/store")
+def store_view():
+    c = conn()
+    snap = store_state.latest(c)
+    return {"snapshot": snap, "products": store_state.products(c, snap["store"]) if snap else [],
+            "orders": store_state.orders(c, snap["store"]) if snap else [], "money": store_state.money(c),
+            "costs": db.rows(c, "SELECT * FROM product_costs ORDER BY sku")}
+
+
+@app.get("/api/operations")
+def operations_view():
+    c = conn()
+    return {"findings": db.rows(c, "SELECT * FROM ops_findings WHERE status='open' ORDER BY CASE severity WHEN 'critical' THEN 0 "
+                                   "WHEN 'high' THEN 1 WHEN 'medium' THEN 2 WHEN 'low' THEN 3 ELSE 4 END, agent_id, subject"),
+            "resolved": db.rows(c, "SELECT * FROM ops_findings WHERE status='resolved' ORDER BY resolved_at DESC LIMIT 50"),
+            "pricing": (db.jload((db.one(c, "SELECT result FROM tasks WHERE agent_id='pricing' AND type='check_prices' AND status='done' ORDER BY id DESC LIMIT 1") or {}).get("result"), {}) or {}),
+            "support_drafts": db.rows(c, "SELECT * FROM support_drafts ORDER BY id DESC LIMIT 50")}
+
+
+@app.get("/api/launch")
+def launch_view():
+    c = conn()
+    return {**launch.checklist(c), "pending_approvals": db.rows(c, "SELECT * FROM approvals WHERE status='pending' ORDER BY id")}
+
+
 @app.get("/api/finance")
 def finance_view():
     c = conn()
-    return {"actual": {"revenue": 0.0, "product_costs": 0.0, "shipping": 0.0, "advertising": 0.0, "refunds": 0.0,
-                       "note": "No live store: actual figures are real zeros."},
+    m = store_state.money(c)
+    return {"actual": {"revenue": m["revenue"], "product_costs": None, "shipping": None, "advertising": 0.0, "refunds": m["refunded_orders_value"],
+                       "note": (f"Revenue and refunds come from {m['orders_total']} synced store orders. Product and shipping costs are not tracked per order "
+                                "until a supplier is connected (shown as —). No ad spend has been approved, so advertising is a real $0.")},
             "ai_spend": ai_gateway.spend(c),
             "ai_usage": db.rows(c, "SELECT * FROM ai_usage ORDER BY id DESC LIMIT 50"),
             "analyses": db.rows(c, "SELECT f.opportunity_id, o.code, o.product_name, f.verdict, f.created_at FROM financial_analyses f "
@@ -237,6 +274,10 @@ class TaskIn(BaseModel):
     agent_id: str
     type: str
     payload: dict = {}
+
+
+class OwnerStepIn(BaseModel):
+    key: str
 
 
 class AgentToggleIn(BaseModel):
@@ -293,6 +334,15 @@ def decide_approval(aid: int, body: DecisionIn, who=Depends(owner)):
     c.execute("UPDATE approvals SET status=?, decided_at=?, decided_by=?, note=? WHERE id=?", (st, db.utcnow(), who, body.note, aid))
     db.log_activity(c, "owner", f"approval_{st}", f"#{aid} {body.note}", level="security")
     return {"id": aid, "status": st}
+
+
+@app.post("/api/launch/confirm")
+def confirm_step(body: OwnerStepIn, who=Depends(owner)):
+    try:
+        launch.confirm_owner_step(conn(), body.key, who)
+    except KeyError:
+        raise HTTPException(400, f"unknown step; one of {sorted(launch.OWNER_STEPS)}")
+    return {"confirmed": body.key}
 
 
 @app.post("/api/tasks")

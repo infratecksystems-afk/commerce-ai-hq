@@ -31,9 +31,34 @@ query Products($first: Int!) {
 
 SHOP_QUERY = """
 query ShopInfo {
-  shop { name myshopifyDomain currencyCode plan { displayName partnerDevelopment shopifyPlus } }
+  shop { name myshopifyDomain currencyCode plan { publicDisplayName partnerDevelopment shopifyPlus } }
   productsCount { count }
   locations(first: 5) { nodes { name isActive } }
+}"""
+
+# Full read of store state for the operations agents. Orders: no customer fields on purpose (privacy).
+STORE_QUERY = """
+query StoreState {
+  shop { name myshopifyDomain currencyCode ianaTimezone setupRequired plan { publicDisplayName partnerDevelopment } }
+  productsCount { count }
+  ordersCount { count }
+  products(first: 100, sortKey: UPDATED_AT, reverse: true) {
+    nodes { id title handle status tags totalInventory tracksInventory updatedAt description
+            media(first: 10) { nodes { id } }
+            variants(first: 50) { nodes { id title price compareAtPrice sku inventoryPolicy inventoryQuantity } } }
+  }
+  orders(first: 100, sortKey: CREATED_AT, reverse: true) {
+    nodes { id name createdAt displayFinancialStatus displayFulfillmentStatus
+            totalPriceSet { shopMoney { amount currencyCode } } }
+  }
+}"""
+
+VARIANT_PRICE_UPDATE = """
+mutation SetPrice($productId: ID!, $variants: [ProductVariantsBulkInput!]!) {
+  productVariantsBulkUpdate(productId: $productId, variants: $variants) {
+    productVariants { id price }
+    userErrors { field message }
+  }
 }"""
 
 PRODUCT_CREATE = """
@@ -161,6 +186,22 @@ class AdminGraphQL:
     def shop_info(self) -> dict:
         """Read-only: store name, plan, product count, locations."""
         return self.graphql(SHOP_QUERY, {})
+
+    def store_state(self) -> dict:
+        """Read-only snapshot in the shape store_state.save_snapshot() expects."""
+        from ..store_state import normalize_graphql
+        return normalize_graphql(self.graphql(STORE_QUERY, {}))
+
+    def set_variant_price(self, product_gid: str, variant_gid: str, price: float, agent_id: str, before=None) -> dict:
+        """Change one variant's price. Callers must pass the policy guard (price_change + approved approval) first."""
+        res = self.graphql(VARIANT_PRICE_UPDATE, {"productId": product_gid,
+                                                  "variants": [{"id": variant_gid, "price": f"{price:.2f}"}]})["productVariantsBulkUpdate"]
+        if res["userErrors"]:
+            raise ShopifyError("; ".join(e["message"] for e in res["userErrors"]))
+        self.conn.execute("INSERT INTO catalog_changes(ts,store,product_gid,change,before,after,agent_id,simulated) "
+                          "VALUES (?,?,?,?,?,?,?,0)", (db.utcnow(), self.shop, product_gid, "price_change",
+                                                       db.jdump(before), db.jdump({"variant": variant_gid, "price": price}), agent_id))
+        return res["productVariants"][0]
 
     def list_products(self, first: int = 50) -> list[dict]:
         nodes = self.graphql(PRODUCTS_QUERY, {"first": first})["products"]["nodes"]

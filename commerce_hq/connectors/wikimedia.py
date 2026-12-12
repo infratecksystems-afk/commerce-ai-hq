@@ -5,6 +5,7 @@ Docs: https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/refere
 from __future__ import annotations
 
 import datetime as dt
+import time
 import urllib.parse
 
 import httpx
@@ -33,10 +34,23 @@ def parse(payload: dict) -> list[tuple[str, float]]:
     return sorted(out)
 
 
-def fetch_monthly(article: str, months: int = 36, transport=None) -> tuple[str, list[tuple[str, float]]]:
+class RateLimited(Exception):
+    """Wikimedia kept answering 429: stop this scan and continue next run."""
+
+
+def fetch_monthly(article: str, months: int = 36, transport=None, sleep=time.sleep) -> tuple[str, list[tuple[str, float]]]:
+    """429 handling: Wikimedia rate-limits this network hard (seen live 2026-12-12: 429 after 1-2 requests, Retry-After up to 48 s).
+    Waits Retry-After (max 60 s, else 2/4 s) up to 3 tries, then raises RateLimited so the scan stops politely."""
     url = url_for(article, months)
     with httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=20, transport=transport) as c:
-        r = c.get(url)
+        for attempt in range(3):
+            r = c.get(url)
+            if r.status_code != 429:
+                break
+            if attempt == 2:
+                raise RateLimited(f"HTTP 429 three times for {article}")
+            ra = r.headers.get("retry-after", "")
+            sleep(min(60.0, float(ra)) if ra.isdigit() else 2.0 * 2 ** attempt)
     if r.status_code == 404:
         return url, []
     r.raise_for_status()

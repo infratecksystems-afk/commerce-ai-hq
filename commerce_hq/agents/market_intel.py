@@ -8,6 +8,9 @@ Workflows:
 """
 from __future__ import annotations
 
+import datetime as dt
+import time
+
 from .. import db, trends
 from ..connectors import wikimedia
 from .base import AgentSpec, Context, TaskInputError
@@ -51,12 +54,24 @@ def _analyze_topic(ctx: Context, topic: str, source: str) -> dict:
 
 def scan_demand(ctx: Context) -> dict:
     ctx.guard("read_public_web")
-    topics = db.rows(ctx.conn, "SELECT * FROM watchlist WHERE active=1 AND wiki_article IS NOT NULL ORDER BY id")
-    limit = int(ctx.payload.get("limit") or 25)
-    out = {"scanned": 0, "no_data": [], "errors": [], "emerging": []}
-    for t in topics[:limit]:
+    # Pageviews are monthly: a topic needs one fetch per month. Fetch only stale topics, a few per run, oldest first.
+    stale_days = int(ctx.payload.get("stale_days", 20))
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=stale_days)).isoformat()
+    topics = db.rows(ctx.conn, """SELECT w.*, (SELECT MAX(fetched_at) FROM signals s WHERE s.topic=w.topic AND s.source='wikimedia_pageviews') last
+                                  FROM watchlist w WHERE w.active=1 AND w.wiki_article IS NOT NULL ORDER BY last IS NOT NULL, last, w.id""")
+    topics = [t for t in topics if not t["last"] or t["last"] < cutoff]
+    limit = int(ctx.payload.get("limit") or 8)
+    out = {"scanned": 0, "no_data": [], "errors": [], "emerging": [], "stale_remaining": max(0, len(topics) - limit), "rate_limited": False}
+    spacing = float(ctx.payload.get("spacing_s", 3.0))     # be polite to the free API
+    for i, t in enumerate(topics[:limit]):
+        if i and spacing:
+            time.sleep(spacing)
         try:
             url, series = wikimedia.fetch_monthly(t["wiki_article"], 36)
+        except wikimedia.RateLimited as e:
+            out["rate_limited"] = True
+            out["errors"].append(f"{t['topic']}: {e}")
+            break
         except Exception as e:  # noqa: BLE001 - one bad topic must not stop the scan
             out["errors"].append(f"{t['topic']}: {type(e).__name__}: {e}"[:200])
             continue
@@ -71,10 +86,11 @@ def scan_demand(ctx: Context) -> dict:
             ctx.delegate("product_discovery", "discover_from_trend",
                          {"topic": t["topic"], "category": t["category"], "source": "wikimedia_pageviews"},
                          key=f"discover:{t['topic']}:{db.utcnow()[:7]}")
-    if out["errors"] and not out["scanned"]:
+    if out["errors"] and not out["scanned"] and not out["rate_limited"]:
         raise RuntimeError("all topics failed: " + "; ".join(out["errors"][:3]))
     ctx.log("demand_scan", f"{out['scanned']} topics scanned, {len(out['emerging'])} emerging, "
-                           f"{len(out['errors'])} errors, {len(out['no_data'])} without data")
+                           f"{len(out['errors'])} errors, {len(out['no_data'])} without data"
+                           f"{', stopped: rate limited' if out['rate_limited'] else ''}, {out['stale_remaining']} topics left for later runs")
     return out
 
 

@@ -13,7 +13,7 @@ from . import db
 MODES = ("development", "simulation", "supervised", "autopilot")
 OWNER_ONLY_SETTINGS = {
     "mode", "emergency_stop", "financial_limits", "scoring_weights", "approval_policy",
-    "ai_policy", "category_restrictions", "autopilot_allowlist",
+    "ai_policy", "category_restrictions", "autopilot_allowlist", "owner_confirmed_steps", "commercial_launch_authorized",
 }
 
 # action class -> which modes allow it, and whether it always needs an owner approval record.

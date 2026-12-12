@@ -23,6 +23,7 @@ STORE CHECK (read-only):
 - Use the Shopify connector (graphql_query) first: in recent sessions the store host wnejeq-hg.myshopify.com was refused by the network, so the repo script may fail. Else the repo's Shopify connector with the SHOPIFY_* env vars (scripts/shopify_live_check.py on main or on the newest branch that has it; read-only mode only).
 - Get: shop plan and whether checkout can take payment, product count by status, orders in the last 24h (number, total, fulfillment status), any unfulfilled or problem orders, low inventory.
 - A real order is the top item of the report: what was bought, what fulfilment needs, and the exact approval needed (supplier order). Never place it yourself.
+- COMMAND CENTER (if `scripts/shift_cycle.py` exists on main): run the query `STORE_QUERY` from `commerce_hq/connectors/shopify.py` through the Shopify connector, save its answer as `/tmp/store-capture.json` in the form `{"fetched_at": "<UTC time of the query>", "data": <the answer's data>}`, then run `python scripts/shift_cycle.py --capture /tmp/store-capture.json`. It updates the persistent database in the project folder, runs the product, pricing and order agents, and refreshes command-center-snapshot.html. Put its open high findings and launch-checklist counts in the report. Do not commit captures that contain customer data.
 
 ## MORNING
 OPPORTUNITY PASS (the main work, about 30-45 minutes):

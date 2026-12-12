@@ -265,7 +265,7 @@ def test_pipeline_from_trend_to_qa(conn, monkeypatch):
     monkeypatch.setattr(wikimedia, "fetch_monthly", lambda article, months=36, transport=None: ("https://wikimedia.org/fixture", fixture))
     conn.execute("UPDATE watchlist SET active=0")
     conn.execute("UPDATE watchlist SET active=1 WHERE topic='Air fryer'")
-    taskqueue.enqueue(conn, agent_id="market_intel", type="scan_demand", created_by="test")
+    taskqueue.enqueue(conn, agent_id="market_intel", type="scan_demand", payload={"spacing_s": 0}, created_by="test")
     run_all(conn)
     opp = db.one(conn, "SELECT * FROM opportunities")
     assert opp and opp["product_name"] == "Air fryer"
@@ -334,7 +334,7 @@ def test_api_reads_and_owner_writes(monkeypatch, tmp_path):
     c = TestClient(api.app)
     assert c.get("/").status_code == 200
     ov = c.get("/api/overview").json()
-    assert ov["revenue_actual"] == 0 and ov["operational_agents"] == 8
+    assert ov["revenue_actual"] == 0 and ov["operational_agents"] == 12
     ag = c.get("/api/agents").json()
     assert all(a["workflows"] for a in ag["operational"])
     for path in ("/api/market", "/api/opportunities", "/api/decisions", "/api/activity", "/api/health",

@@ -1,5 +1,16 @@
 # Test results
 
+2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
+upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
+transport, order monitor, support classification/drafts, launch checklist, Telegram owner-only/once, API endpoints, Wikimedia 429 handling).
+Tests no longer see live credentials (tests/conftest.py).
+Live checks this session:
+- Shopify connector (read-only): STORE_QUERY validated and run on wnejeq-hg 17:15 and 17:20 UTC: Basic plan, 2 ACTIVE products, 4 variants, 0 media, stock 0, 0 orders; only a French privacy policy.
+- Agents on that real snapshot: product audit 4 high findings; pricing guard: KW-HEAD-1 +$18.51, KW-SET-3 +$24.71 (ok), KW-REFILL-1 +$3.30 and KW-REFILL-2 +$7.34 (below the $8 / 15% floor); launch checklist 2 done / 7 to do / 4 owner-confirm.
+- Wikimedia pageviews live: works; heavy 429 rate limiting from this network (Retry-After 48 s). First unthrottled run timed out; the throttled scan collected 4 topics and stopped politely.
+- Python Shopify client against the store: not run (wnejeq-hg.myshopify.com refused by this session's proxy).
+- Dashboard: served locally on the real data, 7 pages screenshotted with Playwright, no console errors.
+
 2026-12-12 (0.1.2): `python -m pytest -q tests` -> **28 passed** (new: draft-test path only sends DRAFT, no price, cleans up).
 Live, `commerce-ai-hq` env, ~16:25 UTC, all three `SHOPIFY_*` variables present (secret not printed):
 `python scripts/shopify_live_check.py` -> all 5 steps passed: token; shop info {"name": "Ma boutique", "currencyCode": "USD",
