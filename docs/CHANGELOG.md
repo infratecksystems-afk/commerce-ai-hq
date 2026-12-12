@@ -38,3 +38,6 @@
 
 ## 2026-12-12 Daily shift
 - Added two scheduled tasks (morning shift 7:47 AM ET, evening check 6:13 PM ET) and their playbook (`docs/DAILY_SHIFT.md`, `docs/SHIFT_PLAYBOOK.md`); shift log in project files. Implemented-untested: waiting for owner approval to switch on.
+
+## 2026-12-12 Supplier alternatives
+- Research `research/2026-12-12-supplier-alternatives.md`: no verified drop-ship source beats the current supplier on everyday price; US-warehouse AliExpress listings are tiny-stock and dearer; Alibaba bulk is borderline on filters and fails on refills. CJ blocked by human verification.
