@@ -52,3 +52,6 @@ storefront in English (store language is still French).
 
 ## 2026-12-12 free sales channels
 - python -m pytest -q tests: 60 passed (docs-only change).
+
+## 2026-12-12 UX/CRO pass
+- `python -m pytest -q tests`: 60 passed (no code changed; store content and staged theme only).

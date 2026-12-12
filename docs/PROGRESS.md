@@ -35,3 +35,6 @@
 
 ## 2026-12-12 free sales channels
 - Free channels pass: Shop app verified; Google & YouTube installed (partial, needs owner Google sign-in); Microsoft Channel blocked (market-driven shipping); 3 new guides published; free-traffic kit written. See docs/marketing/FREE_CHANNELS.md.
+
+## 2026-12-12 UX/CRO pass
+- Product content for shower-filter updated live (verified by API response). Theme changes staged on unpublished theme 191926403226 (verified by screenshots), not published: owner tap needed.
