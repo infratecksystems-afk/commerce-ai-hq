@@ -5,8 +5,8 @@ SimulatedStore   DB-backed stand-in used until a real development store is conne
 AdminGraphQL     Real Admin GraphQL API client (version pinned below). Authentication uses the client credentials
                  grant for a Dev Dashboard app installed on a store in the owner's organization (tokens expire
                  after ~24h and are re-requested). Credentials come only from environment variables / secret store.
-                 Status: implemented; live check (scripts/shopify_live_check.py) blocked on 2026-12-12 because
-                 SHOPIFY_CLIENT_SECRET was not in the environment. See docs/INTEGRATIONS.md.
+                 Status: verified live 2026-12-12 on wnejeq-hg (reads + draft create/archive/delete) via
+                 scripts/shopify_live_check.py. See docs/INTEGRATIONS.md.
 Only least-privilege scopes are needed: read_products, write_products (drafts/archive), later read_orders.
 """
 from __future__ import annotations

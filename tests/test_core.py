@@ -368,6 +368,41 @@ def test_shopify_live_check_reports_missing_secret_and_hides_it():
         assert "mutation" not in q                     # read-only check
         if "ShopInfo" in q:
             return httpx.Response(200, json={"data": {"shop": {"name": "Ma boutique"}, "productsCount": {"count": 0}, "locations": {"nodes": []}}})
+        if "ordersCount" in q:
+            return httpx.Response(200, json={"data": {"ordersCount": {"count": 0}, "publications": {"nodes": [{"name": "Online Store"}]}}})
         return httpx.Response(200, json={"data": {"products": {"nodes": []}}})
     res = live.run({"SHOPIFY_SHOP": "s", "SHOPIFY_CLIENT_ID": "id", "SHOPIFY_CLIENT_SECRET": "x"}, httpx.MockTransport(ok))
-    assert res["ok"] and [s["status"] for s in res["steps"]] == ["passed"] * 4
+    assert res["ok"] and [s["status"] for s in res["steps"]] == ["passed"] * 5
+
+
+def test_shopify_live_draft_test_only_drafts_and_cleans_up():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("live", Path(__file__).resolve().parents[1] / "scripts" / "shopify_live_check.py")
+    live = importlib.util.module_from_spec(spec); spec.loader.exec_module(live)
+    seen = []
+    gid = "gid://shopify/Product/1"
+
+    def h(req):
+        if req.url.path == "/admin/oauth/access_token":
+            return httpx.Response(200, json={"access_token": "tok", "expires_in": 86399})
+        body = json.loads(req.content); q, v = body["query"], body.get("variables") or {}
+        seen.append((q, v))
+        if "productCreate" in q:
+            assert v["product"]["status"] == "DRAFT" and "price" not in json.dumps(v)   # never published or priced
+            return httpx.Response(200, json={"data": {"productCreate": {"product": {"id": gid, "title": "t", "status": "DRAFT"}, "userErrors": []}}})
+        if "productUpdate" in q:
+            assert v["product"]["status"] == "ARCHIVED"
+            return httpx.Response(200, json={"data": {"productUpdate": {"product": {"id": gid, "status": "ARCHIVED"}, "userErrors": []}}})
+        if "productDelete" in q:
+            assert v["input"]["id"] == gid
+            return httpx.Response(200, json={"data": {"productDelete": {"deletedProductId": gid, "userErrors": []}}})
+        if "product(id" in q:
+            return httpx.Response(200, json={"data": {"product": {"id": gid, "title": "t", "status": "DRAFT"}}})
+        if "ShopInfo" in q:
+            return httpx.Response(200, json={"data": {"shop": {}, "productsCount": {"count": 0}, "locations": {"nodes": []}}})
+        if "ordersCount" in q:
+            return httpx.Response(200, json={"data": {"ordersCount": {"count": 0}, "publications": {"nodes": []}}})
+        return httpx.Response(200, json={"data": {"products": {"nodes": []}}})
+    res = live.run({"SHOPIFY_SHOP": "s", "SHOPIFY_CLIENT_ID": "id", "SHOPIFY_CLIENT_SECRET": "x"}, httpx.MockTransport(h), draft_test=True)
+    assert res["ok"] and res["steps"][-1]["step"] == "delete test product"
+    assert not any("publish" in q.lower() and "mutation" in q for q, _ in seen)
