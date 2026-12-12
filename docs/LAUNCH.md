@@ -13,7 +13,7 @@ Read as: stop waiting for the sample, make the store take real orders now.
 | Products | verified ACTIVE | both online; 4 variants, stock 0, `inventoryPolicy: DENY` -> "Unavailable" |
 | Buy button | verified 19:01 UTC | all 4 variants `inventoryPolicy: CONTINUE` after the owner said "Do whatever ur ai agent says" (18:59 UTC); unit costs recorded; prices set to the safe list below |
 | Payments | unknown | owner says activated (18:08 UTC). App lacks `read_shopify_payments`; browser pane not available to this thread. Checkout offers Shop Pay / Apple Pay / Google Pay wallets (supported list only, not proof of activation) |
-| Policies | partial | only Privacy policy exists. Refund, shipping, terms, contact: texts in `store/policies/`, owner pastes (connector cannot write legal policies) |
+| Policies | verified 19:16 UTC | all five saved in Shopify (privacy, refund, shipping, terms, contact info); pasted by the owner and their Chrome extension |
 | Supplier ordering | owner | each order must be bought on AliExpress (owner's account) or via DSers |
 
 ## Margin at the supplier's list price (sale ends Dec 13 23:59 ET)
