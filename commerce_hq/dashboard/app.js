@@ -1,9 +1,9 @@
 /* Commerce AI HQ Command Center. Plain JS, no build step.
    Data comes from the API, or from window.SNAPSHOT when exported as a static read-only snapshot. */
 const SECTIONS = [
-  ["Command", [["overview", "Overview"], ["agents", "AI Agents"], ["activity", "Live Activity"], ["health", "System Health"]]],
+  ["Command", [["overview", "Overview"], ["launch", "Launch Checklist"], ["agents", "AI Agents"], ["activity", "Live Activity"], ["health", "System Health"]]],
   ["Research", [["market", "Market Intelligence"], ["opportunities", "Product Opportunities"], ["competitors", "Competitors"], ["decisions", "AI Decisions"]]],
-  ["Operations", [["shopify", "Shopify Stores"], ["finance", "Financial Intelligence"], ["later", "Orders, Support, Marketing"]]],
+  ["Operations", [["store", "Live Store"], ["ops", "Store Operations"], ["shopify", "Catalog Changes"], ["finance", "Financial Intelligence"]]],
   ["Owner", [["controls", "Settings & Controls"]]],
 ];
 const $ = (s) => document.querySelector(s);
@@ -68,10 +68,12 @@ const VIEWS = {
     const alerts = o.alerts.map((a) => `<div class="alert ${o.health === "critical" ? "crit" : ""}">${esc(a)}</div>`).join("");
     return `${alerts}
       <div class="grid">
-        ${tile("Total revenue (actual)", fmt$(o.revenue_actual), "No live store yet")}
-        ${tile("Net profit (actual)", fmt$(o.net_profit_actual), "Real zero, not simulated")}
+        ${tile("Revenue (actual)", fmt$(o.revenue_actual), `${o.orders_total} orders ever`)}
         ${tile("Orders today", o.orders_today)}
-        ${tile("Active products", o.active_products)}
+        ${tile("Store", o.store ? esc(o.store.name) : "not read", o.store ? `${o.store.plan || "?"} plan · read ${Math.max(0, o.store.age_hours)} h ago` : "")}
+        ${tile("Active products", o.active_products, "in the live store")}
+        ${tile("Launch checklist", `<a href="#launch">${o.launch.counts.done} done</a>`, `${o.launch.counts.todo} to do · ${o.launch.counts.unknown} need your confirmation`)}
+        ${tile("Open store issues", `<a href="#ops">${(o.open_findings.critical || 0) + (o.open_findings.high || 0)} high</a>`, `${o.open_findings.medium || 0} medium · ${o.open_findings.low || 0} low`)}
         ${tile("Opportunities researched", o.opportunities)}
         ${tile("Suppliers quoted", o.suppliers_quoted)}
         ${tile("AI spend this month", fmt$(o.ai_spend.month_usd), `${o.ai_spend.month_calls} model calls`)}
@@ -206,8 +208,8 @@ const VIEWS = {
 
   async shopify() {
     const s = await api("/api/shopify");
-    return `<div class="card"><h2>Stores</h2>${table([{ h: "Store", k: "name" }, { h: "Type", f: (r) => badge(r.type.toUpperCase(), "sim") }, { h: "Status", k: "status" }], s.stores)}
-      <p class="muted">A real development store connects once its app credentials are in the Commerce AI HQ environment. Nothing is ever published without owner approval.</p></div>
+    return `<div class="card"><h2>Stores</h2>${table([{ h: "Store", k: "name" }, { h: "Type", f: (r) => badge(r.type.toUpperCase(), r.type === "live" ? "good" : "sim") }, { h: "Status", k: "status" }], s.stores)}
+      <p class="muted">The live store is read by the Shopify agent (see Live Store). Nothing is ever published or repriced without owner approval.</p></div>
       <div class="card" style="margin-top:16px"><h2>Capabilities</h2>${table([{ h: "Capability", k: "capability" }, { h: "Status", f: (r) => statusBadge(r.status) }, { h: "Notes", k: "notes" }], s.capabilities)}</div>
       <div class="card" style="margin-top:16px"><h2>Products ${badge("SIMULATED", "sim")}</h2>${table([{ h: "ID", k: "gid" }, { h: "Title", k: "title" }, { h: "Status", f: (r) => statusBadge(r.status.toLowerCase()) },
         { h: "Price", num: true, f: (r) => fmt$(r.price) }, { h: "Updated", f: (r) => when(r.updated_at) }], s.products, "No products.")}</div>
@@ -224,10 +226,55 @@ const VIEWS = {
         { h: "Verdict", f: (r) => statusBadge(r.verdict) }, { h: "When", f: (r) => when(r.created_at) }], f.analyses, "No analyses yet.")}</div>`;
   },
 
-  async later() {
-    return `<div class="card"><h2>Orders &amp; fulfillment, customer support, marketing</h2>
-      <p>These sections are <b>not built yet</b> and show no numbers on purpose. They come in Phase 5, after a product passes validation and a store goes live with your approval.</p>
-      <ul class="plain"><li>Orders &amp; fulfillment: needs a live store and a supplier integration.</li><li>Customer support: needs a live store and a support inbox.</li><li>Marketing: needs a validated product and an approved budget.</li></ul></div>`;
+  async launch() {
+    const l = await api("/api/launch");
+    const who = (r) => esc(r.who);
+    return `<div class="card"><h2>Ready to sell? ${l.ready ? badge("YES", "good") : badge("NOT YET", "warn")}</h2>
+      <p class="muted">Built only from what the system can see in the live store${l.snapshot ? ` (read ${when(l.snapshot.fetched_at)}, ${esc(l.snapshot.source)})` : ""}. "Unknown" means only you can see it; confirm it once done.</p>
+      ${table([{ h: "Step", k: "label" }, { h: "Status", f: (r) => (r.status === "done" ? badge("done", "good") : r.status === "todo" ? badge("to do", "warn") : badge("needs your OK", "muted")) },
+        { h: "Who", f: who }, { h: "Evidence", k: "evidence" },
+        { h: "", f: (r) => (r.status === "unknown" && !SNAP ? `<button onclick="confirmStep('${esc(r.key)}')">I did this</button>` : "") }], l.items)}</div>
+      <div class="card" style="margin-top:16px"><h2>Waiting for your approval</h2>${table([{ h: "#", k: "id", num: true }, { h: "Type", k: "action_class" }, { h: "What", k: "summary" },
+        { h: "Asked by", k: "requested_by" }, { h: "", f: (r) => SNAP ? "" : `<button class="primary" onclick="decide(${r.id}, true)">Approve</button> <button onclick="decide(${r.id}, false)">Reject</button>` }],
+        l.pending_approvals, "Nothing is waiting for you.")}</div>`;
+  },
+
+  async store() {
+    const s = await api("/api/store");
+    if (!s.snapshot) return `<div class="empty">The store has not been read yet. The Shopify agent reads it every hour once the store address is allowed for the worker.</div>`;
+    const sh = s.snapshot.shop;
+    const variants = s.products.flatMap((p) => p.variants.map((v) => ({ ...v, product: p.title })));
+    return `<div class="grid">${tile("Store", esc(sh.name), esc(s.snapshot.store))}${tile("Plan", esc((sh.plan || {}).publicDisplayName || "?"))}
+        ${tile("Products", s.snapshot.products_count)}${tile("Orders", s.snapshot.orders_count)}${tile("Revenue (actual)", fmt$(s.money.revenue))}
+        ${tile("Last read", `${Math.max(0, s.snapshot.age_hours)} h ago`, s.snapshot.source === "admin_api" ? "by the Shopify agent" : "captured with the Shopify connector")}</div>
+      <div class="card" style="margin-top:16px"><h2>Products in the live store</h2>${table([{ h: "Product", k: "title" }, { h: "Status", f: (r) => statusBadge(r.status.toLowerCase()) },
+        { h: "Photos", num: true, k: "media_count" }, { h: "Stock", num: true, k: "total_inventory" }, { h: "Tags", f: (r) => r.tags.map((t) => `<code>${esc(t)}</code>`).join(" ") }], s.products)}</div>
+      <div class="card" style="margin-top:16px"><h2>Variants and prices</h2>${table([{ h: "SKU", k: "sku" }, { h: "Product", k: "product" }, { h: "Option", k: "title" },
+        { h: "Price", num: true, f: (r) => fmt$(r.price) }, { h: "Stock", num: true, k: "inventoryQuantity" }, { h: "When out of stock", f: (r) => (r.inventoryPolicy === "DENY" ? "stop selling" : "keep selling") }], variants)}</div>
+      <div class="card" style="margin-top:16px"><h2>Orders</h2>${table([{ h: "Order", k: "name" }, { h: "Placed", f: (r) => when(r.created_at) }, { h: "Payment", f: (r) => statusBadge((r.financial_status || "").toLowerCase()) },
+        { h: "Shipping", f: (r) => statusBadge((r.fulfillment_status || "").toLowerCase()) }, { h: "Total", num: true, f: (r) => fmt$(r.total) }], s.orders, "No orders yet. The store cannot take orders until launch.")}</div>
+      <div class="card" style="margin-top:16px"><h2>Cost basis per SKU</h2>${table([{ h: "SKU", k: "sku" }, { h: "Unit cost", num: true, f: (r) => fmt$(r.unit_cost) },
+        { h: "Shipping", num: true, f: (r) => fmt$(r.shipping_cost) }, { h: "Basis", f: (r) => (r.basis === "verified" ? badge("verified", "good") : badge("estimate", "warn")) },
+        { h: "Source", f: (r) => `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">link</a>` }, { h: "Note", k: "note" }], s.costs, "No costs recorded.")}</div>`;
+  },
+
+  async ops() {
+    const o = await api("/api/operations");
+    const sev = { critical: "bad", high: "bad", medium: "warn", low: "muted", info: "muted" };
+    const p = o.pricing || {};
+    return `<div class="card"><h2>Open issues (from the operations agents)</h2>${table([{ h: "Severity", f: (r) => badge(r.severity, sev[r.severity] || "muted") },
+        { h: "Agent", k: "agent_id" }, { h: "Issue", f: (r) => esc(r.kind.replaceAll("_", " ")) }, { h: "About", k: "subject" }, { h: "Detail", k: "detail" },
+        { h: "Since", f: (r) => when(r.first_seen) }], o.findings, "No open issues.")}</div>
+      <div class="card" style="margin-top:16px"><h2>Margin per SKU (pricing guard${p.ad_cost_per_order != null ? `, ad cost per order assumed ${fmt$(p.ad_cost_per_order)}` : ""})</h2>
+        ${table([{ h: "SKU", k: "sku" }, { h: "Price", num: true, f: (r) => fmt$(r.price) }, { h: "Landed cost", num: true, f: (r) => fmt$(r.landed_cost) },
+          { h: "Profit per order", num: true, f: (r) => fmt$(r.contribution) }, { h: "Margin", num: true, f: (r) => pct(r.contribution_pct) },
+          { h: "Max ad cost to break even", num: true, f: (r) => fmt$(r.break_even_ad_cost) }, { h: "Cost basis", f: (r) => (r.cost_basis === "verified" ? badge("verified", "good") : badge("estimate", "warn")) },
+          { h: "Status", f: (r) => (r.status === "ok" ? badge("ok", "good") : r.status === "below_floor" ? badge(`below floor: needs ${fmt$(r.min_safe_price)}`, "bad") : badge("cost unknown", "muted")) }], p.skus, "The pricing guard has not run yet.")}
+        <p class="muted">Estimated costs come from supplier search listings, not a confirmed quote. Profit counts payment fees, $1 packing and an 8% refund reserve.</p></div>
+      <div class="card" style="margin-top:16px"><h2>Customer support drafts (never sent automatically)</h2>${table([{ h: "#", k: "id", num: true }, { h: "When", f: (r) => when(r.created_at) },
+        { h: "Type", f: (r) => esc(r.intent.replaceAll("_", " ")) + (r.needs_human ? " " + badge("needs a person", "warn") : "") + (r.simulated ? " " + badge("TEST", "sim") : "") },
+        { h: "Customer wrote", f: (r) => esc(r.message.slice(0, 160)) }, { h: "Draft reply", f: (r) => esc(r.draft) }, { h: "Status", f: (r) => statusBadge(r.status) }],
+        o.support_drafts, "No customer messages yet: no inbox is connected and the store has no customers.")}</div>`;
   },
 
   async controls() {
@@ -252,6 +299,8 @@ const VIEWS = {
 
 async function setMode() { await act("/api/control/mode", { mode: $("#mode").value }); }
 async function estop(active) { await act("/api/control/emergency-stop", { active, reason: active ? "owner pressed stop" : "owner cleared" }); }
+async function confirmStep(key) { await act("/api/launch/confirm", { key }); }
+async function decide(id, approve) { await act(`/api/approvals/${id}`, { approve, note: "from Command Center" }); }
 async function retryTask(id) { await act(`/api/tasks/${id}/retry`, {}); }
 function saveTok() { store.set("ownerToken", $("#tok").value); alertMsg("Saved."); }
 function alertMsg(m) { const p = $("#pills"); p.insertAdjacentHTML("afterbegin", `<span class="pill">${esc(m)}</span>`); setTimeout(() => p.firstChild && p.firstChild.remove(), 4000); }
@@ -296,4 +345,4 @@ document.documentElement.dataset.theme = savedTheme;
 $("#theme").onclick = () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; store.set("theme", t); };
 window.addEventListener("hashchange", route);
 route();
-if (!SNAP) setInterval(() => { if (!document.hidden && ["overview", "activity", "health", "agents"].includes((location.hash.slice(1) || "overview").split("/")[0])) route(); }, 30000);
+if (!SNAP) setInterval(() => { if (!document.hidden && ["overview", "activity", "health", "agents", "ops", "launch"].includes((location.hash.slice(1) || "overview").split("/")[0])) route(); }, 30000);

@@ -5,6 +5,8 @@ Workflows:
   sync_catalog       read products from the connected store (or the simulated store) into the activity log.
   create_draft       create a DRAFT product for an opportunity that passed QA (never published here).
   archive_product    archive a product (approval-gated outside development/simulation).
+  sync_store         read the real store (shop, products, variants, stock, photos count, orders without customer data)
+                     into the store mirror that the operations agents use. Read-only.
 """
 from __future__ import annotations
 
@@ -29,13 +31,15 @@ def capability_check(ctx: Context) -> dict:
     real = shop.AdminGraphQL.from_env(ctx.conn)
     if real is None:
         status_real = "blocked"
-        note = "No Shopify credentials yet: owner must create a dev store + Dev Dashboard app (see BLOCKERS.md)."
+        import os
+        missing = [v for v in ("SHOPIFY_SHOP", "SHOPIFY_CLIENT_ID", "SHOPIFY_CLIENT_SECRET") if not os.environ.get(v)]
+        note = f"Missing environment variable(s): {', '.join(missing)} (see BLOCKERS.md)."
     else:
         try:
             real.list_products(1)
             status_real, note = "tested", f"read_products OK against {real.shop}"
         except Exception as e:  # noqa: BLE001
-            status_real, note = "blocked", f"credential present but call failed: {type(e).__name__}"
+            status_real, note = "blocked", f"credential present but call failed: {type(e).__name__}: {str(e)[:200]}"
     for cap in ("read_products", "create_draft_product", "archive_product"):
         ctx.conn.execute("INSERT INTO integrations(integration,capability,status,notes,checked_at) VALUES (?,?,?,?,?) "
                          "ON CONFLICT(integration,capability) DO UPDATE SET status=excluded.status, notes=excluded.notes, checked_at=excluded.checked_at",
@@ -79,6 +83,18 @@ def archive_product(ctx: Context) -> dict:
     return {"product": p, "simulated": store.simulated}
 
 
-SPEC.handlers = {"capability_check": capability_check, "sync_catalog": sync_catalog,
+def sync_store(ctx: Context) -> dict:
+    ctx.guard("shopify_read")
+    real = shop.AdminGraphQL.from_env(ctx.conn)
+    if real is None:
+        raise TaskInputError("no store credentials in this environment (SHOPIFY_SHOP / SHOPIFY_CLIENT_ID / SHOPIFY_CLIENT_SECRET)")
+    from .. import store_state
+    state = real.store_state()
+    sid = store_state.save_snapshot(ctx.conn, state, "admin_api")
+    ctx.log("store_synced", f"snapshot #{sid}: {state['productsCount']} products, {state['ordersCount']} orders from {real.shop}")
+    return {"snapshot_id": sid, "products": state["productsCount"], "orders": state["ordersCount"]}
+
+
+SPEC.handlers = {"sync_store": sync_store, "capability_check": capability_check, "sync_catalog": sync_catalog,
                  "create_draft": create_draft, "archive_product": archive_product}
-SPEC.inputs = {"capability_check": [], "sync_catalog": [], "create_draft": ["opportunity_id"], "archive_product": ["product_id"]}
+SPEC.inputs = {"sync_store": [], "capability_check": [], "sync_catalog": [], "create_draft": ["opportunity_id"], "archive_product": ["product_id"]}

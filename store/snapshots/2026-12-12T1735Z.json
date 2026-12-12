@@ -1,0 +1,110 @@
+{
+ "_source": "shopify_connector",
+ "fetched_at": "2026-12-12T17:35:00+00:00",
+ "_note": "Raw read-only STORE_QUERY answer via the Shopify connector after the refill price change (owner approved by card 17:34 UTC). No customer data. Shower head description replaced by a placeholder of the same length (842 chars) to keep the file small; text is in Shopify.",
+ "data": {
+  "shop": {
+   "name": "Kindwater",
+   "myshopifyDomain": "wnejeq-hg.myshopify.com",
+   "currencyCode": "USD",
+   "ianaTimezone": "America/New_York",
+   "setupRequired": false,
+   "plan": {
+    "publicDisplayName": "Basic",
+    "partnerDevelopment": false
+   }
+  },
+  "productsCount": {
+   "count": 2
+  },
+  "ordersCount": {
+   "count": 0
+  },
+  "products": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Product/15634730254490",
+     "title": "Kindwater Refill Cartridge",
+     "handle": "refill-cartridge",
+     "status": "ACTIVE",
+     "tags": [
+      "refill",
+      "shower-filter",
+      "verify-before-launch"
+     ],
+     "totalInventory": 0,
+     "tracksInventory": true,
+     "updatedAt": "2026-12-12T17:35:04Z",
+     "description": "The replacement cartridge for your Kindwater filtered shower head. Unscrew the handle, swap the old cartridge for a new one, and screw it back together. Vitamin C and KDF filter media Replace roughly every 2 to 3 months Made for the Kindwater shower head only Buying two at once costs less per cartridge.",
+     "media": {
+      "nodes": []
+     },
+     "variants": {
+      "nodes": [
+       {
+        "id": "gid://shopify/ProductVariant/68770642362522",
+        "title": "1 cartridge",
+        "price": "22.99",
+        "compareAtPrice": null,
+        "sku": "KW-REFILL-1",
+        "inventoryPolicy": "DENY",
+        "inventoryQuantity": 0
+       },
+       {
+        "id": "gid://shopify/ProductVariant/68770642395290",
+        "title": "2 cartridges",
+        "price": "31.99",
+        "compareAtPrice": null,
+        "sku": "KW-REFILL-2",
+        "inventoryPolicy": "DENY",
+        "inventoryQuantity": 0
+       }
+      ]
+     }
+    },
+    {
+     "id": "gid://shopify/Product/15634729402522",
+     "title": "Kindwater Filtered Shower Head",
+     "handle": "filtered-shower-head",
+     "status": "ACTIVE",
+     "tags": [
+      "shower-filter",
+      "verify-before-launch"
+     ],
+     "totalInventory": 0,
+     "tracksInventory": true,
+     "updatedAt": "2026-12-12T16:43:15Z",
+     "description": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+     "media": {
+      "nodes": []
+     },
+     "variants": {
+      "nodes": [
+       {
+        "id": "gid://shopify/ProductVariant/68770638889114",
+        "title": "Shower head",
+        "price": "39.99",
+        "compareAtPrice": null,
+        "sku": "KW-HEAD-1",
+        "inventoryPolicy": "DENY",
+        "inventoryQuantity": 0
+       },
+       {
+        "id": "gid://shopify/ProductVariant/68770638921882",
+        "title": "Starter set (head + 2 extra cartridges)",
+        "price": "64.99",
+        "compareAtPrice": null,
+        "sku": "KW-SET-3",
+        "inventoryPolicy": "DENY",
+        "inventoryQuantity": 0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "orders": {
+   "nodes": []
+  }
+ }
+}

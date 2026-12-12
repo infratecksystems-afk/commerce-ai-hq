@@ -13,7 +13,7 @@ import threading
 from contextlib import contextmanager
 from pathlib import Path
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 SCHEMA_FILE = Path(__file__).with_name("schema.sql")
 _local = threading.local()
 
@@ -57,6 +57,8 @@ def init(conn: sqlite3.Connection) -> None:
     row = conn.execute("SELECT version FROM schema_version").fetchone()
     if row is None:
         conn.execute("INSERT INTO schema_version(version) VALUES (?)", (SCHEMA_VERSION,))
+    elif row[0] < SCHEMA_VERSION:   # v2 only adds tables (CREATE IF NOT EXISTS above), so upgrading is a version bump
+        conn.execute("UPDATE schema_version SET version=?", (SCHEMA_VERSION,))
     from . import seed  # local import: seed depends on registry modules
 
     seed.seed(conn)

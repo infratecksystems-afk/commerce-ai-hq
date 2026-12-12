@@ -5,6 +5,10 @@
   serve [--host H] [--port P]  run the Command Center (API + dashboard)
   enqueue AGENT TYPE [JSON]    queue a task for an agent
   import FILE.json             load a research file (candidates, evidence, quotes, competitor prices) through the agents
+  import-store FILE.json       load a read-only store capture (store/snapshots/) into the store mirror
+  load-costs FILE.json         load the per-SKU cost basis (store/costs.json) for the pricing guard
+  telegram [--once]            run the owner's Telegram command center (needs TELEGRAM_BOT_TOKEN, TELEGRAM_OWNER_CHAT_ID)
+  launch                       print the launch-readiness checklist
   report                       print the executive report as JSON
   status                       health snapshot
 """
@@ -33,6 +37,11 @@ def main(argv=None):
     e.add_argument("payload", nargs="?", default="{}")
     i = sub.add_parser("import")
     i.add_argument("file")
+    sub.add_parser("import-store").add_argument("file")
+    sub.add_parser("load-costs").add_argument("file")
+    t = sub.add_parser("telegram")
+    t.add_argument("--once", action="store_true")
+    sub.add_parser("launch")
     sub.add_parser("report")
     sub.add_parser("status")
     a = ap.parse_args(argv)
@@ -53,6 +62,24 @@ def main(argv=None):
     elif a.cmd == "import":
         from .research_import import import_file
         print(json.dumps(import_file(conn, a.file), indent=2))
+    elif a.cmd == "import-store":
+        from .store_state import import_capture
+        print(json.dumps(import_capture(conn, a.file)))
+    elif a.cmd == "load-costs":
+        from .store_state import load_costs
+        print(load_costs(conn, a.file), "cost rows loaded")
+    elif a.cmd == "launch":
+        from .launch import checklist
+        print(json.dumps(checklist(conn), indent=2, default=str))
+    elif a.cmd == "telegram":
+        from .telegram import Bot
+        bot = Bot.from_env(conn)
+        if bot is None:
+            sys.exit("TELEGRAM_BOT_TOKEN and TELEGRAM_OWNER_CHAT_ID must be set in the environment")
+        while True:
+            bot.poll_once(0 if a.once else 30)
+            if a.once:
+                break
     elif a.cmd == "report":
         from .agents.master import build_report
         print(json.dumps(build_report(conn), indent=2, default=str))

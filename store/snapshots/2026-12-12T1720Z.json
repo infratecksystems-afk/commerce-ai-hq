@@ -1,0 +1,25 @@
+{
+  "_source": "shopify_connector",
+  "_note": "Read-only Admin GraphQL query run through the claude.ai Shopify connector on 2026-12-12 (full query ~17:15 UTC, re-confirmed unchanged at 17:20 UTC) (this build session cannot reach wnejeq-hg.myshopify.com directly). Contact email and policy text bodies deliberately left out; descriptions reduced to their plain-text length (Shopify `description` field). Only the privacy policy exists; it is in French.",
+  "fetched_at": "2026-12-12T17:20:00+00:00",
+  "shop": {"name": "Ma boutique", "myshopifyDomain": "wnejeq-hg.myshopify.com", "currencyCode": "USD", "ianaTimezone": "America/New_York",
+           "plan": {"publicDisplayName": "Basic", "partnerDevelopment": false}, "setupRequired": false},
+  "policies": [{"type": "PRIVACY_POLICY", "language": "fr", "body_chars": null}],
+  "productsCount": 2,
+  "ordersCount": 0,
+  "products": [
+    {"id": "gid://shopify/Product/15634729402522", "title": "Kindwater Filtered Shower Head", "handle": "filtered-shower-head", "status": "ACTIVE",
+     "tags": ["shower-filter", "verify-before-launch"], "totalInventory": 0, "tracksInventory": true, "media_count": 0, "description_chars": 842,
+     "updatedAt": "2026-12-12T16:43:15Z",
+     "variants": [
+       {"id": "gid://shopify/ProductVariant/68770638889114", "title": "Shower head", "price": "39.99", "compareAtPrice": null, "sku": "KW-HEAD-1", "inventoryPolicy": "DENY", "inventoryQuantity": 0},
+       {"id": "gid://shopify/ProductVariant/68770638921882", "title": "Starter set (head + 2 extra cartridges)", "price": "64.99", "compareAtPrice": null, "sku": "KW-SET-3", "inventoryPolicy": "DENY", "inventoryQuantity": 0}]},
+    {"id": "gid://shopify/Product/15634730254490", "title": "Kindwater Refill Cartridge", "handle": "refill-cartridge", "status": "ACTIVE",
+     "tags": ["refill", "shower-filter", "verify-before-launch"], "totalInventory": 0, "tracksInventory": true, "media_count": 0, "description_chars": 304,
+     "updatedAt": "2026-12-12T16:43:15Z",
+     "variants": [
+       {"id": "gid://shopify/ProductVariant/68770642362522", "title": "1 cartridge", "price": "16.99", "compareAtPrice": null, "sku": "KW-REFILL-1", "inventoryPolicy": "DENY", "inventoryQuantity": 0},
+       {"id": "gid://shopify/ProductVariant/68770642395290", "title": "2 cartridges", "price": "29.99", "compareAtPrice": null, "sku": "KW-REFILL-2", "inventoryPolicy": "DENY", "inventoryQuantity": 0}]}
+  ],
+  "orders": []
+}

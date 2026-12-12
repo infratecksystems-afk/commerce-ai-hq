@@ -1,0 +1,9 @@
+{
+  "_note": "Per-SKU cost basis for the pricing guard. All figures are ESTIMATES from AliExpress search snippets (research pass 5, PR 8); none is a verified supplier quote. Replace with a verified quote once the sample is ordered.",
+  "costs": [
+    {"sku": "KW-HEAD-1",   "unit_cost": 12.82, "shipping_cost": 3.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/w/wholesale-vitamin-c-shower-filter.html", "note": "head from $12.82 (snippet); $3 shipping is an assumption"},
+    {"sku": "KW-SET-3",    "unit_cost": 27.90, "shipping_cost": 4.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256812634571650.html", "note": "$12.82 head + 2 x $7.54 cartridges (snippets); $4 shipping is an assumption"},
+    {"sku": "KW-REFILL-1", "unit_cost": 7.54,  "shipping_cost": 3.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256812634571650.html", "note": "cartridge $7.54 (snippet); $3 shipping is an assumption"},
+    {"sku": "KW-REFILL-2", "unit_cost": 15.08, "shipping_cost": 3.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256812634571650.html", "note": "2 x $7.54 (snippet); $3 shipping is an assumption"}
+  ]
+}
