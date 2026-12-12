@@ -15,3 +15,4 @@
 | Command Center dashboard + API | completed and verified locally |
 | Worker loop | verified locally (`worker --once`); not deployed |
 | Telegram, cloud deployment, Phase 5 agents | planned |
+| Kindwater storefront (Shopify) | partial: theme committed not published, products held at 0 stock, policies drafted; see docs/STORE_BUILD.md |
