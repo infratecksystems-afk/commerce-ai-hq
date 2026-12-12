@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased (2026-12-12) Short videos made in code
+- `marketing_video/`: code-rendered vertical videos (HTML + Playwright + ffmpeg). Week-1 videos 1-3 rendered (21/24/30 s, 1080x1920, silent AAC), captions in `marketing_video/CAPTIONS.md`. No prices, sourced claims only, no AI imagery.
+
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
 - Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.
