@@ -2,6 +2,7 @@
 
 | Item | Status |
 |---|---|
+| Store open for orders (docs/LAUNCH.md) | partial: password off, free US shipping, products active verified; buy button waits for owner's tap; payments unverified; 4 of 5 policies missing |
 | Repo, schema, DB layer | completed and verified (tests) |
 | Task queue (leases, retries, dead letter, idempotency, dependencies, depth limits) | completed and verified |
 | Policy engine, modes, approvals, emergency stop | completed and verified |

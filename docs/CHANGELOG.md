@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased (2026-12-12) Launch
+- `store/costs.json`: cost basis moved to the confirmed supplier's non-sale list prices (free US shipping); test expectations updated.
+- `docs/LAUNCH.md`: purchase blockers checked live, margin table at list cost, safe prices proposed (set $69.99, refill $24.99, 2-pack $38.99).
+
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
 - Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.

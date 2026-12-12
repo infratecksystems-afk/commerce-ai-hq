@@ -72,8 +72,11 @@ def test_pricing_guard_uses_costs_and_owner_floor(conn):
     assert r["status"] == "done", r["error"]
     rows = {s["sku"]: s for s in json.loads(r["result"])["skus"]}
     assert set(rows) == {"KW-HEAD-1", "KW-SET-3", "KW-REFILL-1", "KW-REFILL-2"}
-    # head: 39.99 - 15.82 landed - (1.16+0.30) fees - 1 packing - 3.20 refund reserve = 18.51 (matches research pass 5)
-    assert rows["KW-HEAD-1"]["contribution"] == pytest.approx(18.51, abs=0.01) and rows["KW-HEAD-1"]["status"] == "ok"
+    # head at supplier list cost: 39.99 - 25.15 - (1.16+0.30) fees - 1 packing - 3.20 refund reserve = 9.18
+    assert rows["KW-HEAD-1"]["contribution"] == pytest.approx(9.18, abs=0.01) and rows["KW-HEAD-1"]["status"] == "ok"
+    # at the captured prices the set and refills are under the floor at list cost; safe prices are suggested
+    assert rows["KW-REFILL-2"]["status"] == "below_floor" and rows["KW-REFILL-2"]["min_safe_price"] == pytest.approx(38.0, abs=0.01)
+    assert rows["KW-SET-3"]["min_safe_price"] == pytest.approx(69.15, abs=0.01)
     # every cost is an estimate -> flagged
     assert conn.execute("SELECT COUNT(*) FROM ops_findings WHERE kind='estimated_cost' AND status='open'").fetchone()[0] == 4
     # with a paid-ads cost of $35/order the head falls below the floor and a safe price is suggested
