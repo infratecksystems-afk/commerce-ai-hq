@@ -1,5 +1,7 @@
 # Test results
 
+2026-12-12 (competitor analysis): `python -m pytest -q tests` -> **60 passed** (no code changed). Live storefront checks from the owner's Chrome: 19:30 and 19:36 UTC all four variants `available: false`, cart/add 422 "sold out"; ~19:45 UTC after the launch thread's market + ship-from fix: all `available: true`, cart/add 200, shipping_rates for VA 24210 = Free standard shipping $0.00; cart cleared. Checkout payment page not tested.
+
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
 transport, order monitor, support classification/drafts, launch checklist, Telegram owner-only/once, API endpoints, Wikimedia 429 handling).
