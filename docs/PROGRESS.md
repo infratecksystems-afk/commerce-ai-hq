@@ -15,3 +15,4 @@
 | Command Center dashboard + API | completed and verified locally |
 | Worker loop | verified locally (`worker --once`); not deployed |
 | Telegram, cloud deployment, Phase 5 agents | planned |
+| Short-video content, week 1 (7 TikTok/Reels scripts, schedule, filming guide: `docs/marketing/VIDEO_WEEK_1.md`) | planned (drafts; nothing posted; accounts not created) |
