@@ -8,3 +8,5 @@ with a labelled fixture series, the worker tick, and the API including owner-tok
 Not yet tested live: Wikimedia API, competitor sites, Shopify store, Anthropic API.
 
 2026-12-12 (second research pass): `python -m pytest -q tests` -> **26 passed**. `python -m commerce_hq import research/2026-12-12-second-pass.json` on a scratch DB -> 3 candidates, 0 errors.
+
+2026-12-12 (third research pass): `python -m pytest -q tests` -> **26 passed**. `python -m commerce_hq import research/2026-12-12-third-pass.json` on a scratch DB -> 3 candidates, 0 errors; finance agent: cushion `insufficient_data` (break-even CAC $36.82, ROAS 1.63), perch `insufficient_data` (break-even CAC $28.71, ROAS 1.92), arch pillow `insufficient_data` (no quote); decision agent: all `research_more` (scores 36, 36, 14).

@@ -1,0 +1,162 @@
+{
+ "researched_at": "2026-12-12",
+ "researcher": "claude-code-research-session-3",
+ "_note": "Third pass: adds AliExpress listing-level quotes (search cards, ship-to US) to the second-pass candidates. Quotes are unverified: item pages redirect to www.aliexpress.us, CJ redirects to frontend.cjdropshipping.com, and wikimedia.org is blocked in this session. Prices with a new-shopper discount tag were excluded because they are not repeatable. CAC is unknown, so finance can only give break-even CAC.",
+ "candidates": [
+  {
+   "product_name": "Seat cushion + lumbar pillow combo (memory foam)",
+   "category": "Home office / comfort",
+   "description": "Memory-foam seat cushion and matching lumbar pillow for office or car chairs.",
+   "customer_problem": "Back and tailbone pain from sitting all day at a desk or in a car.",
+   "target_customer": "US desk workers and commuters with lower-back discomfort",
+   "estimated_price": 59.99,
+   "claim": "Everlasting Comfort cushion + lumbar combo sells at $69.99 on Walmart with 4.4/5 from 22.2K ratings (strong proven demand, strong incumbent).",
+   "source_url": "https://www.walmart.com/ip/499929040",
+   "evidence": [
+    {
+     "field": "competition",
+     "kind": "estimate",
+     "claim": "Market leader has 22.2K ratings at $69.99; 16% of ratings are 1-3 stars (reasons not shown). Differentiation would have to come from offer and creative, not product.",
+     "value": 0.4,
+     "source_url": "https://www.walmart.com/ip/499929040"
+    },
+    {
+     "field": "supplier_cost",
+     "kind": "estimate",
+     "claim": "AliExpress search card, ship-to US, sorted by orders, 2026-12-12 16:20 UTC: $15.33 sale price (no new-shopper discount tag), 'Free shipping', 'Fastest delivery in 7 days', 1K+ sold, 4.9 stars from 146 reviews. Card shows the cheapest variant; the item page (which would confirm the seat+lumbar variant price, shipping method and delivery range) redirects to www.aliexpress.us, which this session cannot reach.",
+     "value": 15.33,
+     "source_url": "https://www.aliexpress.com/w/wholesale-seat-cushion-lumbar-pillow-set.html?shipToCountry=US&SortType=total_tranpro_desc"
+    },
+    {
+     "field": "demand",
+     "kind": "estimate",
+     "claim": "Supplier-side demand: the same search shows 1K+ sold on this set and 462 sold on a near-identical listing (3256808802309425). Wikipedia page-view data could not be fetched (wikimedia.org blocked here).",
+     "value": 0.6,
+     "source_url": "https://www.aliexpress.com/w/wholesale-seat-cushion-lumbar-pillow-set.html?shipToCountry=US&SortType=total_tranpro_desc"
+    }
+   ],
+   "competitor_prices": [
+    {
+     "url": "https://www.walmart.com/ip/499929040",
+     "price": 69.99,
+     "currency": "USD",
+     "product_title": "Everlasting Comfort Memory Foam Cushion Combo, Seat and Back Support"
+    }
+   ],
+   "supplier_quotes": [
+    {
+     "supplier": "AliExpress listing 3256808474127348 (Memory Foam Seat Cushion Waist Back Support Pillow Set)",
+     "unit_cost": 15.33,
+     "shipping_cost": 0.0,
+     "ship_days_min": 7,
+     "ship_days_max": null,
+     "moq": 1,
+     "rating": 0.98,
+     "verified": false,
+     "source_url": "https://www.aliexpress.com/item/3256808474127348.html"
+    }
+   ]
+  },
+  {
+   "product_name": "Double-deck cat window perch with stronger mount",
+   "category": "Pet",
+   "description": "Two-level window perch; differentiated by a mount that does not rely on suction cups alone.",
+   "customer_problem": "Multi-cat homes want two sunny lookout spots; the top suction cups on current double perches fail.",
+   "target_customer": "US indoor multi-cat owners",
+   "estimated_price": 54.99,
+   "claim": "K&H EZ Mount Double Stack Kitty Sill sells at $46.98 on Chewy (list $81.99), 4.2/5 from 949 ratings; reviews report top suction cups losing grip.",
+   "source_url": "https://www.chewy.com/kh-pet-products-double-stack-ez/dp/128083",
+   "evidence": [
+    {
+     "field": "customer_problem",
+     "kind": "estimate",
+     "claim": "Review excerpts on Chewy: suction cups losing grip, top cups failing repeatedly, limited room on top level. Same complaint seen on the single perch in the first pass.",
+     "value": 0.65,
+     "source_url": "https://www.chewy.com/kh-pet-products-double-stack-ez/dp/128083"
+    },
+    {
+     "field": "supplier_cost",
+     "kind": "estimate",
+     "claim": "AliExpress search card, ship-to US, sorted by orders, 2026-12-12: $18.99 (no new-shopper tag), 'Free shipping' shown, 'Fastest delivery in 7 days', 1K+ sold, 4.9 from 208 reviews. This is a hanging double-decker bed, NOT the stronger-mount design. Wall/frame-mounted wooden double perches are listed at $48-50 with 0 sales, and a wooden adjustable perch at $28.59 shows 13 sold with no shipping shown.",
+     "value": 18.99,
+     "source_url": "https://www.aliexpress.com/w/wholesale-double-cat-window-perch.html?shipToCountry=US&SortType=total_tranpro_desc"
+    },
+    {
+     "field": "differentiation",
+     "kind": "hypothesis",
+     "claim": "The 'stronger mount' angle has no proven supplier: the only mounts that avoid suction cups are $28-50 cost with almost no sales, leaving thin margin at a $54.99 retail price.",
+     "source_url": "https://www.aliexpress.com/w/wholesale-double-cat-window-perch.html?shipToCountry=US&SortType=total_tranpro_desc"
+    }
+   ],
+   "competitor_prices": [
+    {
+     "url": "https://www.chewy.com/kh-pet-products-double-stack-ez/dp/128083",
+     "price": 46.98,
+     "currency": "USD",
+     "product_title": "K&H Pet Products EZ Mount Double Stack Kitty Sill Cat Window Perch"
+    }
+   ],
+   "supplier_quotes": [
+    {
+     "supplier": "AliExpress listing 3256806851914922 (Cat Hammock Window Bed Double-Decker, hanging mount)",
+     "unit_cost": 18.99,
+     "shipping_cost": 0.0,
+     "ship_days_min": 7,
+     "ship_days_max": null,
+     "moq": 1,
+     "rating": 0.98,
+     "verified": false,
+     "source_url": "https://www.aliexpress.com/item/3256806851914922.html"
+    }
+   ]
+  },
+  {
+   "product_name": "Arched cuddle pillow (arm tunnel, memory foam)",
+   "category": "Sleep / gifts",
+   "description": "Arch-shaped memory-foam pillow with a tunnel for the arm, for side sleepers and couples.",
+   "customer_problem": "Arm goes numb when side-sleeping or cuddling.",
+   "target_customer": "US couples and side sleepers; gift buyers",
+   "estimated_price": 49.99,
+   "claim": "Sharper Image Arched Cuddle Pillow lists at $89.99 ($71.99 with code); Dr. Pillow Arch Comfort Pillow at $37.99 (reg. $49.99) on Target.",
+   "source_url": "https://sharperimage.com/products/arched-cuddle-pillow",
+   "evidence": [
+    {
+     "field": "demand",
+     "kind": "estimate",
+     "claim": "Weak public demand evidence: Target listing has 1 review; Sharper Image shows no reviews. Price band exists ($38-90) but volume unproven.",
+     "value": 0.3,
+     "source_url": "https://www.target.com/p/dr-pillow-arch-comfort-pillow/-/A-87306365"
+    },
+    {
+     "field": "supplier_cost",
+     "kind": "missing",
+     "claim": "No supplier quote reachable."
+    },
+    {
+     "field": "shipping",
+     "kind": "missing",
+     "claim": "About 1-3.3 lb per retail listings; US shipping not quoted."
+    },
+    {
+     "field": "supplier_cost",
+     "kind": "missing",
+     "claim": "AliExpress showed a bot check (captcha) on the arched cuddle pillow search after two searches; stopped rather than work around it. Arm-pillow results seen ($3.07) carried a new-shopper-only price, so not usable."
+    }
+   ],
+   "competitor_prices": [
+    {
+     "url": "https://sharperimage.com/products/arched-cuddle-pillow",
+     "price": 89.99,
+     "currency": "USD",
+     "product_title": "Arched Cuddle Pillow (regular price)"
+    },
+    {
+     "url": "https://www.target.com/p/dr-pillow-arch-comfort-pillow/-/A-87306365",
+     "price": 37.99,
+     "currency": "USD",
+     "product_title": "Dr. Pillow Arch Comfort Pillow"
+    }
+   ]
+  }
+ ]
+}
