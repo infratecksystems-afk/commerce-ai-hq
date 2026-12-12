@@ -1,5 +1,7 @@
 # Test results
 
+2026-12-12 (GitHub skills): `python -m pytest -q tests` -> **32 passed** (skill registry, licences, no executables, marketing-context guardrails).
+
 2026-12-12 (AI skills): `python -m pytest -q tests` -> **28 passed** (adds tests/test_skills.py: skill frontmatter and approval guardrail).
 
 2026-12-12: `python -m pytest -q tests` -> **26 passed**. Covers queue (idempotency, retries, dead letter, dependencies,

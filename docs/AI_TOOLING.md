@@ -25,3 +25,15 @@ Wired in as repo skills under `.claude/skills/`: `shopify-product-listing`, `sto
 | SEO Audit (community), OpenSEO | Marketing plugin `seo-audit` covers this; OpenSEO needs an account and charges for rank tracking. |
 | Poptin email/popups | Vendor plugin that upsells its own service; no subscriber list yet. |
 | ThunderPhone (connected) | AI phone agents bill per call; phone support isn't needed for a small dropshipping store. |
+
+## Second pass: public GitHub skill collections (2026-12-12)
+
+Cloned and read locally; nothing executed. Only Markdown was copied in (see `.claude/skills/VENDORED.md`
+for the pinned commits). All of them read `.claude/product-marketing.md`, which carries our claims and approval rules.
+
+| Collection | Verdict | Why |
+|---|---|---|
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | **Adopted 14 skills**: copywriting, copy-editing, cro, seo-audit, schema, ai-seo, video, social, ad-creative, emails, offers, marketing-psychology, image, popups | Detailed, evidence-first guidance (e.g. "claims must be supportable"). Left out: `.mjs` scripts (one needs a paid ScrapeCreators key), evals, partner tool setup. Paid tools it names (Supermetrics, Composio, Magister, Firecrawl) are not adopted; the maintainer discloses that Magister is his. Skipped skills for SaaS/B2B (paywalls, signup, revops, cold-email, prospecting). |
+| [anthropics/skills](https://github.com/anthropics/skills) (Apache-2.0) | **Adopted `frontend-design`** | Better storefront and landing-page design. docx/pdf/xlsx/pptx/skill-creator are already on the account. |
+| [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) (MIT) | Rejected | 160+ one-file templates with generic text and repeated promotion of the vendor's own product; no store-specific substance beyond what we have. |
+| Directories (awesome-claude-skills, skills.sh, claudemarketplaces) | Used only to find the above | Aggregators, not sources. |
