@@ -31,10 +31,29 @@ Link: https://www.aliexpress.us/item/3256809230136700.html
 | Documents | "User manual (PDF)" linked under Item guides. No safety, NSF or materials certificate on the page | item page |
 | Buyer Q&A | Repeat buyers order only the cartridge later ("the external part is reusable") | Q&A |
 
-## Photos: not used
-Supplier photos were **not** added to the store. One gallery image (S027d50...) carries an Amazon "smile" logo, so the
-listing photos appear to be copied from other brands; AliExpress listings give no licence to reuse them. Product photos
-come from our own sample when it arrives.
+## Photos (updated 2026-12-12 18:45 UTC, owner's decision not to wait for the sample)
+The owner asked to use the supplier's photos now. Every gallery and variant image on the listing was checked; only images
+showing this item plainly, with no logo, brand name, badge or claim text, were used. Uploaded to Shopify with alt text
+that says "supplier photo":
+
+| Image | Used on | Why |
+|---|---|---|
+| Sec12dd7790... (housing cut open, spare cartridge, tape, washers, plain box) | Shower filter (main), Refill cartridge | Clean: no text, no logo |
+| Sb550d7648... (black filter fitted on a shower arm, parts beside it) | Shower filter (second) | Clean: no text, no logo |
+
+Left out:
+| Image | Why |
+|---|---|
+| S027d505d9... ("Easy install" with 3 fitting options) | Carries an Amazon logo: copied from another brand |
+| S7edbb9999... ("Chlorine filter, Cleaner water, Fresher shower") | Performance claim text |
+| Sad0ed754c... ("15 stages filtration" list) | Health claims ("stimulation of the immune system", "removing toxins") |
+| S764c52eb1... and S195eb022e... (20- and 15-stage layer diagrams) | Labels include "antibacterial", "magnetic energy", "medical stone" claims |
+| Se1ebbb277... and S5b359f4267... (variant images) | Same photo as Sec12dd with variant label text on top |
+
+Caveat: the listing already contains a copied photo, so the clean images may also originate elsewhere. The seller was
+**not** messaged about reuse: that needs an AliExpress sign-in, and messages to suppliers need an approved record
+(CLAUDE.md). Replace these with photos of our own sample when it arrives. The theme's "Photos coming soon" text shows only
+when a product has no image, so it no longer appears.
 
 ## Margin check (repo assumptions: 2.9% + $0.30 card fee, $1 handling, 8% refund reserve, no ads, +6% sales tax on supplier cost as an estimate)
 | SKU | Store price | Cost at sale price | Profit/order | Cost at list price | Profit/order |
