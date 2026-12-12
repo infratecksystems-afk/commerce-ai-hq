@@ -14,4 +14,5 @@
 | Simulated Shopify store | simulated, working |
 | Command Center dashboard + API | completed and verified locally |
 | Worker loop | verified locally (`worker --once`); not deployed |
+| Daily shift (scheduled morning + evening runs) | implemented-untested: created, awaiting owner switch-on |
 | Telegram, cloud deployment, Phase 5 agents | planned |
