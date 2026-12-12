@@ -1,0 +1,91 @@
+{
+ "researched_at": "2026-12-12",
+ "researcher": "claude-code-research-session-5",
+ "_note": "Fifth pass: looked beyond paid-social dropshipping (refill/repeat products, search ads, US-brand supply via Shopify Collective, zero-ad-spend channels). Network check 2026-12-12 16:35 UTC: www.aliexpress.us home opens, but every search and item page redirects through login.aliexpress.com (not allowed) and www.aliexpress.com is now refused; frontend.cjdropshipping.com answers 404 at its root (CJ product pages still need an account); wikimedia.org opens but answers 429 'too many requests'; apps.shopify.com and www.shopify.com not allowed. Supplier prices below are search-snippet figures (unverified). Shipping cost on AliExpress items is an ASSUMPTION ($3) where the snippet showed none. Ad costs: Meta median CPA $40.10 (Triple Whale Dec 2025-Nov 2026); Google Shopping derived CPA $34.55 = $0.66 CPC / 1.91% conversion (estimate).",
+ "candidates": [
+  {
+   "product_name": "Vitamin C filtered shower head (15-stage) at $44.99, Meta ads",
+   "category": "Bath / water quality",
+   "description": "Handheld or fixed shower head with a replaceable multi-stage filter cartridge (vitamin C + KDF), sold with refill cartridges every 60-90 days.",
+   "customer_problem": "Hard or chlorinated water leaving dry skin and hair; buyer searches 'shower filter for hard water'.",
+   "target_customer": "US renters and homeowners in hard-water areas, mostly women 25-45 buying for skin and hair",
+   "estimated_price": 44.99,
+   "claim": "AquaBliss High Output Vitamin C Shower Filter SF100 listed at $36.99 on Walmart; its replacement cartridge at $17.99.",
+   "source_url": "https://www.walmart.com/ip/Voesh-Vitamin-C-Shower-Filter-Aromatherapy-Shower-Head-Filter-Blossom-Bliss/1397076909",
+   "evidence": [
+    {"field": "competition", "kind": "estimate", "value": 0.4, "claim": "Jolie (premium brand) replacement filter sells at $36 every 90 days at Urban Outfitters, showing buyers accept paying for refills; generic heads $35-45.", "source_url": "https://www.urbanoutfitters.com/shop/jolie-the-replacement-showerhead-filter"},
+    {"field": "competition", "kind": "estimate", "claim": "US-brand filters on Shopify Collective: Crystal Quest $44.95 (4.3 from 299 ratings), Sentry H2O $109.99 (4.6 from 71), GoodFor $49.00. Retail prices from the Shopify connector, 2026-12-12.", "source_url": "https://help.shopify.com/manual/online-sales-channels/shopify-collective"},
+    {"field": "supplier_cost", "kind": "estimate", "value": 12.82, "claim": "AliExpress vitamin C shower filter search shows items from $12.82 (search snippet, lowest price in 90 days); page itself not reachable here (login.aliexpress.com redirect).", "source_url": "https://www.aliexpress.us/w/wholesale-vitamin-c-shower-filter.html"},
+    {"field": "supplier_cost", "kind": "estimate", "value": 7.54, "claim": "15-stage replacement cartridge listed at $7.54 on AliExpress US (TRAH-2 Store, search snippet).", "source_url": "https://www.aliexpress.us/item/3256812634571650.html"},
+    {"field": "marketing", "kind": "estimate", "claim": "Meta median cost per acquisition $40.10, median AOV $75.74, conversion 1.52% (Triple Whale, Dec 2025-Nov 2026). Stored as est_ad_cost_per_order.", "source_url": "https://triplewhale.com/blog/facebook-ads-benchmarks"},
+    {"field": "demand", "kind": "missing", "claim": "Wikimedia page-view API answered 429 'too many requests' from this network; no direct demand series yet."}
+   ],
+   "competitor_prices": [
+    {"url": "https://www.walmart.com/ip/Voesh-Vitamin-C-Shower-Filter-Aromatherapy-Shower-Head-Filter-Blossom-Bliss/1397076909", "price": 36.99, "currency": "USD", "product_title": "AquaBliss High Output Vitamin C Shower Filter SF100 (search snippet)"}
+   ],
+   "supplier_quotes": [
+    {"supplier": "AliExpress vitamin C shower filter (search snippet; shipping $3 is an assumption)", "unit_cost": 12.82, "shipping_cost": 3.0, "ship_days_min": 7, "ship_days_max": 15, "moq": 1, "rating": 0.5, "verified": false, "source_url": "https://www.aliexpress.us/w/wholesale-vitamin-c-shower-filter.html"}
+   ],
+   "est_ad_cost_per_order": 40.10
+  },
+  {
+   "product_name": "Shower filter starter kit (head + 2 refills) at $64.99, Google Shopping ads",
+   "category": "Bath / water quality",
+   "description": "Same filtered shower head bundled with two extra cartridges (about 6 months of filtering), sold through Google Shopping search ads.",
+   "customer_problem": "Hard or chlorinated water; buyer wants a set-and-forget kit rather than reordering.",
+   "target_customer": "US hard-water households searching for a shower filter",
+   "estimated_price": 64.99,
+   "claim": "Buying AquaBliss head ($36.99) plus two cartridges ($17.99 each) separately costs $72.97, so a $64.99 kit reads as a saving.",
+   "source_url": "https://www.walmart.com/ip/Voesh-Vitamin-C-Shower-Filter-Aromatherapy-Shower-Head-Filter-Blossom-Bliss/1397076909",
+   "evidence": [
+    {"field": "supplier_cost", "kind": "estimate", "value": 27.90, "claim": "Kit cost = $12.82 head + 2 x $7.54 cartridges (search snippets, unverified).", "source_url": "https://www.aliexpress.us/item/3256812634571650.html"},
+    {"field": "marketing", "kind": "estimate", "claim": "Google Shopping average CPC $0.66 and conversion 1.91% across ecommerce, so about $34.55 per sale (derived estimate, vendor blog figures).", "source_url": "https://dev.to/rogozano/average-cpc-ecommerce-google-ads-2026-shopping-ads-benchmarks-conversion-rate-data-7dg"},
+    {"field": "competition", "kind": "estimate", "value": 0.4, "claim": "Generic 4-pack vitamin C cartridges sell $21.95-$64.92 at Walmart/Home Depot, so refills alone are cheap to buy elsewhere; repeat orders are not assured.", "source_url": "https://www.homedepot.com/p/Lukvuzo-20-Stage-Shower-Filter-Replacement-Water-Filter-Cartridge-with-Vitamin-C-4-Pack-HSPH007FS153/330752657"}
+   ],
+   "competitor_prices": [
+    {"url": "https://www.homedepot.com/p/Lukvuzo-20-Stage-Shower-Filter-Replacement-Water-Filter-Cartridge-with-Vitamin-C-4-Pack-HSPH007FS153/330752657", "price": 64.92, "currency": "USD", "product_title": "Lukvuzo 20-stage vitamin C cartridge 4-pack (search snippet)"}
+   ],
+   "supplier_quotes": [
+    {"supplier": "AliExpress head + 2 cartridges (search snippets; shipping $4 is an assumption)", "unit_cost": 27.90, "shipping_cost": 4.0, "ship_days_min": 7, "ship_days_max": 15, "moq": 1, "rating": 0.5, "verified": false, "source_url": "https://www.aliexpress.us/item/3256812634571650.html"}
+   ],
+   "est_ad_cost_per_order": 34.55
+  },
+  {
+   "product_name": "Vitamin C filtered shower head at $39.99, no ad spend (search listings and short video only)",
+   "category": "Bath / water quality",
+   "description": "Same product sold only through free channels: Google free product listings, organic short video, Pinterest. Ad cost per order set to $0 as an assumption; sales volume unknown.",
+   "customer_problem": "Hard or chlorinated water leaving dry skin and hair.",
+   "target_customer": "US hard-water households",
+   "estimated_price": 39.99,
+   "claim": "Priced near AquaBliss ($36.99) so the price is believable without a brand.",
+   "source_url": "https://www.walmart.com/ip/Voesh-Vitamin-C-Shower-Filter-Aromatherapy-Shower-Head-Filter-Blossom-Bliss/1397076909",
+   "evidence": [
+    {"field": "marketing", "kind": "hypothesis", "claim": "Assumption: $0 paid acquisition. Volume from free channels is unknown and may be near zero for a new store."},
+    {"field": "supplier_cost", "kind": "estimate", "value": 12.82, "claim": "AliExpress search snippet, from $12.82.", "source_url": "https://www.aliexpress.us/w/wholesale-vitamin-c-shower-filter.html"}
+   ],
+   "supplier_quotes": [
+    {"supplier": "AliExpress vitamin C shower filter (search snippet; shipping $3 is an assumption)", "unit_cost": 12.82, "shipping_cost": 3.0, "ship_days_min": 7, "ship_days_max": 15, "moq": 1, "rating": 0.5, "verified": false, "source_url": "https://www.aliexpress.us/w/wholesale-vitamin-c-shower-filter.html"}
+   ],
+   "est_ad_cost_per_order": 0.0
+  },
+  {
+   "product_name": "Fulton Classic Insole via Shopify Collective at $48, no ad spend",
+   "category": "Footwear / foot comfort",
+   "description": "US brand cork arch-support insole, listed on Shopify Collective; the brand ships the order, the store keeps the retailer margin.",
+   "customer_problem": "Flat or aching feet and arch pain from standing or walking.",
+   "target_customer": "US adults on their feet all day",
+   "estimated_price": 48.0,
+   "claim": "Fulton Classic Insole, $48.00 retail, 4.5 from 2,089 ratings (Shopify Collective listing via the Shopify connector, 2026-12-12).",
+   "source_url": "https://help.shopify.com/manual/online-sales-channels/shopify-collective",
+   "evidence": [
+    {"field": "supplier_cost", "kind": "estimate", "value": 33.60, "claim": "Shopify says Collective supplier margins usually run about 20-40%; 30% assumed, so cost to the store is $33.60. Real margin shows only after the free Collective app is installed.", "source_url": "https://changelog.shopify.com/posts/collective-retailer-margins-now-support-decimal-points"},
+    {"field": "competition", "kind": "estimate", "value": 0.5, "claim": "Brand-set retail price, so the price is believable by definition; the brand also sells it directly, so our store adds little unless it has its own audience.", "source_url": "https://help.shopify.com/manual/online-sales-channels/shopify-collective"},
+    {"field": "marketing", "kind": "hypothesis", "claim": "Assumption: $0 paid acquisition. At $40 per sale from Meta ads this would lose money on every order."}
+   ],
+   "supplier_quotes": [
+    {"supplier": "Fulton via Shopify Collective (30% margin assumed; US brand ships)", "unit_cost": 33.60, "shipping_cost": 0.0, "ship_days_min": 3, "ship_days_max": 7, "moq": 1, "rating": 0.9, "verified": false, "source_url": "https://help.shopify.com/manual/online-sales-channels/shopify-collective"}
+   ],
+   "est_ad_cost_per_order": 0.0
+  }
+ ]
+}
