@@ -6,3 +6,5 @@ trend classes, finance verdicts, scoring gates, connectors (Wikimedia parse, JSO
 credentials + draft via mock), AI budgets/cache, the full pipeline (scan -> discovery -> finance -> decision -> QA)
 with a labelled fixture series, the worker tick, and the API including owner-token enforcement.
 Not yet tested live: Wikimedia API, competitor sites, Shopify store, Anthropic API.
+
+2026-12-12 (second research pass): `python -m pytest -q tests` -> **26 passed**. `python -m commerce_hq import research/2026-12-12-second-pass.json` on a scratch DB -> 3 candidates, 0 errors.

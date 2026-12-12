@@ -8,3 +8,4 @@
 | Selling for real | paid Shopify plan, payment setup, legal checklist, launch approval | later, with cost |
 | 24/7 worker | hosting choice and approval if paid | later |
 | Supplier API | supplier account (e.g. CJdropshipping) | later |
+| Supplier quotes with US shipping | `aliexpress.us`, `aliexpress.com`, `cjdropshipping.com` reachable from a research session | add those hosts to the `commerce-ai-hq` environment's allowed domains and start research threads on that environment |

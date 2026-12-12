@@ -15,3 +15,4 @@
 | Command Center dashboard + API | completed and verified locally |
 | Worker loop | verified locally (`worker --once`); not deployed |
 | Telegram, cloud deployment, Phase 5 agents | planned |
+| Product research, second pass ($45-90 band) | partial: 3 candidates with sourced retail prices; supplier + US shipping quotes blocked (aliexpress/alibaba/cjdropshipping not reachable from the Default environment) |
