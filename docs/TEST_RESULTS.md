@@ -14,6 +14,9 @@ Live run `python scripts/shopify_live_check.py` on the `commerce-ai-hq` env, 16:
 `[blocked] environment variables: missing: SHOPIFY_CLIENT_SECRET`. Network probe to
 `https://wnejeq-hg.myshopify.com/admin/oauth/access_token` without a secret returned HTTP 400 "Oauth error invalid_request"
 (expected), so the host is reachable. Token grant, shop read and product read: not run.
+2026-12-12 (GitHub skills): `python -m pytest -q tests` -> **32 passed** (skill registry, licences, no executables, marketing-context guardrails).
+
+2026-12-12 (AI skills): `python -m pytest -q tests` -> **28 passed** (adds tests/test_skills.py: skill frontmatter and approval guardrail).
 
 2026-12-12: `python -m pytest -q tests` -> **26 passed**. Covers queue (idempotency, retries, dead letter, dependencies,
 lease recovery, depth limits), policy (modes, approvals, emergency stop, permissions), memory injection quarantine,
