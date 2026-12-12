@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-12-12) Owner overview page
+- `docs/overview/index.html`: one-page, plain-words overview for the owner (order flow, agents by real status, daily shifts, on/off switches, money per sale, owner steps). Published as artifact https://claude.ai/artifact/HXeV3uQqJru6ewse67zYVx. Live facts sit in one JSON block.
+- Shift playbook: new OWNER OVERVIEW PAGE step; shifts refresh only that JSON block with real numbers.
+
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
 - Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.
