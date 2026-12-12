@@ -1,0 +1,58 @@
+{
+  "researched_at": "2026-12-12",
+  "researcher": "claude-code-research-session",
+  "_note": "Values read from public pages via a web-fetch summary on 2026-12-12 (some pages were cached copies from Oct 2026). All are estimates until re-checked on the page. Supplier costs exclude shipping, so no supplier quote is recorded yet.",
+  "candidates": [
+    {
+      "product_name": "Cordless cat window perch",
+      "category": "Pet",
+      "description": "Foldable window-mounted cat bed held by suction cups.",
+      "customer_problem": "Indoor cats want a sunny lookout; sill space is limited and corded hammocks get chewed.",
+      "target_customer": "US indoor cat owners in apartments",
+      "estimated_price": 34.99,
+      "claim": "Comparable cordless perch sells at $32.99 (list $36.99) on Chewy, 4.2/5 from 50 ratings.",
+      "source_url": "https://www.chewy.com/luli-cat-cat-window-perch-blue/dp/2085926",
+      "evidence": [
+        {"field": "customer_problem", "kind": "estimate", "claim": "Review complaints on the Chewy listing: suction cups pulling off, real width 24in vs listed 20.5in, thin seat fabric. Differentiation room: stronger mount, honest sizing.", "value": 0.6, "source_url": "https://www.chewy.com/luli-cat-cat-window-perch-blue/dp/2085926"},
+        {"field": "problem_differentiation", "kind": "hypothesis", "claim": "Better suction mount + accurate size guide could beat review complaints.", "value": 0.5},
+        {"field": "supplier_cost", "kind": "estimate", "claim": "Alibaba listing (Hangzhou Hachong) $10.21-10.63 per unit, MOQ 2, shipping not included.", "value": 10.63, "source_url": "https://www.alibaba.com/discover/window-perch-cats.html"},
+        {"field": "shipping", "kind": "missing", "claim": "Shipping cost and time to US not yet quoted."}
+      ],
+      "competitor_prices": [
+        {"url": "https://www.chewy.com/luli-cat-cat-window-perch-blue/dp/2085926", "price": 32.99, "currency": "USD", "product_title": "Luli & Cat Cat Window Perch"}
+      ]
+    },
+    {
+      "product_name": "Under-desk cable management tray",
+      "category": "Office",
+      "description": "Steel tray mounted under a desk to hold power strips and cables.",
+      "customer_problem": "Messy cables under desks in home offices.",
+      "target_customer": "Home-office and standing-desk owners",
+      "estimated_price": 29.99,
+      "claim": "VIVO 17in tray sells at $29.99 on Walmart, 4.3/5 from 8 ratings.",
+      "source_url": "https://www.walmart.com/ip/VIVO-White-Under-Desk-17-Cable-Management-Tray-Wire-Organizer-Cord-Holder/591549882",
+      "evidence": [
+        {"field": "supplier_cost", "kind": "missing", "claim": "No supplier quote yet."}
+      ],
+      "competitor_prices": [
+        {"url": "https://www.walmart.com/ip/VIVO-White-Under-Desk-17-Cable-Management-Tray-Wire-Organizer-Cord-Holder/591549882", "price": 29.99, "currency": "USD", "product_title": "VIVO Under Desk 17in Cable Management Tray"}
+      ]
+    },
+    {
+      "product_name": "Portable dog paw washer cup",
+      "category": "Pet",
+      "description": "Cup with silicone bristles to clean muddy paws before entering the house.",
+      "customer_problem": "Dogs track mud indoors after walks.",
+      "target_customer": "Dog owners with yards or rainy-climate walks",
+      "estimated_price": 19.99,
+      "claim": "Dexas MudBuster small listed at $12.95 on Walmart (out of stock at time of capture).",
+      "source_url": "https://www.walmart.com/ip/Dexas-Mudbuster-Pet-Paw-Washer-for-Dogs-Small-Paw-Blue/5286844114",
+      "evidence": [
+        {"field": "supplier_cost", "kind": "missing", "claim": "No supplier quote yet."}
+      ],
+      "competitor_prices": [
+        {"url": "https://www.walmart.com/ip/Dexas-Mudbuster-Pet-Paw-Washer-for-Dogs-Small-Paw-Blue/5286844114", "price": 12.95, "currency": "USD", "product_title": "Dexas MudBuster Pet Paw Washer, Small"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commerce AI HQ</title>
+<meta name="claude:search" content="Command Center dashboard for Commerce AI HQ, an AI agent system that researches e-commerce product opportunities. Sidebar sections show agents, market trends, opportunities, decisions, finance, system health and owner controls. Clean light and dark admin layout with tiles and tables.">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="side" aria-label="Sections">
+    <div class="brand">Commerce AI HQ</div>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+    <ul id="nav"></ul>
+    <div class="side-foot">
+      <button id="theme" class="ghost">Toggle dark / light</button>
+    </div>
+  </nav>
+  <main>
+    <header class="top">
+      <h1 id="title">Overview</h1>
+      <div class="pills" id="pills"></div>
+    </header>
+    <section id="view" aria-live="polite"></section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
