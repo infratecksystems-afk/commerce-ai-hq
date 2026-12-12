@@ -12,6 +12,7 @@ const fmt$ = (v) => (v == null ? "—" : "$" + Number(v).toLocaleString(undefine
 const pct = (v) => (v == null ? "—" : (v * 100).toFixed(0) + "%");
 const when = (t) => (t ? new Date(t).toLocaleString() : "—");
 const SNAP = window.SNAPSHOT || null;
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage unavailable */ } } };
 
 async function api(path, opts) {
   if (SNAP) {
@@ -21,7 +22,7 @@ async function api(path, opts) {
     return SNAP[key];
   }
   const headers = { "Content-Type": "application/json" };
-  const tok = localStorage.getItem("ownerToken");
+  const tok = store.get("ownerToken");
   if (tok) headers.Authorization = "Bearer " + tok;
   const r = await fetch(path, { headers, ...(opts || {}) });
   if (!r.ok) throw new Error(`${r.status} ${(await r.text()).slice(0, 200)}`);
@@ -252,7 +253,7 @@ const VIEWS = {
 async function setMode() { await act("/api/control/mode", { mode: $("#mode").value }); }
 async function estop(active) { await act("/api/control/emergency-stop", { active, reason: active ? "owner pressed stop" : "owner cleared" }); }
 async function retryTask(id) { await act(`/api/tasks/${id}/retry`, {}); }
-function saveTok() { localStorage.setItem("ownerToken", $("#tok").value); alertMsg("Saved."); }
+function saveTok() { store.set("ownerToken", $("#tok").value); alertMsg("Saved."); }
 function alertMsg(m) { const p = $("#pills"); p.insertAdjacentHTML("afterbegin", `<span class="pill">${esc(m)}</span>`); setTimeout(() => p.firstChild && p.firstChild.remove(), 4000); }
 async function act(path, body) {
   try { await api(path, { method: "POST", body: JSON.stringify(body) }); alertMsg("Done."); route(); } catch (e) { alertMsg(e.message); }
@@ -290,9 +291,9 @@ document.addEventListener("mousemove", (e) => {
   tip.textContent = t.getAttribute("data-tip"); tip.style.display = "block";
   tip.style.left = e.clientX + 12 + "px"; tip.style.top = e.clientY + 12 + "px";
 });
-const savedTheme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+const savedTheme = store.get("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
 document.documentElement.dataset.theme = savedTheme;
-$("#theme").onclick = () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; localStorage.setItem("theme", t); };
+$("#theme").onclick = () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; store.set("theme", t); };
 window.addEventListener("hashchange", route);
 route();
 if (!SNAP) setInterval(() => { if (!document.hidden && ["overview", "activity", "health", "agents"].includes((location.hash.slice(1) || "overview").split("/")[0])) route(); }, 30000);
