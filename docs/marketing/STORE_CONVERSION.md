@@ -73,7 +73,11 @@ sign in with the Google account you want to own the listings, let the app **crea
 choose United States, and accept Google's terms. Then tell us; we check the product feed and fix any warnings.
 Do not connect Google Ads or add a payment method: ads are not approved.
 
-## Video scripts to change (docs/marketing/VIDEO_WEEK_1.md, PR 11, written for a handheld head)
+## Video scripts (docs/marketing/VIDEO_WEEK_1.md)
+**Done 2026-12-12 18:30 UTC:** the changes below are applied in this PR's copy of VIDEO_WEEK_1.md (supersedes PR 11's
+version) and in the project folder copy. Prices were taken off the on-screen text: check them in the store on posting day.
+
+Original flags (PR 11 was written for a handheld head):
 | Script | Change needed |
 |---|---|
 | Bio (owner step 3) | "Vitamin C filtered shower heads" -> "Vitamin C shower filters. Keep your own shower head." |
