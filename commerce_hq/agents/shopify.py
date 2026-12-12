@@ -29,13 +29,15 @@ def capability_check(ctx: Context) -> dict:
     real = shop.AdminGraphQL.from_env(ctx.conn)
     if real is None:
         status_real = "blocked"
-        note = "No Shopify credentials yet: owner must create a dev store + Dev Dashboard app (see BLOCKERS.md)."
+        import os
+        missing = [v for v in ("SHOPIFY_SHOP", "SHOPIFY_CLIENT_ID", "SHOPIFY_CLIENT_SECRET") if not os.environ.get(v)]
+        note = f"Missing environment variable(s): {', '.join(missing)} (see BLOCKERS.md)."
     else:
         try:
             real.list_products(1)
             status_real, note = "tested", f"read_products OK against {real.shop}"
         except Exception as e:  # noqa: BLE001
-            status_real, note = "blocked", f"credential present but call failed: {type(e).__name__}"
+            status_real, note = "blocked", f"credential present but call failed: {type(e).__name__}: {str(e)[:200]}"
     for cap in ("read_products", "create_draft_product", "archive_product"):
         ctx.conn.execute("INSERT INTO integrations(integration,capability,status,notes,checked_at) VALUES (?,?,?,?,?) "
                          "ON CONFLICT(integration,capability) DO UPDATE SET status=excluded.status, notes=excluded.notes, checked_at=excluded.checked_at",

@@ -1,5 +1,12 @@
 # Test results
 
+2026-12-12 (0.1.1): `python -m pytest -q tests` -> **27 passed** (new: live-check script with missing secret,
+Shopify OAuth error and secret masking, read-only happy path via mock).
+Live run `python scripts/shopify_live_check.py` on the `commerce-ai-hq` env, 16:15 UTC:
+`[blocked] environment variables: missing: SHOPIFY_CLIENT_SECRET`. Network probe to
+`https://wnejeq-hg.myshopify.com/admin/oauth/access_token` without a secret returned HTTP 400 "Oauth error invalid_request"
+(expected), so the host is reachable. Token grant, shop read and product read: not run.
+
 2026-12-12: `python -m pytest -q tests` -> **26 passed**. Covers queue (idempotency, retries, dead letter, dependencies,
 lease recovery, depth limits), policy (modes, approvals, emergency stop, permissions), memory injection quarantine,
 trend classes, finance verdicts, scoring gates, connectors (Wikimedia parse, JSON-LD, robots.txt, Shopify client

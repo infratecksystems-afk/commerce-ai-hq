@@ -1,5 +1,6 @@
 """Core tests. Test fixtures are labelled as fixtures; none of this data reaches the real database."""
 import json
+from pathlib import Path
 
 import httpx
 import pytest
@@ -345,3 +346,28 @@ def test_api_reads_and_owner_writes(monkeypatch, tmp_path):
     assert c.get("/api/overview").json()["emergency_stop"] is True
     assert c.post("/api/control/mode", json={"mode": "autopilot"}, headers=h).status_code == 409
     api._conn = None
+
+
+def test_shopify_live_check_reports_missing_secret_and_hides_it():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("live", Path(__file__).resolve().parents[1] / "scripts" / "shopify_live_check.py")
+    live = importlib.util.module_from_spec(spec); spec.loader.exec_module(live)
+    res = live.run({"SHOPIFY_SHOP": "wnejeq-hg", "SHOPIFY_CLIENT_ID": "id"})
+    assert not res["ok"] and res["steps"][0]["detail"] == "missing: SHOPIFY_CLIENT_SECRET"
+
+    def denied(req):
+        return httpx.Response(400, text="<html><title>400 - Oauth error invalid_request</title>topsecret</html>")
+    res = live.run({"SHOPIFY_SHOP": "s", "SHOPIFY_CLIENT_ID": "id", "SHOPIFY_CLIENT_SECRET": "topsecret"}, httpx.MockTransport(denied))
+    assert res["steps"][1]["status"] == "failed" and "Oauth error invalid_request" in res["steps"][1]["detail"]
+    assert "topsecret" not in json.dumps(res)
+
+    def ok(req):
+        if req.url.path == "/admin/oauth/access_token":
+            return httpx.Response(200, json={"access_token": "tok", "expires_in": 86399})
+        q = json.loads(req.content)["query"]
+        assert "mutation" not in q                     # read-only check
+        if "ShopInfo" in q:
+            return httpx.Response(200, json={"data": {"shop": {"name": "Ma boutique"}, "productsCount": {"count": 0}, "locations": {"nodes": []}}})
+        return httpx.Response(200, json={"data": {"products": {"nodes": []}}})
+    res = live.run({"SHOPIFY_SHOP": "s", "SHOPIFY_CLIENT_ID": "id", "SHOPIFY_CLIENT_SECRET": "x"}, httpx.MockTransport(ok))
+    assert res["ok"] and [s["status"] for s in res["steps"]] == ["passed"] * 4

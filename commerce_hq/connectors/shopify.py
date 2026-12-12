@@ -5,12 +5,14 @@ SimulatedStore   DB-backed stand-in used until a real development store is conne
 AdminGraphQL     Real Admin GraphQL API client (version pinned below). Authentication uses the client credentials
                  grant for a Dev Dashboard app installed on a store in the owner's organization (tokens expire
                  after ~24h and are re-requested). Credentials come only from environment variables / secret store.
-                 Status: implemented, NOT yet tested against a store (no credentials yet).
+                 Status: implemented; live check (scripts/shopify_live_check.py) blocked on 2026-12-12 because
+                 SHOPIFY_CLIENT_SECRET was not in the environment. See docs/INTEGRATIONS.md.
 Only least-privilege scopes are needed: read_products, write_products (drafts/archive), later read_orders.
 """
 from __future__ import annotations
 
 import os
+import re
 import time
 
 import httpx
@@ -25,6 +27,13 @@ query Products($first: Int!) {
     nodes { id title status updatedAt totalInventory
             variants(first: 1) { nodes { price } } }
   }
+}"""
+
+SHOP_QUERY = """
+query ShopInfo {
+  shop { name myshopifyDomain currencyCode plan { displayName partnerDevelopment shopifyPlus } }
+  productsCount { count }
+  locations(first: 5) { nodes { name isActive } }
 }"""
 
 PRODUCT_CREATE = """
@@ -46,6 +55,18 @@ mutation Archive($product: ProductUpdateInput!) {
 
 class ShopifyError(Exception):
     pass
+
+
+def _safe_error(r, secret: str | None) -> str:
+    """Shopify's own error text (useful to tell 'app not installed' from 'shop not allowed'), never the secret."""
+    try:
+        b = r.json()
+        msg = b.get("error_description") or b.get("error") or b.get("errors") or b
+    except ValueError:
+        m = re.search(r"<title>(.*?)</title>", r.text, re.S)   # Shopify answers OAuth errors with an HTML page
+        msg = m.group(1).strip() if m else r.text
+    msg = str(msg)[:300]
+    return msg.replace(secret, "***") if secret else msg
 
 
 class SimulatedStore:
@@ -110,7 +131,7 @@ class AdminGraphQL:
             r = c.post(f"https://{self.shop}/admin/oauth/access_token",
                        data={"grant_type": "client_credentials", "client_id": self._cid, "client_secret": self._secret})
         if r.status_code != 200:
-            raise ShopifyError(f"token request failed: HTTP {r.status_code}")
+            raise ShopifyError(f"token request failed: HTTP {r.status_code}: {_safe_error(r, self._secret)}")
         body = r.json()
         self._token = body["access_token"]
         self._token_exp = time.time() + float(body.get("expires_in", 86399))
@@ -136,6 +157,10 @@ class AdminGraphQL:
                 raise ShopifyError("; ".join(e.get("message", "") for e in errs)[:500])
             return body["data"]
         raise ShopifyError("Shopify API kept throttling or failing after 3 attempts")
+
+    def shop_info(self) -> dict:
+        """Read-only: store name, plan, product count, locations."""
+        return self.graphql(SHOP_QUERY, {})
 
     def list_products(self, first: int = 50) -> list[dict]:
         nodes = self.graphql(PRODUCTS_QUERY, {"first": first})["products"]["nodes"]
