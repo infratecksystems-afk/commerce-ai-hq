@@ -15,3 +15,4 @@
 | Command Center dashboard + API | completed and verified locally |
 | Worker loop | verified locally (`worker --once`); not deployed |
 | Telegram, cloud deployment, Phase 5 agents | planned |
+| AI selling skills (`.claude/skills/`: listing, launch readiness, ad creative, support reply) + tooling register (docs/AI_TOOLING.md) | implemented-untested: skill files tested for format/guardrails; not yet run on the live store (Shopify connector needs reconnect) |
