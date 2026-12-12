@@ -89,7 +89,8 @@ def score(facts: dict, weights: dict | None = None, restricted: list[str] | None
     elif any(v == "unknown" for v in g.values()) and decision in ("high_priority", "candidate_for_test"):
         decision = "research_more"
         reasons.append("mandatory checks not yet verified: " + ", ".join(k for k, v in g.items() if v == "unknown"))
-    if coverage < 0.6 and decision in ("high_priority", "candidate_for_test"):
+    if coverage < 0.6 and decision != "reject":
+        # too little data to judge either way: a low score here means "unknown", not "bad"
         decision = "research_more"
         reasons.append(f"only {coverage:.0%} of the score is backed by data")
     if total < 65 and coverage >= 0.6 and decision == "monitor" and total < 40:

@@ -175,6 +175,7 @@ def test_score_gates_override_high_score():
 def test_missing_data_scores_zero_and_lowers_confidence():
     s = scoring.score({"category": "x"})
     assert s["total"] == 0 and s["confidence"] == 0 and len(s["missing"]) == 8
+    assert s["decision"] == "research_more"          # missing data is "unknown", not "bad"
 
 
 # ---------- connectors ----------
@@ -287,7 +288,7 @@ def test_pipeline_from_trend_to_qa(conn, monkeypatch):
     fa = db.one(conn, "SELECT verdict FROM financial_analyses WHERE opportunity_id=?", (oid,))
     assert fa["verdict"] == "viable"
     # legal/ip/authenticity unknown -> cannot be a test candidate
-    assert d["decision"] in ("research_more", "monitor")
+    assert d["decision"] == "research_more"
     assert db.one(conn, "SELECT COUNT(*) n FROM tasks WHERE status='dead'")["n"] == 0
     # activity is real: every row ties to an action that happened
     assert db.one(conn, "SELECT COUNT(*) n FROM activity WHERE action='decision_recorded'")["n"] >= 1
