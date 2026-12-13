@@ -43,3 +43,36 @@ Guide SEO title tags: all 9 articles already had `global.title_tag` (earlier not
 - Supplier photos edited in code (PIL, script copied to project files `commerce-ai-hq/photos/edited/edit.py`): white background flood-filled to the brand sand colour #EDE4D6 (white refill cartridge masked and kept white), plus a close-up crop of the cartridge layers. No AI-drawn product; the product pixels are the supplier's.
 - Uploaded via stagedUploadsCreate; Shower filter media now: cut-open on sand, fitted on sand, cartridge close-up. Refill: cut-open on sand, close-up. Old white versions detached from the products (kept in Files; the home hero still uses the white fitted photo inside its white card).
 - Alt text says "supplier photo, background recolored" / "crop of supplier photo".
+
+## Conversion lab (growth directive part 5), 2026-12-13 01:10 UTC
+
+Product page against the directive's nine questions (phone, screenshots in project files `store-preview/cro-2026-12-13/`):
+
+| Question | On the page? | Where |
+|---|---|---|
+| What it is | yes | title, first description line, photos |
+| What it does (verified) | yes | "Inside the cartridge": vitamin C reacts with chlorine (USDA Forest Service); no removal percentages |
+| Why buy it | yes | keep your own shower head, refills, free shipping |
+| Does it fit | yes, but no dimensions | "Will it fit?" + photo fit-check note; length/thread size unknown until the sample |
+| How it installs | yes | 3 steps + install guide |
+| What's included | yes | "What's in the box" (supplier listing; verify on sample) |
+| Cost | yes | price; **now also the Starter set price in the pick note** (Baymard: show price differences on options) |
+| When it arrives | **improved** | was "10 to 20 days"; now a date range ("most orders arrive between Dec 23 and Jan 2"), computed from today |
+| Returns | yes | 30-day returns under the button |
+
+Fixes in theme commit 77b9a3d6 (waiting for the grouped publish tap): delivery date range, Starter set price,
+keyboard focus outlines switched from sage (3.1:1 on the page background, below 3:1 on sand) to the text colour (13:1).
+
+Accessibility spot checks (WCAG 2.2 AA): body text 13.2:1; muted text 8.2:1; hero secondary text at 70% opacity on sand 4.97:1
+(passes 4.5:1); step numbers in sage 3.1:1 are 64 px (large text, 3:1 ok); one h1 per page; email field has a label.
+
+Not done, and why:
+- **PageSpeed Insights / Lighthouse: blocked.** The keyless PSI API returned "Queries per day quota exceeded" (shared
+  quota), and the store host wnejeq-hg.myshopify.com is refused by this cloud environment's network, so a local
+  Lighthouse run can't reach it. Unblock: owner adds the store host to the environment allowlist, or a PSI API key in
+  the environment. Static check instead: hero image eager + fetchpriority high, gallery and cards lazy-loaded, no
+  popups, the only extra script is the cart refill form (plain HTML, no JS).
+- **Tablet view:** the screenshot tool only renders 390 px and 1440 px. Needs the allowlist above for Playwright at 768 px.
+- **Checkout:** not exercised (placing an order is a commercial action; store host blocked).
+- Material design changes are committed on the live theme without publishing (visitors see nothing until the owner's
+  tap), which keeps them as reviewable as a separate unpublished theme, without duplicating the theme.
