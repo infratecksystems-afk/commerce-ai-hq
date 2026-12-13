@@ -219,6 +219,9 @@ def scan_orders(ctx: Context) -> dict:
         found.add((kind, subject))
 
     for o in store_state.orders(ctx.conn, limit=1000):
+        if o.get("test"):          # Shopify test order (bogus gateway / test mode): never a real customer
+            summary["test_orders_skipped"] = summary.get("test_orders_skipped", 0) + 1
+            continue
         summary["orders"] += 1
         age_h = (now - dt.datetime.fromisoformat(o["created_at"].replace("Z", "+00:00"))).total_seconds() / 3600
         fin, ful, sim = (o["financial_status"] or "").upper(), (o["fulfillment_status"] or "").upper(), bool(o["simulated"])

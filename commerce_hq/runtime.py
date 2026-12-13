@@ -17,6 +17,11 @@ from .agents import REGISTRY
 from .agents.base import Context, TaskInputError
 
 
+def is_network_policy_block(e: BaseException) -> bool:
+    text = f"{type(e).__name__}: {e}"
+    return "agent proxy" in text or "Host not in allowlist" in text
+
+
 def run_task(conn, task: dict) -> str:
     spec = REGISTRY.get(task["agent_id"])
     handler = spec.handlers.get(task["type"]) if spec else None
@@ -35,7 +40,9 @@ def run_task(conn, task: dict) -> str:
     except (TaskInputError, PermissionError) as e:
         outcome = taskqueue.fail(conn, task["id"], f"{type(e).__name__}: {e}", retryable=False)
     except Exception as e:  # noqa: BLE001 - every failure is recorded, then retried or dead-lettered
-        outcome = taskqueue.fail(conn, task["id"], f"{type(e).__name__}: {e}\n{traceback.format_exc(limit=3)}")
+        # A host refused by the network policy will be refused again: retrying only repeats the failure.
+        retryable = not is_network_policy_block(e)
+        outcome = taskqueue.fail(conn, task["id"], f"{type(e).__name__}: {e}\n{traceback.format_exc(limit=3)}", retryable=retryable)
     status = "error" if outcome == "dead" else "idle"
     conn.execute("UPDATE agents SET status=?, current_activity=NULL, tasks_failed=tasks_failed+1, last_error=? WHERE id=?",
                  (status, (db.one(conn, "SELECT error FROM tasks WHERE id=?", (task["id"],)) or {}).get("error", "")[:500], spec.id))

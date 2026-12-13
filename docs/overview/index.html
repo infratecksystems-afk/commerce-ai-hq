@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kindwater at a glance</title>
+<meta name="claude:search" content="A one-page owner's overview of the Kindwater shower filter store and the AI system that runs it. It shows how an order would travel from shopper to supplier to delivery, which AI agents exist and which are only planned, when the daily runs happen, what is switched on or off, and the owner's remaining steps before opening. Calm cream and deep green brand colours with a step-through order diagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F6F1E9,#141b18);--ink:light-dark(#1F2A26,#ece6da);--soft:light-dark(#55625c,#b4bcb4);
+--deep:light-dark(#1F2A26,#0d1210);--on-deep:#F6F1E9;--sage:light-dark(#7C8F7A,#93a891);
+--card:light-dark(#fffdf9,#1c2521);--line:light-dark(#ddd4c6,#33403a);
+--water:light-dark(#1d6f9e,#6cc0ea);--waterbg:light-dark(#e1eff6,#16303d);
+--ok:light-dark(#2f6b45,#86c79b);--okbg:light-dark(#e2efe5,#183326);
+--half:light-dark(#8a5a12,#e9b867);--halfbg:light-dark(#f8ecd6,#3a2c14);
+--off:light-dark(#6b6f6c,#9aa19c);--offbg:light-dark(#ece9e3,#262c29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,6vw,52px)}h2{font-size:clamp(26px,4vw,38px);margin-bottom:10px}h3{font-size:19px}
+p{margin:0 0 10px;max-width:68ch}
+a{color:var(--water)}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);font-size:17px}
+.scroll{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--deep);position:relative}
+.scroll a{flex:none;color:var(--on-deep);text-decoration:none;padding:10px 12px;border-radius:999px;border:1px solid #ffffff33;font-size:15px}
+.scroll a:focus-visible,button:focus-visible{outline:3px solid var(--water);outline-offset:2px}
+@media(min-width:900px){.scroll{position:sticky;top:0;z-index:5}}
+header.hero{background:var(--deep);color:var(--on-deep)}
+header.hero .lead{color:#cfd6cf}
+.stamp{display:inline-block;font-size:14px;padding:4px 10px;border-radius:999px;background:#ffffff1a;margin-bottom:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:12px;margin-top:22px}
+.fig{border-top:2px solid #ffffff40;padding-top:8px}
+.fig b{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(28px,4vw,40px);line-height:1.1}
+.fig span{font-size:14px;color:#cfd6cf}
+/* order flow */
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:26px;position:relative}
+.st{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:12px 6px 10px;border-radius:14px;background:#ffffff0d;border:1px solid #ffffff22;color:var(--on-deep);font-size:14px;min-height:44px;position:relative}
+.st svg{width:64px;height:64px}
+.st.cur{background:#F6F1E9;color:#1F2A26;border-color:#F6F1E9}
+.st .dot{position:absolute;top:8px;right:8px;width:11px;height:11px;border-radius:50%}
+.flow::before{content:"";position:absolute;left:6%;right:6%;top:44px;border-top:2px dashed #ffffff40;z-index:0}
+.st{z-index:1}
+.panel{margin-top:14px;background:#F6F1E9;color:#1F2A26;border-radius:14px;padding:18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;align-items:start}
+.panel p{margin:0}
+.panel .who{font-size:14px;color:#55625c}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap}
+button{font:600 16px Karla,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #1F2A26;background:#1F2A26;color:#F6F1E9;cursor:pointer}
+button.ghost{background:transparent;color:#1F2A26}
+@media(max-width:760px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.flow::before{display:none}.panel{grid-template-columns:1fr}}
+/* status pills */
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.ok{color:var(--ok);background:var(--okbg)}.half{color:var(--half);background:var(--halfbg)}.no{color:var(--off);background:var(--offbg)}
+.d-ok{background:#86c79b}.d-half{background:#e9b867}.d-no{background:#9aa19c}
+/* agents */
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.ag{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ag h3{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.ag h3 small{font:600 13px Karla,sans-serif;color:var(--soft)}
+.ag p{font-size:15.5px;margin:6px 0 0}
+.ag.plan{background:transparent;border-style:dashed}
+.count{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,5vw,48px);line-height:1}
+.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0 20px}
+.tally div{border-top:3px solid var(--line);padding-top:8px;font-size:15px}
+.tally .t1{border-color:var(--ok)}.tally .t2{border-color:var(--half)}.tally .t3{border-color:var(--off)}
+/* days */
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.day{position:relative;height:74px;border-radius:12px;background:linear-gradient(90deg,var(--waterbg),var(--bg) 30%,var(--bg) 70%,var(--waterbg));border:1px solid var(--line);margin:20px 0 8px}
+.mark{position:absolute;top:-8px;bottom:-8px;width:3px;background:var(--water);border-radius:2px}
+.mark span{position:absolute;top:84px;transform:translateX(-50%);white-space:nowrap;font-size:14px;font-weight:700}
+.mark.now{background:var(--half)}
+.hours{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:34px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:22px;margin-top:18px}
+.two ul{margin:0;padding-left:20px}.two li{margin-bottom:6px}
+/* switches */
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px}
+.s{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tog{width:40px;height:24px;border-radius:12px;position:relative;margin-top:2px}
+.tog::after{content:"";position:absolute;top:3px;width:18px;height:18px;border-radius:50%;background:#fff}
+.tog.on{background:var(--ok)}.tog.on::after{right:3px}
+.tog.off{background:var(--off)}.tog.off::after{left:3px}
+.tog.mid{background:var(--half)}.tog.mid::after{left:11px}
+.s b{display:block}.s span{font-size:14.5px;color:var(--soft)}
+/* money */
+.bars{display:grid;gap:12px;margin-top:14px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.track{height:26px;border-radius:6px;background:var(--line);overflow:hidden;display:flex}
+.track i{display:block;background:var(--sage)}
+.track em{display:block;background:var(--water)}
+.bar b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:8px}.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+@media(max-width:560px){.bar{grid-template-columns:1fr auto}.bar .track{grid-column:1/-1;grid-row:2}}
+/* checklist */
+.todo{background:var(--water);color:#fff}
+:root:where([data-theme=dark]) .todo{background:#123445}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .todo{background:#123445}}
+.todo h2{color:#fff}
+.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px;counter-reset:n}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:#ffffff14;border:1px solid #ffffff30;border-radius:14px;padding:14px}
+.steps li::before{counter-increment:n;content:counter(n);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff;color:#1d6f9e;font:700 18px Fraunces,serif}
+.steps li.done::before{content:"✓";background:#86c79b;color:#0d1210}
+.steps b{display:block;font-size:17px}.steps span{font-size:15px;opacity:.9}
+.ours{margin-top:22px}.ours ul{margin:6px 0 0;padding-left:20px}
+footer{font-size:14px;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+<div class="wrap">
+<div class="stamp" id="stamp">Snapshot</div>
+<h1>Kindwater is built and waiting for its first order</h1>
+<p class="lead">The store, the products and the AI helpers are in place. Nothing has been sold yet: the store is still locked while you confirm the product with a sample. Tap each step below to see how one order would travel.</p>
+<div class="figs" id="figs"></div>
+
+<div class="flow" id="flow" role="tablist" aria-label="How an order travels"></div>
+<div class="panel" id="panel" aria-live="polite">
+ <div><p class="who" id="pwho"></p><p id="ptext"></p></div>
+ <div class="ctrl"><button class="ghost" id="prev" type="button">Back</button><button id="next" type="button">Next step</button></div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#agents">AI agents</a><a href="#day">Daily runs</a><a href="#switches">On and off</a><a href="#money">Money per sale</a><a href="#open">Before opening</a>
+</nav>
+
+<section class="band" id="agents">
+<div class="wrap">
+<h2>12 of 22 planned agents exist, and they run only when a work session starts them</h2>
+<p class="lead">Each agent is a small program with one job. Today they are plain rule-following code with no AI model calls ($0 to run). They do not run around the clock: a Claude work session (the twice-daily shift, or a build session like this one) starts them, reads the store, and hands the results to you.</p>
+<div class="tally">
+ <div class="t1"><span class="count" id="n1"></span><br>working and tested</div>
+ <div class="t2"><span class="count" id="n2"></span><br>built, not proven yet</div>
+ <div class="t3"><span class="count" id="n3"></span><br>not built yet</div>
+</div>
+<div class="cols" id="agcols"></div>
+<h3 style="margin:26px 0 10px">Planned only</h3>
+<div class="cols" id="plancols"></div>
+</div>
+</section>
+
+<section class="band alt" id="day">
+<div class="wrap">
+<h2>Two short work shifts a day, every day</h2>
+<p class="lead">Times are US Eastern. Each shift is a fresh Claude session that reads the playbook, checks the store, runs the agents and writes you a short report.</p>
+<div class="day" id="dayline"></div>
+<div class="hours"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></div>
+<div class="two">
+ <div><h3>Morning shift, 7:47 AM</h3><ul>
+  <li>Checks the store: orders, stock, prices.</li>
+  <li>Runs the product, pricing and order agents and updates the command center.</li>
+  <li>Spends 30 to 45 minutes researching one new product idea, with sources.</li>
+  <li>Writes a report under 150 words: what it found and anything that needs your OK.</li></ul></div>
+ <div><h3>Evening check, 6:13 PM</h3><ul>
+  <li>A 10 to 15 minute look: new orders, anything broken.</li>
+  <li>Messages you only if something needs you.</li>
+  <li>Never spends money, changes a live price or contacts anyone without your yes.</li></ul></div>
+</div>
+<p class="note" id="shiftnote"></p>
+</div>
+</section>
+
+<section class="band" id="switches">
+<div class="wrap">
+<h2>What is switched on and what is off</h2>
+<p class="lead">Green is on, grey is off, amber is partly on or not yet confirmed.</p>
+<div class="sw" id="sw"></div>
+</div>
+</section>
+
+<section class="band alt" id="money">
+<div class="wrap">
+<h2>Every product clears your profit floor, on estimated costs</h2>
+<p class="lead">Your rule: each order must leave at least $8 and 15% after product cost, shipping and card fees. The Pricing Guard agent checks this. Blue is the estimated profit per order; the rest of each bar is cost.</p>
+<div class="key"><span style="--c:var(--water)">Profit per order (estimate)</span><span style="--c:var(--sage)">Product, shipping and fees</span></div>
+<div class="bars" id="bars"></div>
+<p class="note">Costs are estimates from supplier search listings plus an assumed $3 shipping. The chosen AliExpress listing shows lower sale prices today ($11.89 filter, $5.79 cartridge, free shipping), but that sale ends December 13, and the sample order is what confirms the real cost. With no ad spending planned, there is no ad cost in these numbers.</p>
+</div>
+</section>
+
+<section class="band todo" id="open">
+<div class="wrap">
+<h2>Your steps before the store opens</h2>
+<p>These need you because they involve money, your phone or settings only the owner can change. Everything else is ours.</p>
+<ol class="steps" id="steps"></ol>
+<div class="ours"><h3 style="color:#fff">What we do once the sample arrives</h3>
+<ul>
+ <li>Take product photos from your sample (supplier photos can't be used) and add them to the store.</li>
+ <li>Confirm the thread size, material and what is in the box, then remove the "verify before launch" hold.</li>
+ <li>Connect the supplier through the free DSers app so orders can be passed on, and set stock.</li>
+ <li>Post the first week of short videos you approve, and set up Google free listings.</li>
+</ul></div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<p id="foot"></p>
+<p>Status words follow the project's rules: "working and tested" means run for real or on the real store data; "built, not proven" means written and unit-tested but never used on a real order or message; "not built" means planned only. No figure on this page is simulated.</p>
+</div>
+</footer>
+
+<script type="application/json" id="facts">
+{
+ "asOf": "Saturday, December 12, 2026, 1:45 PM Eastern",
+ "refreshedBy": "built by hand in a Claude session",
+ "orders": 0,
+ "revenue": "$0",
+ "products": [
+  {"name": "Kindwater Shower Filter", "price": 39.99, "profit": 18.51},
+  {"name": "Starter set (filter + 2 cartridges)", "price": 64.99, "profit": 24.71},
+  {"name": "Refill cartridge", "price": 22.99, "profit": 8.64},
+  {"name": "Refill 2-pack", "price": 31.99, "profit": 9.12}
+ ],
+ "stock": 0,
+ "storeState": "Locked",
+ "lastShift": "No shift has run yet. The first evening check is today at 6:13 PM, the first morning shift tomorrow at 7:47 AM.",
+ "switches": [
+  ["on","Store design (theme)","Kindwater design is live, published after your tap today."],
+  ["on","Products listed","2 products with 4 prices are active but show as sold out (0 in stock)."],
+  ["off","Store open to the public","Locked with a password until the sample is checked."],
+  ["mid","Card payments","You said payments are turned on. We can't see that setting, so it is not confirmed here."],
+  ["mid","Store language","Still French. Switching to English is an owner-only setting."],
+  ["mid","Store policies","Only a French privacy policy is live. Refund, shipping, terms and contact texts are written and ready to paste."],
+  ["on","Free US shipping","One free rate. Delivery promise: most orders arrive 10 to 20 days after ordering."],
+  ["on","Daily shifts","Morning and evening runs are switched on (you tapped Allow)."],
+  ["off","Ads and paid spending","None. Kindwater is planned to sell without ads; any ad test needs your budget OK."],
+  ["off","AI model calls inside the agents","Off, $0. Agents follow fixed rules."],
+  ["off","Launch authorised","Not yet. Turning this on is your decision at opening."],
+  ["off","Emergency stop","Off (normal). When on, every agent stops."],
+  ["off","TikTok and Instagram","Accounts not created yet. A week of video scripts is written."],
+  ["off","Customer emails and support inbox","Email drafts written, not switched on. No inbox connected."],
+  ["off","Telegram alerts","Built, needs a bot you would create. Not started."],
+  ["off","24/7 server","Not bought. Shifts cover it until orders start (a small server is about 4 to 5 euros a month)."]
+ ],
+ "steps": [
+  [false,"Order the sample","Filter plus cartridge from the chosen AliExpress listing, about $20. Confirms the product, photos and real cost."],
+  [false,"Switch the store language to English","Shopify admin, Settings, Languages. Paste the four policy texts while you are there."],
+  [false,"Create TikTok and Instagram accounts","Name them kindwater, business type. Needs your phone. Videos 1 to 3 can start before the sample."],
+  [false,"Open the store","After photos are in: remove the password and authorise launch. We will tell you when it's ready."]
+ ]
+}
+</script>
+<script>
+{
+const F=JSON.parse(document.getElementById('facts').textContent);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+$('stamp').textContent='Snapshot of '+F.asOf;
+$('foot').textContent='Snapshot of '+F.asOf+', '+F.refreshedBy+'. Store facts were read from Shopify; agent facts from the project database and code.';
+$('shiftnote').textContent=F.lastShift;
+const figs=[[F.orders,'orders so far'],[F.revenue,'revenue so far'],[F.products.length,'prices on sale'],[F.stock,'items in stock'],[F.storeState,'store to the public']];
+$('figs').innerHTML=figs.map(f=>`<div class="fig"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+
+const ic={
+shop:'<rect x="18" y="8" width="28" height="48" rx="5" fill="#2b3a34" stroke="#F6F1E9" stroke-width="2"/><rect x="22" y="14" width="20" height="30" rx="2" fill="#F6F1E9"/><circle cx="32" cy="50" r="2.5" fill="#F6F1E9"/><path d="M26 30h12M26 36h8" stroke="#1d6f9e" stroke-width="3" stroke-linecap="round"/>',
+store:'<path d="M10 26l4-14h36l4 14z" fill="#7C8F7A"/><path d="M10 26h44v4a7 7 0 01-11 0 7 7 0 01-11 0 7 7 0 01-11 0 7 7 0 01-11 0z" fill="#F6F1E9"/><rect x="13" y="30" width="38" height="24" fill="#2b3a34" stroke="#F6F1E9" stroke-width="2"/><rect x="18" y="36" width="12" height="18" fill="#F6F1E9"/><rect x="34" y="36" width="12" height="9" fill="#6cc0ea"/>',
+pay:'<rect x="8" y="16" width="48" height="32" rx="5" fill="#1d6f9e" stroke="#F6F1E9" stroke-width="2"/><rect x="8" y="23" width="48" height="6" fill="#1F2A26"/><rect x="14" y="36" width="16" height="5" rx="2" fill="#F6F1E9"/>',
+ai:'<rect x="14" y="16" width="36" height="32" rx="10" fill="#7C8F7A" stroke="#F6F1E9" stroke-width="2"/><circle cx="25" cy="31" r="4" fill="#F6F1E9"/><circle cx="39" cy="31" r="4" fill="#F6F1E9"/><path d="M25 40h14" stroke="#F6F1E9" stroke-width="3" stroke-linecap="round"/><path d="M32 16V8" stroke="#F6F1E9" stroke-width="2"/><circle cx="32" cy="7" r="3" fill="#e9b867"/>',
+box:'<path d="M32 10l20 9v24l-20 10-20-10V19z" fill="#c9a676"/><path d="M12 19l20 10 20-10" fill="none" stroke="#7a5a2e" stroke-width="2"/><path d="M32 29v24" stroke="#7a5a2e" stroke-width="2"/><path d="M22 14l20 10" stroke="#F6F1E9" stroke-width="3"/>',
+home:'<path d="M10 32L32 12l22 20" fill="none" stroke="#F6F1E9" stroke-width="3" stroke-linejoin="round"/><path d="M16 28v24h32V28L32 15z" fill="#7C8F7A"/><rect x="27" y="38" width="10" height="14" fill="#2b3a34"/><path d="M40 42h6v4h-6z" fill="#c9a676"/>'};
+const flow=[
+['shop','Shopper finds Kindwater','off','A shopper sees a short video or a Google listing and opens the store on their phone.','Today: no social accounts or Google listing yet, and the store is locked, so no shopper can get in.'],
+['store','Picks the shower filter','half','They read the product page and add the $39.99 filter or the $64.99 starter set to the cart.','Today: products are listed with prices, but stock is 0 and there are no photos, so they show as sold out.'],
+['pay','Pays at checkout','half','Shopify takes the card payment and sends you the money, minus 2.9% plus 30 cents.','Today: you said payments are on; not confirmed from our side. No order has been placed.'],
+['ai','AI agents spot the order','half','At the next shift the Order Monitor agent sees the new order, checks it is paid, and puts it at the top of your report.','Built and tested on test orders only. It has never seen a real order. Support Drafts will write replies to customer questions, never sending them itself.'],
+['box','Supplier ships it','off','You approve the supplier order (about $12 for the filter at today\'s sale price). The AliExpress seller ships it free to the customer, about 9 to 16 days.','Not set up yet: needs the sample check and the free DSers app to pass orders on. Nothing is ever ordered without your yes.'],
+['home','Customer receives it','off','The parcel arrives, most within 10 to 20 days. The evening check watches for late or unshipped orders.','Not happened yet: zero orders so far.']];
+const dc={ok:'d-ok',half:'d-half',off:'d-no'};
+$('flow').innerHTML=flow.map((f,i)=>`<button class="st" role="tab" id="st${i}" aria-controls="panel"><span class="dot ${dc[f[2]]}"></span><svg viewBox="0 0 64 64" aria-hidden="true">${ic[f[0]]}</svg>${esc(f[1])}</button>`).join('');
+let cur=0;
+const show=i=>{cur=(i+flow.length)%flow.length;flow.forEach((f,j)=>{const b=$('st'+j);b.classList.toggle('cur',j===cur);b.setAttribute('aria-selected',j===cur)});
+ const f=flow[cur];$('pwho').textContent='Step '+(cur+1)+' of 6: '+f[1];$('ptext').innerHTML=esc(f[3])+' <b>'+esc(f[4])+'</b>';};
+flow.forEach((f,i)=>$('st'+i).addEventListener('click',()=>show(i)));
+$('next').addEventListener('click',()=>show(cur+1));$('prev').addEventListener('click',()=>show(cur-1));
+show(0);
+
+const A=[
+['01','Master','ok','The manager. Hands out jobs on a timetable, checks the system is healthy, writes the daily summary.'],
+['02','Strategy and Decision','ok','Scores each product idea against your rules and ranks them. It is why six earlier ideas were turned down.'],
+['03','Market Intelligence','ok','Watches public interest in 32 product topics (Wikipedia page views). Tested live; the free source is slow, so it fills in a few topics per run.'],
+['05','Product Discovery','ok','Turns trends into product ideas and records supplier prices and evidence. 12 ideas and 8 supplier quotes on file.'],
+['06','Competitor Intelligence','ok','Records competitor prices and product pages so our prices stay sensible.'],
+['09','Finance','ok','Works out profit per order after product, shipping, fees and any ad cost.'],
+['10','Shopify Store','ok','Talks to the store: reads products and orders and can make draft products. Live connection tested today.'],
+['12','Product Readiness','ok','Checks each product can really be sold: photos, confirmed facts, stock. Today it flags no photos and unconfirmed facts on both products.'],
+['13','Pricing Guard','ok','Checks every price leaves at least $8 and 15% profit. Today it caught the refill prices as too low; you approved the fix.'],
+['22','Quality Check','ok','Double-checks the Decision agent\'s verdicts before they count.'],
+['14','Order Monitor','half','Will flag unpaid, unshipped or late orders. Tested on test orders only: there is no real order yet.'],
+['15','Support Drafts','half','Will draft replies to customer emails from your store policies, and never sends them. No inbox connected yet.']];
+const P=[['04','Emerging Trends','Its logic lives inside Market Intelligence for now.'],['07','Consumer Behavior','Later, once there are shoppers to learn from.'],['08','Supplier Intelligence','Supplier prices are entered by hand from AliExpress for now.'],['11','Branding and Website','The Kindwater store was designed by hand in a work session.'],['16','Marketing and Growth','Video scripts are written by hand in a work session for now.'],['17','Social Media','After the TikTok and Instagram accounts exist.'],['18','Experimentation','After launch, to test prices and pages.'],['19','Security and Compliance','Safety rules already exist in the code; no separate agent.'],['20','Cloud and Servers','When a 24/7 server is bought.'],['21','AI Research','Later.']];
+const lab={ok:['ok','Working, tested'],half:['half','Built, not proven']};
+$('n1').textContent=A.filter(a=>a[2]==='ok').length;$('n2').textContent=A.filter(a=>a[2]==='half').length;$('n3').textContent=P.length;
+$('agcols').innerHTML=A.map(a=>`<div class="ag"><h3><span>${esc(a[1])} <small>No. ${a[0]}</small></span><span class="pill ${lab[a[2]][0]}">${lab[a[2]][1]}</span></h3><p>${esc(a[3])}</p></div>`).join('');
+$('plancols').innerHTML=P.map(a=>`<div class="ag plan"><h3><span>${esc(a[1])} <small>No. ${a[0]}</small></span><span class="pill no">Not built</span></h3><p>${esc(a[2])}</p></div>`).join('');
+
+const m=(h,mi)=>(h*60+mi)/1440*100;
+$('dayline').innerHTML=[[m(7,47),'Morning 7:47 AM',''],[m(18,13),'Evening 6:13 PM','']].map(x=>`<div class="mark ${x[2]}" style="left:${x[0]}%"><span>${x[1]}</span></div>`).join('');
+
+const tg={on:'on',off:'off',mid:'mid'};
+$('sw').innerHTML=F.switches.map(s=>`<div class="s"><span class="tog ${tg[s[0]]}" role="img" aria-label="${s[0]==='on'?'On':s[0]==='off'?'Off':'Partly on'}"></span><div><b>${esc(s[1])}</b><span>${esc(s[2])}</span></div></div>`).join('');
+
+$('bars').innerHTML=F.products.map(p=>{const w=p.profit/p.price*100;return `<div class="bar"><span>${esc(p.name)}</span><div class="track" role="img" aria-label="${esc('Price $'+p.price.toFixed(2)+', profit $'+p.profit.toFixed(2))}"><i style="width:${100-w}%"></i><em style="width:${w}%"></em></div><b>$${p.price.toFixed(2)} → +$${p.profit.toFixed(2)}</b></div>`}).join('');
+
+$('steps').innerHTML=F.steps.map(s=>`<li class="${s[0]?'done':''}"><div><b>${esc(s[1])}</b><span>${esc(s[2])}</span></div></li>`).join('');
+}
+</script>
+</body>
+</html>

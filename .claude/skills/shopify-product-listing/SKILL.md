@@ -5,14 +5,21 @@ description: Turn an approved product candidate into a Shopify DRAFT listing (ti
 
 # Shopify product listing (draft only)
 
-Tools: Shopify connector (load its `admin-graphql` skill and `references/products.md` first),
-`marketing:content-creation` for copy, `marketing:brand-review` for a final pass, Canva for images.
+## Purpose
+Create accurate, sourced Shopify product pages as drafts so nothing goes live without QA and the owner.
+
+## Methodology
+Facts-only copy mapped to supplier/spec URLs; buyer-language titles; price proposals from the finance model; DRAFT status as the safety boundary.
+
+## Approved tools
+Shopify connector (load its `admin-graphql` skill and `references/products.md` first), `marketing:content-creation` for copy, `marketing:brand-review` for a final pass, Canva for images.
+
 
 ## Inputs (stop if any is missing)
 - Product record from `products` / research JSON with a supplier source URL, landed cost and shipping time.
 - Decision agent verdict `go` or owner instruction. No verdict -> do not list.
 
-## Steps
+## Procedure
 1. Read the product's facts only from its sources. Every claim on the page (material, size, weight,
    shipping time, compatibility) must map to a supplier/spec URL. Unknown stays out of the copy.
 2. Write: title (<= 70 chars, buyer words, no brand names you don't own), 3 benefit bullets,
@@ -30,3 +37,21 @@ Tools: Shopify connector (load its `admin-graphql` skill and `references/product
 ## Output
 Draft product admin URL + a short sourced fact sheet. Status word: implemented-untested until the
 owner has reviewed the page.
+
+## Quality checklist
+- [ ] Every claim maps to a source URL
+- [ ] Status is DRAFT
+- [ ] SEO title <= 60, meta <= 155 chars
+- [ ] Alt text on every image
+- [ ] Price shown as a proposal with contribution vs the $8/15% floor
+
+## KPIs
+Drafts passing QA first time, product-page conversion after publish, Merchant Center disapprovals (0).
+
+## Sources
+- Shopify product admin docs: https://help.shopify.com/en/manual/products/add-update-products
+- Google product structured data: https://developers.google.com/search/docs/appearance/structured-data/product
+- FTC Health Products Compliance Guidance: https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance
+
+## Limitations
+Cannot publish or change live prices (approval-gated). Supplier facts stay unverified until a sample is inspected.

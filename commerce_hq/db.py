@@ -13,7 +13,7 @@ import threading
 from contextlib import contextmanager
 from pathlib import Path
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 SCHEMA_FILE = Path(__file__).with_name("schema.sql")
 _local = threading.local()
 
@@ -57,11 +57,26 @@ def init(conn: sqlite3.Connection) -> None:
     row = conn.execute("SELECT version FROM schema_version").fetchone()
     if row is None:
         conn.execute("INSERT INTO schema_version(version) VALUES (?)", (SCHEMA_VERSION,))
-    elif row[0] < SCHEMA_VERSION:   # v2 only adds tables (CREATE IF NOT EXISTS above), so upgrading is a version bump
+    elif row[0] < SCHEMA_VERSION:   # new tables come from CREATE IF NOT EXISTS above; new columns are added below
         conn.execute("UPDATE schema_version SET version=?", (SCHEMA_VERSION,))
+    _add_columns(conn)
     from . import seed  # local import: seed depends on registry modules
 
     seed.seed(conn)
+
+
+# Columns added after a table first shipped (CREATE TABLE IF NOT EXISTS does not add them to an existing DB).
+_LATER_COLUMNS = [
+    ("store_orders", "test", "INTEGER NOT NULL DEFAULT 0"),      # v3: Shopify test order (excluded from business figures)
+    ("store_orders", "source_name", "TEXT"),                     # v3: sales channel the order came from (web, shop, ...)
+]
+
+
+def _add_columns(conn) -> None:
+    for table, col, decl in _LATER_COLUMNS:
+        have = {r[1] for r in conn.execute(f"PRAGMA table_info({table})")}
+        if col not in have:
+            conn.execute(f"ALTER TABLE {table} ADD COLUMN {col} {decl}")
 
 
 def rows(conn, sql, params=()) -> list[dict]:

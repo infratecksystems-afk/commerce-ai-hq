@@ -1,0 +1,119 @@
+{
+  "_note": "Inputs for commerce_hq/offers.py. Every number carries a basis and a source. Checked 2026-12-13 01:10 UTC.",
+  "unit_costs": {
+    "filter_with_1_cartridge": {
+      "sale": 11.89,
+      "list": 25.15,
+      "basis": "verified 2026-12-12 on the item page via owner's Chrome; sale end NOT re-verified 2026-12-13 (AliExpress shows a robot check to the cloud session)",
+      "source_url": "https://www.aliexpress.us/item/3256809230136700.html",
+      "ref": "research/2026-12-12-supplier-confirmation.md (PR 13)"
+    },
+    "cartridge": {
+      "sale": 5.79,
+      "list": 12.25,
+      "basis": "same as above",
+      "source_url": "https://www.aliexpress.us/item/3256809230136700.html",
+      "ref": "research/2026-12-12-supplier-confirmation.md (PR 13)"
+    }
+  },
+  "assumptions": {
+    "payment_pct": {
+      "value": 0.029,
+      "basis": "Shopify Payments Basic online rate, secondary sources 2026 (ecomposer.io/blogs/shopify-knowledge/shopify-fees, getonecart.com/shopify-fees); same as finance_model.py"
+    },
+    "payment_fixed": {
+      "value": 0.3,
+      "basis": "as above"
+    },
+    "handling_per_order": {
+      "value": 1.0,
+      "basis": "assumption used by finance_model.py since PR 16"
+    },
+    "refund_reserve_pct": {
+      "value": 0.08,
+      "basis": "assumption used since PR 16; no Kindwater return data yet"
+    },
+    "creator_commission_pct": {
+      "value": 0.1,
+      "basis": "verified: Shopify Collabs open program set to 10% by the owner 2026-12-12 (memory marketing.md)"
+    },
+    "supplier_shipping": {
+      "value": 0.0,
+      "basis": "free shipping to VA shown on the item page 2026-12-12; per-order, assumed per line"
+    },
+    "import_duty": {
+      "value": 0.0,
+      "basis": "UNKNOWN. US duty-free de minimis for low-value parcels ended in 2025; whether AliExpress Choice includes duty in the price shown was not checked. Treated as 0 here; this is a known risk."
+    }
+  },
+  "offers": [
+    {
+      "name": "Shower filter (1 cartridge)",
+      "units": {
+        "filter_with_1_cartridge": 1
+      },
+      "prices": {
+        "live_now": 29.99,
+        "planned_revert": 39.99,
+        "if_sale_price_continues": 29.99
+      }
+    },
+    {
+      "name": "Starter set (filter + 2 extra = 3 cartridges)",
+      "units": {
+        "filter_with_1_cartridge": 1,
+        "cartridge": 2
+      },
+      "prices": {
+        "live_now": 44.99,
+        "planned_revert": 69.99,
+        "if_sale_price_continues": 44.99
+      }
+    },
+    {
+      "name": "Refill, 1 cartridge",
+      "units": {
+        "cartridge": 1
+      },
+      "prices": {
+        "live_now": 14.99,
+        "planned_revert": 24.99,
+        "if_sale_price_continues": 19.99
+      }
+    },
+    {
+      "name": "Refill, 2 cartridges",
+      "units": {
+        "cartridge": 2
+      },
+      "prices": {
+        "live_now": 24.99,
+        "planned_revert": 38.99,
+        "if_sale_price_continues": 26.99
+      }
+    },
+    {
+      "name": "NEW idea: Refill 4-pack",
+      "units": {
+        "cartridge": 4
+      },
+      "prices": {
+        "live_now": null,
+        "planned_revert": null,
+        "if_sale_price_continues": 44.99
+      }
+    },
+    {
+      "name": "NEW idea: Year set (filter + 3 extra = 4 cartridges)",
+      "units": {
+        "filter_with_1_cartridge": 1,
+        "cartridge": 3
+      },
+      "prices": {
+        "live_now": null,
+        "planned_revert": null,
+        "if_sale_price_continues": 49.99
+      }
+    }
+  ]
+}

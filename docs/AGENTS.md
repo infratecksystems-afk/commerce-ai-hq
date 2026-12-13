@@ -15,8 +15,10 @@ Only agents with executable workflows are operational. The dashboard shows the r
 | 13 | Pricing Guard | operational; checks verified on the real snapshot; apply_price approval-gated, mock-tested | check_prices, propose_price, apply_price |
 | 14 | Order & Fulfilment Monitor | implemented-untested (no real orders yet); alerts only | scan_orders |
 | 15 | Customer Support Drafts | implemented-untested (no inbox connected); drafts only, never sends | draft_reply |
-| 22 | Independent QA | operational | verify_decision |
+| 22 | Independent QA | operational in code; 0 tasks in the persistent DB (never called in practice, 2026-12-13) | verify_decision |
 | 04,07,08,11,16-21 | others | planned | see `commerce_hq/agents/__init__.py` |
+
+Performance evaluation from real task history: docs/SKILLS_MATRIX.md. Daily operations: docs/OPERATIONS.md.
 
 Telegram command center (`commerce_hq/telegram.py`) is an owner interface, not an agent: implemented-untested, needs a bot token.
 

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'KWSerif'; src: url('fonts/Fraunces.woff2') format('woff2'); font-weight: 100 900; }
+  @font-face { font-family: 'KWSans'; src: url('fonts/Inter.woff2') format('woff2'); font-weight: 100 900; }
+  :root { --cream: #F6F1E9; --ink: #1E2A27; --accent: #2F6F6A; --pop: #FFC94D; }
+  html, body { margin: 0; }
+  body { width: 1080px; height: 1920px; overflow: hidden; position: relative; background: #000; }
+  #frame { position: absolute; inset: 0; overflow: hidden; }
+  #clip { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 50%; object-fit: cover; }
+  #photoLayer { position: absolute; inset: 0; background: #fff; overflow: hidden; }
+  #photo { position: absolute; left: 0; top: 0; width: 800px; height: 800px; transform-origin: 0 0; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+  #vignette { position: absolute; inset: 0; pointer-events: none;
+              background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 55%, rgba(0,0,0,.35) 100%); }
+  #progress { position: absolute; top: 0; left: 0; height: 10px; background: var(--pop); }
+  #brand { position: absolute; top: 120px; width: 100%; text-align: center; font-family: KWSerif; font-size: 44px; color: #fff;
+           text-shadow: 0 2px 12px rgba(0,0,0,.45); letter-spacing: .5px; }
+  #brand.dark { color: var(--ink); text-shadow: none; }
+  /* captions sit above the bottom 25% that TikTok covers, and away from the right-side buttons */
+  #cap { position: absolute; left: 70px; right: 150px; top: 1150px; text-align: center; font-family: KWSans; font-weight: 850;
+         font-size: 84px; line-height: 1.12; color: #fff; letter-spacing: -1px; }
+  #cap .w { display: inline-block; white-space: pre; -webkit-text-stroke: 14px #111; paint-order: stroke fill;
+            text-shadow: 0 6px 18px rgba(0,0,0,.35); }
+  #cap .hl { color: var(--pop); }
+  .chip { position: absolute; left: 70px; top: 1060px; font-family: KWSans; font-weight: 600; font-size: 30px; color: #fff;
+          background: rgba(20,28,26,.78); padding: 12px 22px; border-radius: 40px; }
+  .callout { position: absolute; font-family: KWSans; font-weight: 800; font-size: 40px; color: #fff; background: var(--ink);
+             padding: 14px 24px; border-radius: 16px; white-space: nowrap; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .callout.pop { background: var(--accent); }
+  .dot { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: var(--pop);
+         border: 6px solid #fff; box-shadow: 0 0 0 4px rgba(0,0,0,.25); }
+  svg#lines { position: absolute; inset: 0; }
+  #end { position: absolute; inset: 0; display: none; background: rgba(246,241,233,.97); }
+  #end .t { position: absolute; top: 420px; width: 100%; text-align: center; font-family: KWSerif; font-size: 150px; color: var(--ink); }
+  #end .s { position: absolute; top: 640px; left: 100px; right: 100px; text-align: center; font-family: KWSans; font-weight: 600;
+            font-size: 56px; line-height: 1.2; color: var(--ink); }
+  #end .p { position: absolute; top: 1150px; width: 100%; text-align: center; }
+  #end .p span { display: inline-block; padding: 30px 70px; border-radius: 90px; background: var(--ink); color: var(--cream);
+                 font-family: KWSans; font-weight: 800; font-size: 56px; }
+  #end .f { position: absolute; top: 1300px; width: 100%; text-align: center; font-family: KWSans; font-size: 38px; color: #4d5753; }
+  #end img { position: absolute; left: 190px; top: 790px; width: 700px; height: 330px; object-fit: contain; }
+
+  /* ---- native style: looks like text added in the TikTok app, not a designed ad ---- */
+  body.native #progress, body.native #brand, body.native #vignette, body.native #lines, body.native .dot { display: none !important; }
+  body.native #cap { top: 1020px; font-weight: 600; font-size: 58px; line-height: 1.38; letter-spacing: 0; }
+  body.native #cap .w { display: inline; white-space: pre-line !important; -webkit-text-stroke: 0; text-shadow: none; color: #111; background: #fff; padding: 4px 6px;
+                        box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  body.native #cap .hl { color: #111; }
+  body.native .chip { background: rgba(0,0,0,.45); color: #fff; font-weight: 500; font-size: 26px; padding: 6px 14px; border-radius: 8px; text-shadow: none; top: 1330px; }
+  
+  body.native .callout { background: #fff; color: #111; font-weight: 600; font-size: 40px; border-radius: 10px; padding: 8px 16px;
+                         box-shadow: 0 2px 10px rgba(0,0,0,.18); }
+  body.native .callout.pop { background: #fff; }
+  body.native #end { background: transparent; }
+  body.native #end .t, body.native #end .s, body.native #end img, body.native #end .f { display: none; }
+  body.native #end .p { top: 1020px; }
+  body.native #end .p span { background: #fff; color: #111; font-weight: 600; font-size: 58px; padding: 10px 22px; border-radius: 8px; }
+  #grain { position: absolute; inset: 0; pointer-events: none; opacity: 0; mix-blend-mode: overlay; }
+  body.native #grain { opacity: .22; }
+</style>
+</head>
+<body>
+<div id="frame">
+  <img id="clip">
+  <div id="photoLayer"><img id="photo"></div>
+  <div id="vignette"></div>
+  <svg id="lines" width="1080" height="1920"></svg>
+  <div id="callouts"></div>
+  <div id="brand">Kindwater</div>
+  <div id="cap"></div>
+  <div id="chips"></div>
+  <div id="end"><div class="t">Kindwater</div><div class="s"></div><img><div class="p"><span>Link in bio</span></div><div class="f"></div></div>
+  <canvas id="grain" width="540" height="960"></canvas>
+  <div id="flash"></div>
+  <div id="progress"></div>
+</div>
+<script>
+let SPEC = null, curCap = null;
+const ease = x => x < 0 ? 0 : x > 1 ? 1 : 1 - Math.pow(1 - x, 3);
+const lerp = (a, b, k) => a + (b - a) * k;
+const $ = id => document.getElementById(id);
+
+function setCaption(c) {
+  const el = $('cap'); el.innerHTML = '';
+  if (!c) return;
+  if (SPEC && SPEC.style === 'native') { const sp = document.createElement('span'); sp.className = 'w'; sp.style.whiteSpace = 'normal';
+    sp.textContent = c.text.replace(/\*/g, ''); sp.dataset.i = 0; el.appendChild(sp); return; }
+  const toks = c.text.match(/\*[^*]+\*[.,!?]?|\S+/g) || [];
+  let i = 0;
+  toks.forEach((tok, n) => {
+    if (n) el.appendChild(document.createTextNode(' '));
+    const hl = tok.startsWith('*');
+    const sp = document.createElement('span'); sp.className = 'w' + (hl ? ' hl' : '');
+    sp.textContent = hl ? tok.replace(/\*/g, '').replace(/\s+/g, ' ') : tok; sp.dataset.i = i++; el.appendChild(sp);
+  });
+}
+
+window.load = spec => { SPEC = spec; curCap = null; setCaption(null); document.body.className = spec.style === 'native' ? 'native' : ''; };
+function drawGrain(t) {
+  const g = document.getElementById('grain'), c = g.getContext('2d'), d = c.createImageData(540, 960);
+  let s = (Math.floor(t * 30) * 2654435761) >>> 0;
+  for (let i = 0; i < d.data.length; i += 4) { s = (s * 1664525 + 1013904223) >>> 0; const v = s >>> 24; d.data[i] = d.data[i+1] = d.data[i+2] = v; d.data[i+3] = 255; }
+  c.putImageData(d, 0, 0);
+}
+window.seek = async t => {
+  const D = SPEC.duration;
+  $('progress').style.width = (1080 * Math.min(1, t / D)) + 'px';
+  const sc = SPEC.scenes.find(s => t >= s.start && t < s.end) || SPEC.scenes[SPEC.scenes.length - 1];
+  const st = t - sc.start, len = sc.end - sc.start, k = ease(st / len) * 0.85 + (st / len) * 0.15;
+  // punch-in on every cut
+  const native = SPEC.style === 'native';
+  const punch = native ? 1 : 1 + 0.10 * (1 - ease(st / 0.28));
+  const hx = native ? 6 * Math.sin(t * 1.7) + 3 * Math.sin(t * 4.1) : 0, hy = native ? 5 * Math.sin(t * 1.3 + 1) + 2 * Math.sin(t * 3.7) : 0;
+  const hr = native ? 0.25 * Math.sin(t * 0.9) : 0;
+  if (native) { drawGrain(t); document.body.classList.toggle('light', sc.type !== 'clip'); }
+  $('flash').style.opacity = (sc.flash === false || native) ? 0 : Math.max(0, 0.55 * (1 - st / 0.12));
+  const lines = $('lines'); lines.innerHTML = ''; $('callouts').innerHTML = '';
+  $('end').style.display = 'none';
+  const dark = sc.type === 'photo' || sc.type === 'end';
+  $('brand').className = dark ? 'dark' : ''; $('brand').style.opacity = sc.type === 'end' ? 0 : 1;
+  $('vignette').style.opacity = dark ? 0 : 1;
+
+  if (sc.type === 'clip') {
+    $('photoLayer').style.display = 'none'; $('clip').style.display = 'block';
+    const ct = sc.from + st * (sc.speed || 1);
+    const idx = Math.min(sc.frames || SPEC.clipFrames, Math.max(1, Math.round(ct * 30) + 1));
+    const src = 'assets/' + (sc.clipDir || 'clip') + '/f' + String(idx).padStart(4, '0') + '.jpg';
+    if (!$('clip').src.endsWith(src)) { $('clip').src = src; await $('clip').decode(); }
+    const z = Math.max(native ? 1.035 : 0, lerp(sc.zoom[0], sc.zoom[1], k) * punch);
+    $('clip').style.transform = `translate(${hx}px, ${hy}px) rotate(${hr}deg) scale(${z})`;
+  } else {
+    $('clip').style.display = 'none'; $('photoLayer').style.display = 'block';
+    const v0 = sc.view[0], v1 = sc.view[1] || sc.view[0];
+    const cx = lerp(v0[0], v1[0], k), cy = lerp(v0[1], v1[1], k), w = lerp(v0[2], v1[2], k) / punch;
+    const s = 1080 / w, ox = 540 - cx * s, oy = (sc.centerY || 660) - cy * s;
+    const img = $('photo'); const src = 'assets/' + sc.img;
+    if (!img.src.endsWith(src)) { img.src = src; await img.decode(); }
+    img.style.transform = `translate(${ox + hx}px, ${oy + hy}px) scale(${s})`;
+    for (const [n, c] of (sc.callouts || []).entries()) {
+      const a = ease((st - 0.35 - n * 0.35) / 0.3); if (a <= 0) continue;
+      const px = ox + c.at[0] * s + hx, py = oy + c.at[1] * s + hy; let lx = c.label[0], ly = c.label[1];
+      if (native) { lx = px + (c.anchor === 'right' ? -34 : 34); ly = py; }
+      lines.innerHTML += `<line x1="${px}" y1="${py}" x2="${lerp(px, lx, a)}" y2="${lerp(py, ly, a)}" stroke="#fff" stroke-width="7" stroke-linecap="round"/>` +
+                         `<line x1="${px}" y1="${py}" x2="${lerp(px, lx, a)}" y2="${lerp(py, ly, a)}" stroke="#1E2A27" stroke-width="3" stroke-linecap="round"/>`;
+      const d = document.createElement('div'); d.className = 'dot'; d.style.left = px + 'px'; d.style.top = py + 'px'; $('callouts').appendChild(d);
+      const b = document.createElement('div'); b.className = 'callout' + (c.pop ? ' pop' : ''); b.textContent = c.text;
+      b.style.left = lx + 'px'; b.style.top = ly + 'px'; b.style.opacity = a;
+      b.style.transform = `translate(${c.anchor === 'right' ? '-100%' : '0'}, -50%) scale(${0.8 + 0.2 * a})`;
+      $('callouts').appendChild(b);
+    }
+    if (sc.type === 'end') {
+      const e = $('end'); e.style.display = 'block'; const a = ease(st / 0.4);
+      e.style.opacity = a; e.querySelector('.s').textContent = sc.sub || '';
+      e.querySelector('.f').textContent = sc.foot || '';
+      e.querySelector('img').src = 'assets/' + (sc.endImg || sc.img);
+      e.querySelector('.p').style.transform = `scale(${1 + 0.04 * Math.sin(st * 6)})`;
+    }
+  }
+  // captions (word-by-word pop)
+  const c = SPEC.captions.find(c => t >= c.start && t < c.end) || null;
+  if (c !== curCap) { setCaption(c); curCap = c; }
+  if (c) {
+    const ct = t - c.start, out = 1 - ease((t - (c.end - 0.12)) / 0.12);
+    for (const w of $('cap').querySelectorAll('.w')) {
+      const a = ease((ct - w.dataset.i * 0.06) / 0.16);
+      w.style.opacity = Math.min(a, out); w.style.transform = `scale(${0.6 + 0.4 * a}) translateY(${(1 - a) * 20}px)`;
+    }
+  }
+  // small chips (sources, AI label)
+  const chips = $('chips'); chips.innerHTML = '';
+  for (const ch of (SPEC.chips || [])) {
+    if (t < ch.start || t >= ch.end) continue;
+    const d = document.createElement('div'); d.className = 'chip'; d.textContent = ch.text;
+    if (ch.top) d.style.top = ch.top + 'px';
+    d.style.opacity = ease((t - ch.start) / 0.25); chips.appendChild(d);
+  }
+};
+</script>
+</body>
+</html>
