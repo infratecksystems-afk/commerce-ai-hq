@@ -184,6 +184,20 @@ These are the phases in the order a new store should follow them. Each one says 
 - **You tap:** publish the theme.
 - Repeat this weekly.
 
+## Lessons from live operation
+
+Folded in from docs/ops/LEARNING_LOG.md by the Sunday executive meeting. Only lessons marked proven, or measured
+on real store data, go here. Newest on top.
+
+- (2026-12-13, proven) Live store writes by agents (prices, new variants, inventory policy) need an owner card tap even
+  with approved policies. Batch them into one card while the owner is awake; never plan a night write without a tap.
+- (2026-12-13, measured on Kindwater) After opening, read Shopify `referrer_source` before any page or price work. Kindwater's
+  first 44 sessions were all "direct", mostly our own checks: the problem was reach, not conversion.
+- (2026-12-13, measured on Kindwater) Set up Google Search Console and submit the sitemap on launch day. Two days after
+  opening, with free listings live, Google still had not discovered the product page.
+- (2026-12-13) Approve standing operating policies (price band, discount limit, outreach limit, $0 spend) on day one so
+  the owner isn't asked about routine work.
+
 ## Owner-only steps and tool limits
 
 Some steps only you can do, even with full access. The tools block the AI from them, or they need your phone, bank or identity. Plan them as one short list per phase.
