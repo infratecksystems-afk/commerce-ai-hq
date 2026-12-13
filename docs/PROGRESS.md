@@ -2,6 +2,7 @@
 
 | Item | Status |
 |---|---|
+| AI video production workflow (`marketing_video/ai_clips/`, docs/marketing/AI_VIDEO_WORKFLOW.md, skill `ai-video-production`): shot specs for install / shower running / cartridge swap, finish + QC gate | implemented; pipeline verified by tests on a synthetic clip; blocked for real clips: no free video tool on 2026-12-13 (Canva limit until Jan 1, Weave free has no video), owner decision on $24 Weave month pending |
 | Integration of open PRs 11, 13-24 into one branch (2026-12-13) | verified by tests (86 passed); waiting for owner merge tap |
 | Store open for orders (docs/LAUNCH.md) | partial: password off, free US shipping, products active verified; verified: Add to cart works on the live store, free US rate at checkout (19:10 UTC); payments accepting (owner screenshot); all 5 policies saved (19:16 UTC); payments unverified; 4 of 5 policies missing |
 | Competitor and market analysis (shower filter, US) | verified 2026-12-12 19:00-19:45 UTC from live pages (research/2026-12-12-competitor-analysis.md). Verdict: offer not competitive (filter +33%, refills +79% vs AquaHomeGroup, 10-20 day delivery vs 2-5). Amazon unreadable (blocked). Price change awaits owner |

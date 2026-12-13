@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "note": "Shot specs for AI-generated product clips. Two stages per clip: (1) a start frame made with an image model from the real product photo, checked before any video credit is spent; (2) image-to-video from that frame. Edit here, then run qc.py on every result. Rules: docs/marketing/AI_VIDEO_WORKFLOW.md.",
+  "output": {"width": 1080, "height": 1920, "min_seconds": 8, "max_seconds": 12, "fps": 30},
+  "product": {
+    "name": "Kindwater inline shower filter",
+    "reference_photos": [
+      "https://cdn.shopify.com/s/files/1/0798/9611/7402/files/kindwater-fitted-sand.jpg?v=1797122601",
+      "https://cdn.shopify.com/s/files/1/0798/9611/7402/files/kindwater-filter-sand.jpg?v=1797122601"
+    ],
+    "must_match": [
+      "matte black cylindrical housing, about as tall as a standard round shower head is wide",
+      "two sections: a top cap and a lower body, both ringed with short raised vertical ribs",
+      "short black threaded male inlet on top, short threaded outlet at the bottom",
+      "no text, logo or label on the housing",
+      "inside: one white cylindrical cartridge with a perforated white top (only visible when opened)",
+      "installed between the shower arm and the customer's own shower head, never replacing the head"
+    ],
+    "never_show": [
+      "a second filter", "a filtered shower head or handheld wand instead of the inline filter",
+      "chrome or transparent housing", "text, captions, logos or watermarks", "faces",
+      "coloured or dirty water, before/after comparisons", "test drops or test strips"
+    ]
+  },
+  "negative_prompt": "text, captions, subtitles, logo, watermark, brand name, face, person's head, chrome filter, transparent filter, two filters, shower wand, handheld shower, rain shower ceiling head, warped plastic, melting, extra fingers, fused hands, cinematic grading, slow motion, studio backdrop, before and after",
+  "shots": [
+    {
+      "id": "install",
+      "asset_id": "KWV-012",
+      "title": "Screwing the filter onto the shower arm",
+      "seconds": 10,
+      "start_frame_prompt": "Vertical phone photo, ordinary small US apartment bathroom, white rectangular subway tile with grey grout, a plain chrome shower arm coming out of the wall at head height with its bare threaded end showing, no shower head on it. Two adult hands, seen from the viewer's point of view, hold the black ribbed inline shower filter from the reference photo up to the end of the arm, its threaded inlet just touching the arm thread. A round shower head rests on the tub ledge below. Overhead bathroom light, slight phone grain, nothing staged.",
+      "video_prompt": "Handheld phone POV, the hands turn the black ribbed filter clockwise onto the shower arm thread, three short twists with the wrist resetting between twists, until it is snug. Then one hand lifts the round shower head from the ledge into frame and starts threading it onto the bottom of the filter. Natural hand speed, slight camera shake, the filter keeps exactly the same shape and colour the whole time. No cuts.",
+      "checks": [
+        "filter shape, colour and ribs match the reference in every frame",
+        "rotation direction is consistent (clockwise from the viewer) and the filter never passes through the arm",
+        "hands have five fingers and keep their grip; no object appears or vanishes",
+        "the arm stays fixed to the wall; nothing bends"
+      ]
+    },
+    {
+      "id": "running",
+      "asset_id": "KWV-013",
+      "title": "Shower running with the filter fitted",
+      "seconds": 10,
+      "start_frame_prompt": "Vertical phone photo looking slightly up from outside a white bathtub in an ordinary apartment bathroom with white subway tile. A chrome shower arm, then the black ribbed inline shower filter from the reference photo, then a round chrome shower head screwed under it. The shower is on: water spraying from the head into the tub, light steam, droplets on the tile. A clear shower curtain pushed to one side, an unlabeled white bottle on a corner shelf. Overhead bathroom light.",
+      "video_prompt": "Handheld phone video, the shower keeps running steadily; the phone slowly moves closer to the filter so it fills the middle of the frame with water droplets running down its ribbed black housing, then tilts down to the spray landing in the tub. Natural water physics, real speed, small natural camera sway. The filter does not move.",
+      "checks": [
+        "exactly one filter between arm and head the whole clip",
+        "water comes only out of the shower head, never out of the filter body",
+        "spray direction and volume stay steady; water falls at real speed",
+        "no text on bottles or walls"
+      ]
+    },
+    {
+      "id": "cartridge",
+      "asset_id": "KWV-014",
+      "title": "Opening the filter and swapping the cartridge",
+      "seconds": 10,
+      "start_frame_prompt": "Vertical phone photo from above, hands only, at an ordinary bathroom counter with a white sink edge and a folded grey towel. The black ribbed inline shower filter from the reference photo lies unscrewed into its two halves: the lower body open, a used off-white cylindrical cartridge with a perforated top standing inside it, the top cap set beside it. A brand-new bright white cartridge with a perforated top stands on the towel. Window daylight.",
+      "video_prompt": "Handheld phone POV, one hand lifts the used cartridge straight up out of the black filter body and sets it on the counter, the other hand picks up the new white cartridge and drops it into the body, then both hands place the top cap on and twist it closed. Real speed, slight camera shake, every object keeps its shape and size; no cuts.",
+      "checks": [
+        "the cartridge leaves and enters only through the open top of the body",
+        "used and new cartridges stay two separate objects; neither duplicates or disappears",
+        "the housing halves keep the same ribbed black look as the reference",
+        "the cap twists on, it never snaps or morphs shut"
+      ]
+    }
+  ]
+}

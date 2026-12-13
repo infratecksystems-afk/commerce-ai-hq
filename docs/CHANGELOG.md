@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (2026-12-13) AI video production workflow
+- `marketing_video/ai_clips/shots.json`: product must-match list from the real Shopify photos, negative prompt, three shot specs (KWV-012..014).
+- `marketing_video/ai_clips/qc.py`: `finish` (1080x1920, 30 fps, H.264, max 12 s, no metadata) and `check` (spec check, contact sheet, qc JSON with `needs-visual-review`, `simulated=1`).
+- docs/marketing/AI_VIDEO_WORKFLOW.md (steps, content rules, tool/credit table checked 2026-12-13); skill `ai-video-production`; content-log rows KWV-012..014 planned.
+- tests/test_ai_clips.py.
+
 ## Unreleased (2026-12-13) Integration of open PRs 11, 13-24
 - One branch merges PRs 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 into main.
 - `store/costs.json`: PR 13 (sale-price costs, verified) and PR 16 (list-price costs, estimate) clashed; kept PR 16 list prices ($25.15 filter / $12.25 cartridge) because the supplier sale ends 2026-12-13 23:59 ET and the live safe prices were set for list cost. The PR 13 entry below is superseded on this point.
