@@ -18,6 +18,7 @@ Close each one with the result and a link to the data, then status `done` or `st
  7.0  E05  Objection FAQ and fit block  (needs owner OK, proposed)
  6.0  E04  Renter angle in videos  (no approval needed, proposed)
  6.0  E06  Refill ladder (1 / 2 / 4) and Year set  (needs owner OK, proposed)
+ 6.0  E11  $30 TikTok Promote test  (needs owner OK, approved)
  5.7  E03  Lead with 'keep your shower head'  (needs owner OK, proposed)
  5.3  E08  Refill reminder email  (no approval needed, proposed)
  5.0  E07  Faster delivery source  (no approval needed, proposed)
