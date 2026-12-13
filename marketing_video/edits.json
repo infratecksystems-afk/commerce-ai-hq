@@ -1946,5 +1946,416 @@
     "text": "maker's spec"
    }
   ]
+ },
+ {
+  "id": "kw-v3-04-am-i-being-replaced",
+  "style": "native",
+  "duration": 12,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      480,
+      330,
+      330
+     ],
+     [
+      480,
+      330,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 5.2,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      320
+     ],
+     [
+      410,
+      190,
+      280
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.2,
+    "end": 8.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      320
+     ],
+     [
+      520,
+      440,
+      230
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.4,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "shower head: wait\u2026 am I being replaced?"
+   },
+   {
+    "start": 2.6,
+    "end": 5.2,
+    "text": "filter: no bro. I just live in the pipe now"
+   },
+   {
+    "start": 5.2,
+    "end": 8.4,
+    "text": "filter: 20 layers, one's vitamin C. you just keep doing the spray thing"
+   },
+   {
+    "start": 8.4,
+    "end": 12,
+    "text": "shower head: \u2026ok cool"
+   }
+  ],
+  "chips": [
+   {
+    "start": 5.2,
+    "end": 8.4,
+    "text": "maker's spec"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-05-didnt-buy",
+  "style": "native",
+  "duration": 11,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      480,
+      330,
+      330
+     ],
+     [
+      480,
+      330,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 4.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      260,
+      140,
+      440
+     ],
+     [
+      270,
+      150,
+      400
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 4.8,
+    "end": 7.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      330
+     ],
+     [
+      410,
+      190,
+      270
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 7.6,
+    "end": 11,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "things I didn't buy:\n\u2717 a new shower head"
+   },
+   {
+    "start": 2.4,
+    "end": 4.8,
+    "text": "things I didn't buy:\n\u2717 a new shower head\n\u2717 new plumbing"
+   },
+   {
+    "start": 4.8,
+    "end": 7.6,
+    "text": "things I did buy:\n\u2713 this. it goes in the middle"
+   },
+   {
+    "start": 7.6,
+    "end": 11,
+    "text": "same shower head, now with a vitamin C filter. link in bio"
+   }
+  ],
+  "chips": []
+ },
+ {
+  "id": "kw-v3-06-zoom-in",
+  "style": "native",
+  "duration": 10,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 3.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      420,
+      420,
+      800
+     ],
+     [
+      520,
+      440,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 3.4,
+    "end": 7.0,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      330,
+      200
+     ],
+     [
+      520,
+      590,
+      200
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 7.0,
+    "end": 10,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.4,
+    "text": "zooming into a shower filter because nobody shows the inside"
+   },
+   {
+    "start": 3.4,
+    "end": 7.0,
+    "text": "20 stages. one of them is vitamin C, which reacts with chlorine"
+   },
+   {
+    "start": 7.0,
+    "end": 10,
+    "text": "and it sits between the arm and your own shower head"
+   }
+  ],
+  "chips": [
+   {
+    "start": 3.4,
+    "end": 7.0,
+    "text": "maker's spec \u00b7 source: USDA Forest Service"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-07-maintenance",
+  "style": "native",
+  "duration": 11,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      330
+     ],
+     [
+      410,
+      190,
+      290
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 6.0,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      160,
+      580,
+      420
+     ],
+     [
+      160,
+      580,
+      330
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.0,
+    "end": 8.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      330
+     ],
+     [
+      520,
+      450,
+      260
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.6,
+    "end": 11,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "\"is a shower filter a lot of maintenance?\""
+   },
+   {
+    "start": 2.6,
+    "end": 6.0,
+    "text": "you swap this cartridge every 4 to 6 months"
+   },
+   {
+    "start": 6.0,
+    "end": 8.6,
+    "text": "that's the maintenance"
+   },
+   {
+    "start": 8.6,
+    "end": 11,
+    "text": "set a phone reminder and forget about it"
+   }
+  ],
+  "chips": [
+   {
+    "start": 2.6,
+    "end": 6.0,
+    "text": "maker's rating"
+   }
+  ]
  }
 ]
