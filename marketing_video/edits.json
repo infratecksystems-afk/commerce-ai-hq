@@ -3586,5 +3586,483 @@
    }
   ],
   "tiktokCaption": "straight answer, no hype #showerfilter #hardwater #honestreview #showertok"
+ },
+ {
+  "id": "kw-r3-01-two-bathrooms",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 11,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3.5,
+    "view": [
+     [
+      470,
+      300,
+      420
+     ],
+     [
+      460,
+      290,
+      380
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 3.5,
+    "end": 7,
+    "view": [
+     [
+      410,
+      190,
+      360
+     ],
+     [
+      410,
+      190,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 7,
+    "end": 11,
+    "from": 6,
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "two bathrooms in the house?"
+   },
+   {
+    "start": 3.5,
+    "end": 7,
+    "text": "there's a 2-filter set. one for each shower"
+   },
+   {
+    "start": 7,
+    "end": 11,
+    "text": "both just screw on. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 7,
+    "end": 11,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "one for each bathroom #showerfilter #twobathrooms #homeupgrade #bathroomupgrade"
+ },
+ {
+  "id": "kw-r3-02-whose-shower",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 12,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3,
+    "view": [
+     [
+      430,
+      240,
+      420
+     ],
+     [
+      420,
+      240,
+      360
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 3,
+    "end": 6,
+    "view": [
+     [
+      410,
+      190,
+      340
+     ],
+     [
+      410,
+      190,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 6,
+    "end": 9,
+    "view": [
+     [
+      400,
+      400,
+      420
+     ],
+     [
+      400,
+      400,
+      370
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 9,
+    "end": 12,
+    "view": [
+     [
+      380,
+      250,
+      600
+     ],
+     [
+      380,
+      240,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "me: getting a shower filter"
+   },
+   {
+    "start": 3,
+    "end": 6,
+    "text": "the kids' bathroom / guest bathroom:\n\"and me??\""
+   },
+   {
+    "start": 6,
+    "end": 9,
+    "text": "fine. the 2-filter set"
+   },
+   {
+    "start": 9,
+    "end": 12,
+    "text": "one per bathroom. link in bio"
+   }
+  ],
+  "chips": [],
+  "tiktokCaption": "nobody gets left out #momtok #showerfilter #guestbathroom #homehacks"
+ },
+ {
+  "id": "kw-r3-03-chloramine-no",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 12,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3,
+    "view": [
+     [
+      410,
+      190,
+      380
+     ],
+     [
+      410,
+      190,
+      340
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 3,
+    "end": 6.5,
+    "view": [
+     [
+      400,
+      330,
+      320
+     ],
+     [
+      400,
+      350,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 6.5,
+    "end": 10,
+    "view": [
+     [
+      400,
+      480,
+      320
+     ],
+     [
+      400,
+      470,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 10,
+    "end": 12,
+    "view": [
+     [
+      380,
+      250,
+      600
+     ],
+     [
+      380,
+      240,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "\"does it remove chloramine?\""
+   },
+   {
+    "start": 3,
+    "end": 6.5,
+    "text": "honest answer: we don't claim that"
+   },
+   {
+    "start": 6.5,
+    "end": 10,
+    "text": "the vitamin C layer is for chlorine. some cities use chloramine, check your water report"
+   },
+   {
+    "start": 10,
+    "end": 12,
+    "text": "straight answers only. link in bio"
+   }
+  ],
+  "chips": [],
+  "tiktokCaption": "check your city's water report first #showerfilter #chloramine #honestreview #showertok"
+ },
+ {
+  "id": "kw-r3-04-do-they-work",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 13,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 3.5,
+    "from": 19,
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 3.5,
+    "end": 7,
+    "from": 26,
+    "zoom": [
+     1.0,
+     1.04
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 7,
+    "end": 10,
+    "view": [
+     [
+      400,
+      400,
+      420
+     ],
+     [
+      400,
+      400,
+      360
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 10,
+    "end": 13,
+    "view": [
+     [
+      410,
+      190,
+      380
+     ],
+     [
+      410,
+      190,
+      320
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "\"do shower filters even work?\""
+   },
+   {
+    "start": 3.5,
+    "end": 7,
+    "text": "here's the maker's own chlorine test. their test, not ours"
+   },
+   {
+    "start": 7,
+    "end": 10,
+    "text": "vitamin C reacts with chlorine. it won't soften water"
+   },
+   {
+    "start": 10,
+    "end": 13,
+    "text": "that's all we claim. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 7,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "the no-hype version #showerfilter #dotheywork #honestreview #vitamincshowerfilter"
+ },
+ {
+  "id": "kw-r3-05-three-questions",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 14,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 4.5,
+    "from": 6,
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 4.5,
+    "end": 9,
+    "view": [
+     [
+      400,
+      400,
+      420
+     ],
+     [
+      400,
+      400,
+      370
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 9,
+    "end": 14,
+    "view": [
+     [
+      410,
+      190,
+      380
+     ],
+     [
+      410,
+      190,
+      320
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 4.5,
+    "text": "\"can I install it myself?\"\nyes, it screws on by hand"
+   },
+   {
+    "start": 4.5,
+    "end": 9,
+    "text": "\"how often do I change it?\"\nthe maker says every 4-6 months"
+   },
+   {
+    "start": 9,
+    "end": 14,
+    "text": "\"what about water pressure?\"\nwe're testing that on our own sample. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 4.5,
+    "text": "supplier's demo video"
+   },
+   {
+    "start": 4.5,
+    "end": 9,
+    "text": "maker's spec"
+   }
+  ],
+  "tiktokCaption": "the 3 questions everyone asks #showerfilter #renterfriendly #faq #bathroomupgrade"
  }
 ]
