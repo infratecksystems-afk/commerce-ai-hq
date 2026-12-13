@@ -1,5 +1,11 @@
 # Test results
 
+## 2026-12-13 laptop pass
+- `python -m pytest -q tests`: 60 passed (docs only).
+- PageSpeed Insights mobile (pagespeed.web.dev in owner's Chrome): home 98/96/96/92, product 99/82/96/100 (perf/a11y/best practices/SEO).
+- Tablet render 820 px home, 768 px product: no horizontal overflow (JS check) + screenshot.
+- Theme commit e7aabd93 checked with theme_screenshot (390 px product page renders).
+
 ## 2026-12-13 store review
 - `python -m pytest -q tests`: 60 passed (no code changed; docs only).
 - Store checks: theme_screenshot phone + desktop of home, product, cart, Guides list and a guide after the changes; article images confirmed by `articles { image }` query.

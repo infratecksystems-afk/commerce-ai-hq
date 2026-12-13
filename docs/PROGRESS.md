@@ -2,6 +2,8 @@
 
 | Item | Status |
 |---|---|
+| Abandoned-checkout email (Shopify Messaging) | verified 2026-12-13: English copy, Active; not test-sent |
+| Store speed / tablet | verified 2026-12-13: PSI mobile home 98, product 99; tablet 768/820 ok; a11y fixes e7aabd93 awaiting publish |
 | Repo, schema, DB layer | completed and verified (tests) |
 | Task queue (leases, retries, dead letter, idempotency, dependencies, depth limits) | completed and verified |
 | Policy engine, modes, approvals, emergency stop | completed and verified |

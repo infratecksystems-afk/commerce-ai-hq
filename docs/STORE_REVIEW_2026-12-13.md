@@ -91,3 +91,37 @@ Not done, and why:
 - Not done: logo (none uploaded yet; Organization markup already outputs it once `settings.logo` is set);
   per-offer return policy (Organization-level MerchantReturnPolicy already present; refill return terms to confirm);
   FAQ markup deliberately not added.
+
+## Laptop pass via the owner's Chrome, 2026-12-13 ~19:50 UTC (2:50 PM ET)
+
+**Abandoned-checkout email (directive section 10): done, verified in the editor.** Shopify Messaging automation
+"Récupérer le paiement abandonné" (flow 47762407578; the automation name is admin-only). Message now:
+subject "Your Kindwater order isn't finished yet", preview "Your cart is saved. Free US shipping and 30-day returns.",
+heading "Still thinking it over?", body and button "Finish my order" from docs/marketing/LIFECYCLE_EMAILS.md,
+footer "Don't want these emails? Unsubscribe". No French text left in the message. Editing put it in Draft; set back
+to **Active** (status shown Active on the automation page). No discount, no urgency. Not yet test-sent.
+Footer shows the store address from Shopify settings (legal requirement for marketing email).
+
+**PageSpeed Insights (pagespeed.web.dev, mobile, run in the owner's Chrome), 2026-12-13 14:48 ET:**
+
+| Page | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
+|---|---|---|---|---|---|---|---|
+| Home | 98 | 96 | 96 | 92 | 2.3 s | 0.004 | 0 ms |
+| Product /products/shower-filter | 99 | 82 | 96 | 100 | 1.9 s | 0 | 0 ms |
+
+No field data (not enough traffic). Failing audits and what we did (theme commit e7aabd93, awaiting the owner's
+publish tap together with 603294a6):
+- Footer small print contrast (#1F2A26 at 60% on #F6F1E9, about 4.2:1): raised to 85% opacity (about 8:1).
+- Sticky add-to-cart button had no accessible name on mobile (icon only): `aria-label="Add to cart"`.
+- Home page had no meta description (shop description empty): theme fallback description on the index template.
+- Not fixed (Horizon core, low impact): gallery dot buttons use aria-selected without role="tab" and are under
+  24 px targets; heading order on the product page; render-blocking CSS and image-delivery hints.
+
+**Tablet check: done.** The Chrome window is maximized so resizing had no effect; the live pages were rendered
+in same-origin frames at 820 px (home) and 768 px (product). No horizontal overflow on either; the hero switches
+to the split layout, the product page keeps the gallery left and buy box right. Screenshot:
+project files store-preview/cro-2026-12-13/tablet-820-home_768-product.jpg. Small point: at 768 px the product
+gallery thumbnails are small (about 100 px); left as is.
+
+Note: the owner's Chrome had a preview cookie for the old theme 191913951386, so it showed the old rain-shower hero.
+The live theme is 191926403226 (role MAIN; its name still says "UX staging ... (unpublished)", which is only a label).

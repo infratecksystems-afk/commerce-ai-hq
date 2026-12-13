@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-13 laptop pass
+- Abandoned-checkout email now English and active; PSI mobile home 98/96/96/92, product 99/82/96/100; tablet 768/820 checked; theme commit e7aabd93 (contrast, cart button label, home meta description) awaiting publish.
+
 ## Unreleased (2026-12-13) Store review
 - Shopper walk-through of the live store (`docs/STORE_REVIEW_2026-12-13.md`): guide articles get real photos (placeholder T-shirt removed), SEO titles on contact/shipping/returns pages, home hero switched to the real fitted-filter photo (new `split` layout in `kw-hero`), footer Help menu, empty social links removed. Theme changes committed on 191926403226, published 2026-12-13 00:28 UTC (owner tap).
 
