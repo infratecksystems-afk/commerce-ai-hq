@@ -864,5 +864,302 @@
     "text": "Source: USDA Forest Service (2005)"
    }
   ]
+ },
+ {
+  "id": "kw-pro-07-what-it-doesnt-do",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      280
+     ],
+     [
+      520,
+      440,
+      330
+     ]
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.3,
+    "zoom": [
+     1.03,
+     1.13
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 4.6,
+    "zoom": [
+     1.14,
+     1.05
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      380
+     ],
+     [
+      165,
+      580,
+      300
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Straight answers about shower water.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "What a vitamin C shower filter *doesn't* do."
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "It doesn't *soften* hard water."
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Our vitamin C source covers *chlorine,* not chloramine."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "And cartridges run out. Swap every *4 to 6 months.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Supplier photo"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+   },
+   {
+    "start": 8.8,
+    "end": 12,
+    "text": "Maker's rating \u00b7 supplier photo"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-08-renting",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 0.4,
+    "zoom": [
+     1.22,
+     1.1
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 5.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      430,
+      300,
+      700
+     ],
+     [
+      420,
+      280,
+      560
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your shower head",
+      "anchor": "right"
+     },
+     {
+      "at": [
+       210,
+       70
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Shower arm",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.6,
+    "end": 8.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      620,
+      440,
+      320
+     ],
+     [
+      610,
+      430,
+      380
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 8.8,
+    "end": 12,
+    "from": 8.6,
+    "zoom": [
+     1.04,
+     1.12
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Keep your shower head. Filter the water.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Renting? You can still *filter your shower.*"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "It goes between the arm and the head. *No new plumbing.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Keep the shower head that *came with the place.*"
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "Moving out? Unscrew it and *put the head back.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 8.8,
+    "text": "Supplier photo"
+   },
+   {
+    "start": 8.8,
+    "end": 12,
+    "text": "AI-generated scene"
+   }
+  ]
  }
 ]

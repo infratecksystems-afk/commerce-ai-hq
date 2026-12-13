@@ -22,7 +22,7 @@ Research → Script → Creative brief → Production → Quality review → App
 
 ## Cadence
 
-Target: 7 to 14 videos a week. This week: 9 are ready (6 edited with product photos, 3 text-led), and the plan is
+Target: 7 to 14 videos a week. 11 are ready (8 edited with product photos, 3 text-led), and the plan is
 1 a day at about 7 PM ET. The same file goes to TikTok, Instagram Reels and YouTube Shorts, and the cover frame
 goes to Pinterest. Raise to 2 a day only after the first week's numbers show which formats hold viewers.
 
@@ -53,6 +53,8 @@ goes to Pinterest. Raise to 2 a day only after the first week's numbers show whi
 | KWV-007 | Your shower water has a job (text) | off |
 | KWV-008 | Vitamin C vs chlorine, science (text) | off |
 | KWV-009 | Why we made Kindwater (text) | off |
+| KWV-010 | What it doesn't do (objection answer) | on |
+| KWV-011 | Renting? Filter your shower (experiment E04, hypothesis) | on |
 
 ## Topic bank (next, by format)
 

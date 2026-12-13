@@ -8,7 +8,7 @@ Made from: the store's two supplier photos (real product, unchanged), one AI-gen
 (Canva, fictional bathroom, no product shown), captions/callouts/zooms in code. Sound: the clip's own water
 sound; add a song from TikTok's commercial music library on top.
 
-**AI label:** videos 1, 2, 4, 5 and 6 contain realistic AI footage. When posting, turn on
+**AI label:** videos 1, 2, 4, 5, 6, 7 and 8 contain realistic AI footage. When posting, turn on
 More options > "AI-generated content". Video 3 has no AI footage. Asset ids, posting order and per-channel links: `content-log.csv`.
 
 Post video 1 first.
@@ -26,8 +26,12 @@ Post video 1 first.
 | 4 | kw-pro-04-3-things-before-you-buy.mp4 (15 s) | `3 honest things to know before you buy a shower filter. Save this for later. #showerfilter #buyingguide #bathroomupgrade #showertok #kindwater` |
 | 5 | kw-pro-05-new-head-or-filter.mp4 (15 s) | `Like your shower head? Keep it. An inline filter goes between the arm and the head, and you swap only the cartridge. #showerfilter #showerhead #bathroomrefresh #showertok #kindwater` |
 | 6 | kw-pro-06-chlorine-or-chloramine.mp4 (15 s) | `Do you know if your tap water uses chlorine or chloramine? Your utility's yearly water quality report usually says. Here's why it matters for vitamin C filters. #tapwater #showerfilter #watertok #homehacks #kindwater` |
+| 7 | kw-pro-07-what-it-doesnt-do.mp4 (15 s) | `What a vitamin C shower filter doesn't do: it doesn't soften hard water, our source covers chlorine (not chloramine), and cartridges run out. #showerfilter #honestreview #hardwater #showertok #kindwater` |
+| 8 | kw-pro-08-renting.mp4 (15 s) | `Renting? Keep the shower head that came with the place. The filter goes between the arm and the head, and comes off when you move. #renterfriendly #apartmenthacks #showerfilter #rentalbathroom #kindwater` |
 
 Claims used and their sources: "20-stage cartridge with a vitamin C layer" and "swap about every 4-6 months"
 = maker's listing (AliExpress 3256809230136700, research/2026-12-12-supplier-confirmation.md);
 "US tap water is treated with chlorine or chloramine" = CDC; "vitamin C reacts with chlorine" = USDA Forest
 Service 2005 tech tip (chlorine only, never chloramine); "your utility's yearly water quality report" = EPA Consumer Confidence Report rule (community water systems report to customers yearly). No prices, no health, skin or hair claims.
+
+Never say the filter softens hard water or removes minerals (vitamin C reacts with chlorine; it does not soften water).
