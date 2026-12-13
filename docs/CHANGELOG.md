@@ -9,6 +9,9 @@
 ## 0.2.1 (2026-12-12) Owner overview page
 - `docs/overview/index.html`: one-page, plain-words overview for the owner (order flow, agents by real status, daily shifts, on/off switches, money per sale, owner steps). Published as artifact https://claude.ai/artifact/HXeV3uQqJru6ewse67zYVx. Live facts sit in one JSON block.
 - Shift playbook: new OWNER OVERVIEW PAGE step; shifts refresh only that JSON block with real numbers.
+## Unreleased (2026-12-12) Launch
+- `store/costs.json`: cost basis moved to the confirmed supplier's non-sale list prices (free US shipping); test expectations updated.
+- `docs/LAUNCH.md`: purchase blockers checked live, margin table at list cost, safe prices proposed (set $69.99, refill $24.99, 2-pack $38.99).
 
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).

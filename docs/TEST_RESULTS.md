@@ -8,6 +8,7 @@ variants read back ("Shower filter" $39.99, "Starter set (filter + 2 extra cartr
 2026-12-12 (0.2.1, overview page): `python -m pytest -q tests` -> **60 passed** (no code changed). Overview page checked with Playwright
 at 400px light and dark and 1100px light: no console errors, no sideways scroll. Store facts on it re-read live via the Shopify connector 18:33 UTC
 (Kindwater, Basic, 2 ACTIVE products, prices $39.99 / $64.99 / $22.99 / $31.99, stock 0, 0 media, 0 orders). Shift refresh step: implemented-untested (no shift has run it yet).
+2026-12-12 19:05 UTC (launch, list-price costs): `python -m pytest -q tests` -> **60 passed**. Live read via Shopify connector: password off, free US rate active, 4 variants stock 0 / DENY, only privacy policy present.
 
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
