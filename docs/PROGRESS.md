@@ -50,3 +50,4 @@
 | Creative studio + content engine (docs/marketing/CREATIVE_STUDIO.md, CONTENT_ENGINE.md, content-log.csv): 9 videos with ids KWV-001..009 | implemented-untested: nothing posted, no performance data; product photography planned (sample not arrived) |
 
 - 2026-12-13: real-footage videos (kw-real-01/02) from supplier listing video: implemented, frames checked by eye; not posted.
+| Supplier alternatives (cheaper/faster source) | verified (read-only, 2026-12-12): none better for drop-ship; see research/2026-12-12-supplier-alternatives.md. CJ, Spocket, Zendrop, Faire not checked (blocked) |

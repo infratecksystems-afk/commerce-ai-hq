@@ -76,3 +76,5 @@ storefront in English (store language is still French).
 ## 2026-12-12 UX/CRO pass
 - `python -m pytest -q tests`: 60 passed (no code changed; store content and staged theme only).
 - 2026-12-13 19:50 UTC: pytest 60 passed (video thread, real-footage round).
+## 2026-12-12 supplier alternatives (docs/research only)
+- `python -m pytest -q tests`: 60 passed. No code changed.
