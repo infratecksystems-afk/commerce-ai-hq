@@ -55,3 +55,5 @@ Not yet tested live: Wikimedia API, competitor sites, Shopify store, Anthropic A
 through the Shopify connector: products, pages, menus and US shipping rate read back after each write; theme
 homepage and product page screenshotted at desktop and mobile before commit. Not tested: checkout (no payments yet),
 storefront in English (store language is still French).
+
+- 2026-12-13 19:50 UTC: pytest 60 passed (video thread, real-footage round).

@@ -2357,5 +2357,194 @@
     "text": "maker's rating"
    }
   ]
+ },
+ {
+  "id": "kw-real-01-drop-test",
+  "style": "native",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 3.5,
+    "from": 19.8,
+    "zoom": [
+     1.08,
+     1.0
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 3.5,
+    "end": 6.5,
+    "from": 24.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 6.5,
+    "end": 9.5,
+    "from": 6.2,
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 9.5,
+    "end": 12.5,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      520
+     ],
+     [
+      350,
+      195,
+      440
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 12.5,
+    "end": 15,
+    "from": 27.6,
+    "zoom": [
+     1.02,
+     1.08
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "left glass: tap water. right glass: through this filter"
+   },
+   {
+    "start": 3.5,
+    "end": 6.5,
+    "text": "the maker's test drops turn yellow when there's chlorine"
+   },
+   {
+    "start": 6.5,
+    "end": 9.5,
+    "text": "this is the filter they used"
+   },
+   {
+    "start": 9.5,
+    "end": 12.5,
+    "text": "made to go between your shower arm and your shower head"
+   },
+   {
+    "start": 12.5,
+    "end": 15,
+    "text": "their test, not ours. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 9.5,
+    "text": "supplier's demo video"
+   },
+   {
+    "start": 12.5,
+    "end": 15,
+    "text": "supplier's demo video"
+   }
+  ]
+ },
+ {
+  "id": "kw-real-02-screws-on",
+  "style": "native",
+  "duration": 10,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 3.5,
+    "from": 6.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 3.5,
+    "end": 6.5,
+    "from": 12.5,
+    "zoom": [
+     1.04,
+     1.0
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.5,
+    "end": 10,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      540
+     ],
+     [
+      350,
+      195,
+      440
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "it just screws on"
+   },
+   {
+    "start": 3.5,
+    "end": 6.5,
+    "text": "water goes through 20 layers on the way out"
+   },
+   {
+    "start": 6.5,
+    "end": 10,
+    "text": "on a shower it goes between the arm and your head. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 6.5,
+    "text": "supplier's demo video \u00b7 maker's spec"
+   }
+  ]
  }
 ]

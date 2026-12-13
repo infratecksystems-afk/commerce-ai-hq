@@ -44,3 +44,7 @@
 
 ## 2026-12-12 Daily shift
 - Added two scheduled tasks (morning shift 7:47 AM ET, evening check 6:13 PM ET) and their playbook (`docs/DAILY_SHIFT.md`, `docs/SHIFT_PLAYBOOK.md`); shift log in project files. Implemented-untested: waiting for owner approval to switch on.
+
+## 2026-12-13 (video thread, real footage)
+- marketing_video: supplier clip support (clipDir/frames, supplier clips picture-only), native chips on dark pills, zoom floor 1.035.
+- Added kw-real-01-drop-test and kw-real-02-screws-on built from the supplier's own listing video (subtitles/voice removed). Captions: marketing_video/CAPTIONS-REAL.md.

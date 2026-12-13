@@ -35,3 +35,5 @@
 | Short videos, week 1 (1-3) code-rendered (`marketing_video/`) | implemented-untested: rendered and frame-checked; not posted (no TikTok/Instagram accounts yet). AI footage: 1 Canva clip, then Canva AI limit reached; product photos and Canva downloads blocked by the environment network (cdn.shopify.com, media.canva.com) |
 | Short videos, edited set (`marketing_video/render-edits.js`, 3 videos with product photos + AI clip) | implemented-untested: rendered and frame-checked; not posted. Videos 1-2 need TikTok's AI-generated label |
 | Creative studio + content engine (docs/marketing/CREATIVE_STUDIO.md, CONTENT_ENGINE.md, content-log.csv): 9 videos with ids KWV-001..009 | implemented-untested: nothing posted, no performance data; product photography planned (sample not arrived) |
+
+- 2026-12-13: real-footage videos (kw-real-01/02) from supplier listing video: implemented, frames checked by eye; not posted.

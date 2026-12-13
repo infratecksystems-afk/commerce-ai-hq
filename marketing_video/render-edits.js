@@ -11,7 +11,7 @@ const DIR = __dirname, OUT = path.join(DIR, 'out'), FPS = 30;
 
 function audioArgs(spec) {
   const clip = path.join(DIR, 'assets', 'ai-shower-clip.mp4');
-  const parts = spec.scenes.filter(s => s.type === 'clip');
+  const parts = spec.scenes.filter(s => s.type === 'clip' && !s.clipDir);  // supplier clips: picture only (their voice-over is not ours)
   if (!parts.length) return { inputs: ['-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100'], filter: null };
   const inputs = ['-f', 'lavfi', '-t', String(spec.duration), '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100', '-i', clip];
   const chains = parts.map((s, i) => {
