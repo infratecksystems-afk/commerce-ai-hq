@@ -62,3 +62,5 @@
 | Supplier alternatives (cheaper/faster source) | verified (read-only, 2026-12-12): none better for drop-ship; see research/2026-12-12-supplier-alternatives.md. CJ, Spocket, Zendrop, Faire not checked (blocked) |
 | Store review 2026-12-13 (photos on guides, page SEO titles, hero photo, footer Help menu) | store data fixes verified live; theme fixes committed, published 2026-12-13 00:28 UTC (owner tap) |
 | Kindwater strategy, offer economics, customer-language DB, experiment register | partial (desk research, 2026-12-13; no sales data; supplier sale end unverified) |
+
+- 2026-12-13: batch 2 (12 new + 5 v3 = 17 ready, one a day from Dec 14): implemented, frames checked by eye.
