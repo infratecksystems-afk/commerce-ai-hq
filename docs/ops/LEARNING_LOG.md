@@ -10,9 +10,14 @@ Template:
 ### L-### <date> <short title>
 - Problem / evidence / alternatives / action / expected / actual / lesson / next / status
 
+### L-007 2026-12-13 Email signup on home page (no code)
+- Action: "Get refill reminders and install tips" signup live on home, 2026-12-13 ~21:40 UTC; signups tagged newsletter,kw-signup. No welcome code (floor).
+- Expected: some visitors leave an email; later refill reminders. Actual: pending. Measure: customers tagged kw-signup vs sessions after this time.
+
 ### L-006 2026-12-13 30-day fit-trial return
 - Problem: fit and leaks are the top buyer worries (strategy/CUSTOMER_LANGUAGE.md); our refund policy was unclear on a wet fit trial.
 - Action: decided (operations thread) to allow returning the filter with its included cartridge within 30 days for a full item refund; store thread updates policy + line under price. Return shipping terms unchanged.
+- LIVE 2026-12-13 21:40 UTC (4:40 PM ET), verified by the store thread: refund policy paragraph + line under the buy buttons linking to it.
 - Cost exposure: inside the 8% refund reserve in the margin model. Expected: fewer fit doubts, more checkouts. Actual: pending.
 - Lesson: hypothesis. Next: track refunds for "doesn't fit" vs orders.
 
