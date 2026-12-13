@@ -1,5 +1,9 @@
 # Test results
 
+2026-12-13 (creator plan, docs only): no code change; `python -m pytest -q tests` -> **60 passed**.
+
+2026-12-13 (SEO pass, store content only, no code change): Shopify GraphQL read-back verified 2 product SEO fields, 1 product description, 1 article title tag, 5 article bodies. `python -m pytest -q tests` -> **60 passed**.
+
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
 transport, order monitor, support classification/drafts, launch checklist, Telegram owner-only/once, API endpoints, Wikimedia 429 handling).

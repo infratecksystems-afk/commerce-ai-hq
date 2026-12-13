@@ -38,3 +38,4 @@
 
 ## 2026-12-12 UX/CRO pass
 - Product content for shower-filter updated live (verified by API response). Theme changes staged on unpublished theme 191926403226 (verified by screenshots), not published: owner tap needed.
+| Kindwater SEO pass (titles/meta, internal links, structured-data + Merchant Center audit) | verified (content writes read back 2026-12-13); theme JSON-LD fixes planned (theme thread); Search Console blocked (owner Google sign-in); Merchant Center 'Limited' cause is a hypothesis (no MC access) |
