@@ -1,5 +1,7 @@
 # Test results
 
+2026-12-13 (store launch playbook, docs only): `python -m pytest -q tests` -> **60 passed** on main + this branch. No code changed.
+
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
 transport, order monitor, support classification/drafts, launch checklist, Telegram owner-only/once, API endpoints, Wikimedia 429 handling).

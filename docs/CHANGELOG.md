@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased (2026-12-13) Store launch playbook
+- `docs/STORE_LAUNCH_PLAYBOOK.md`: honest review of the Dec 12 Kindwater launch, the 13 AI roles, phases 0-11 with owner taps and Chrome/extension steps, owner-only steps, tool limits, fastest order, and a starter brief for the next store. Copy in project files `commerce-ai-hq/playbook/` and as a shareable doc.
+
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
 - Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.

@@ -2,6 +2,7 @@
 
 | Item | Status |
 |---|---|
+| Store launch playbook (`docs/STORE_LAUNCH_PLAYBOOK.md`): Dec 12 feedback, team roles, phases, owner-only steps, starter brief for the next store | completed (documentation; not yet tried on a second store) |
 | Repo, schema, DB layer | completed and verified (tests) |
 | Task queue (leases, retries, dead letter, idempotency, dependencies, depth limits) | completed and verified |
 | Policy engine, modes, approvals, emergency stop | completed and verified |
