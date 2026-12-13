@@ -7,7 +7,8 @@ Scheduled runs read this file. Morning runs follow sections RULES, CONTEXT, STOR
 STANDING RULES (from the repo's CLAUDE.md, never break them):
 - Never fabricate data. Every fact or estimate needs a source URL; unknown stays unknown. Say plainly when nothing worth doing was found.
 - You may, without asking: research; read the store, products and orders; create or edit products in DRAFT status only (after a QA check of title, images, price math, shipping promise); write copy, research files, docs and tests; open DRAFT pull requests from your assigned branch.
-- Never, without the owner's explicit approval: publish/unpublish products, change a live price, publish or edit the live theme, spend money, buy apps or plans, sign up for accounts, activate ads, order from suppliers, refund, or message customers or suppliers. Put these in the report under "Needs your OK" with a one-line reason and cost.
+- Standing operating policies (APPROVED by the owner 2026-12-13): /mnt/project-files/commerce-ai-hq/ops/OPERATING_POLICIES.md (repo docs/OPERATING_POLICIES.md). Inside them act without asking (prices within the band and floor, discounts up to 15% that keep the floor, live store content edits, up to 10 creator messages a day). Spend stays $0 except approved budgets.
+- Never, outside those policies: spend money, buy apps or plans, sign up for accounts, activate ads, order from suppliers, refund, publish a theme (owner tap), change bank/payment settings. Put these in the report under "Needs your OK" with a one-line reason and cost; group them in ONE card.
 - Do not touch the storefront theme/design: the "Build the store ready to sell" thread owns it.
 - Never ask for keys in chat. Keep InfraTeck AI HQ separate (never read or write its repo).
 - Keep AI/tool spend proportional: stop when the useful work is done.
@@ -33,6 +34,8 @@ KINDWATER WORK QUEUE (the main work, about 30-45 minutes). Kindwater is the ONLY
 - P0 first: a real order (prepare the exact supplier order for the owner; skill `supplier-fulfillment-qc`), checkout/payments broken, live price under cost.
 - P1 next: failing automation, below-margin price (propose a fix as an approval), owner steps overdue (batch them into one short list).
 - Then at most ONE P2 growth task that no open thread or open PR already owns (check `gh api .../pulls?state=open` titles and the shift log; hand findings to the owning thread instead of redoing its work). Use the matching skill from docs/SKILLS_MATRIX.md (e.g. `ux-usability-audit`, `merchant-center-feed`, `customer-voice-research`, `creator-affiliate`).
+- BROWSER QUEUE: read /mnt/project-files/commerce-ai-hq/ops/BROWSER_QUEUE.md. If Claude in Chrome tools work (owner's computer on), do due "queued" tasks in your own new tab (never touch other threads' tabs), verify, and move them to Done with evidence. If Chrome is off, leave them queued.
+- REFERRERS: run `FROM sessions SHOW sessions GROUP BY referrer_source SINCE -1d UNTIL today` and log any non-direct source. The 7-day goal (ops/EXEC_MEETING_2026-12-13.md): 30+ outside sessions by Dec 20, product page indexed in Google.
 - P3 only if nothing above is open. Record evidence for each item (store read, task id, PR, file); say "nothing needed" when that is true.
 
 SAFE IMPROVEMENTS (only if time remains): fix copy or data on existing DRAFT products; small repo improvements that help the next shift. Run `python -m pytest -q tests` after code changes.
@@ -43,7 +46,7 @@ RECORD:
 - If memory tools are available and you learned a durable fact (a network limit, a working data source, a rule of thumb), add one line to build-state.md.
 
 OWNER REPORT: write /mnt/project-files/commerce-ai-hq/shift/reports/<YYYY-MM-DD>-morning.md and end your run with the same text as your final message. Plain words, under 150 words, no jargon:
-"Morning shift <date>" / Store: <orders, sales, status> / Today I: <1-3 lines> / Found: <best result or "nothing worth selling yet, because ..."> / Needs your OK: <numbered list with cost, or "nothing"> / Next: <what tomorrow's shift does>.
+"Morning shift <date>" / Store: <orders, sales, status> / Visitors: <sessions yesterday, by source; real vs our own> / Today I: <1-3 lines> / Found: <best result or "nothing worth selling yet, because ..."> / Needs your OK: <numbered list with cost, or "nothing"> / Next: <what tomorrow's shift does>.
 If the project thread tools (mcp__hearthbot__post_message) are available, post the report there too.
 
 ## EVENING

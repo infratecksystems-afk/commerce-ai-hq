@@ -1,5 +1,7 @@
 # Test results
 
+2026-12-13 ~20:45 UTC (daily operations cycle 1, docs and playbook only): `python -m pytest -q tests` -> **86 passed** in 1.6 s. Live: productVariantsBulkUpdate x2 on wnejeq-hg (userErrors empty, read-back 39.99/69.99/24.99/38.99); ShopifyQL sessions/referrer/device/cart reads.
+
 2026-12-13 19:50 UTC (integration of PRs 11, 13-24): `python -m pytest -q tests` -> **86 passed** in 1.1 s (after `pip install -r requirements.txt`). No live store calls.
 
 2026-12-12 (supplier confirmation): `python -m pytest -q tests` -> **61 passed** (pricing-guard test moved to the verified supplier costs:
