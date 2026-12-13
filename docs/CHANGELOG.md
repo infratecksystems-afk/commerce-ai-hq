@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (2026-12-13) Integration of open PRs 11, 13-24
+- One branch merges PRs 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 into main.
+- `store/costs.json`: PR 13 (sale-price costs, verified) and PR 16 (list-price costs, estimate) clashed; kept PR 16 list prices ($25.15 filter / $12.25 cartridge) because the supplier sale ends 2026-12-13 23:59 ET and the live safe prices were set for list cost. The PR 13 entry below is superseded on this point.
+- `store/policies/refund.html`, `shipping.html`: kept PR 16 wording (the launch thread pasted the live policies). `docs/marketing/VIDEO_WEEK_1.md`: kept PR 14 (inline-filter rewrite).
+- Docs logs (CHANGELOG, PROGRESS, TEST_RESULTS) combined from all branches.
+
 ## Unreleased (2026-12-12) Supplier confirmed
 - Supplier read on its own page (owner's Chrome, ship to Virginia): AliExpress 3256809230136700, Bathware Specialty Store (Choice). 20-stage inline shower filter $11.89 and refill cartridge $5.79 (sale to Dec 13; list $25.15 / $12.25), free shipping, Dec 21-28. Record: `research/2026-12-12-supplier-confirmation.md`.
 - `store/costs.json`: costs now `verified` from the supplier page (sale price, est. 6% tax), replacing search-snippet estimates.
