@@ -125,7 +125,7 @@ Full tables (including creator orders) are in the appendix.
 
 | # | Opportunity | Why | Who | Needs owner? |
 |---|---|---|---|---|
-| 1 | Stop selling under the floor (revert or reprice before 11:40 PM ET Dec 13) | Live set loses $10.86/order once the sale ends | this thread → owner | Yes: Allow / price card |
+| 1 | Stop selling under the floor (revert or reprice before 11:40 PM ET Sun Dec 13) | Live set loses $10.86/order once the sale ends | this thread → owner | Yes: Allow / price card |
 | 2 | Re-check supplier price Dec 14 and pick the price sheet | Whole strategy depends on it | coordinator check + owner's Chrome | Chrome on |
 | 3 | Order the sample (~$17-19) | Fit, length, leaks, box contents, real photos and video: our biggest trust gap | owner | Yes: money |
 | 4 | Objection FAQ + fit block on the product page | Leaks, fit, pressure, coloured water, cartridge life are the recurring complaints | CRO thread | Publish tap |
@@ -140,17 +140,17 @@ Full tables (including creator orders) are in the appendix.
 
 | Day (ET) | Priority |
 |---|---|
-| Sat Dec 13, before 11:40 PM | Owner decides prices for after the sale (card in this thread); Allow the revert task if chosen. |
-| Sun Dec 14 morning | Read supplier page in owner's Chrome: sale renewed or not. Pick sheet A (sale cost) or B (list cost). |
-| Sun Dec 14 | Owner orders the sample (if approved). Start E07 delivery-source search. |
-| Mon Dec 15 | Product page FAQ/fit block from `CUSTOMER_LANGUAGE.md` on an unpublished theme (CRO thread). |
+| Sun Dec 13, before 11:40 PM | Owner decides prices for after the sale (card in this thread); Allow the revert task if chosen. |
+| Mon Dec 14 morning | Read supplier page in owner's Chrome: sale renewed or not. Pick sheet A (sale cost) or B (list cost). |
+| Mon Dec 14 | Owner orders the sample (if approved). Start E07 delivery-source search. |
+| Tue Dec 15 | Product page FAQ/fit block from `CUSTOMER_LANGUAGE.md` on an unpublished theme (CRO thread). |
 | Dec 13-19 daily | One short video a day; log views, profile clicks, store sessions. |
-| Wed Dec 17 | If sheet A: propose refill ladder + Year set (approval). |
-| Fri Dec 19 | Review experiment register with real numbers; update ICE scores; first read on the Jan 3 gate. |
+| Thu Dec 17 | If sheet A: propose refill ladder + Year set (approval). |
+| Sat Dec 19 | Review experiment register with real numbers; update ICE scores; first read on the Jan 3 gate. |
 
 ## 6. Grouped owner approvals (nothing done without them)
 
-1. **Prices after the supplier sale** (tonight): revert to $39.99 / $69.99 / $24.99 / $38.99 at 11:40 PM ET, then move
+1. **Prices after the supplier sale** (Sunday Dec 13): revert to $39.99 / $69.99 / $24.99 / $38.99 at 11:40 PM ET, then move
    to the sale-cost sheet ($29.99 / $44.99 / $19.99 / $26.99) only if Dec 14 shows the sale renewed.
 2. **Sample order**: about $17-19 on AliExpress.
 3. **Later, if sheet A**: add Refill 4-pack $44.99 and Year set $49.99.
