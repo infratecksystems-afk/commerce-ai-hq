@@ -60,7 +60,7 @@ Product page against the directive's nine questions (phone, screenshots in proje
 | When it arrives | **improved** | was "10 to 20 days"; now a date range ("most orders arrive between Dec 23 and Jan 2"), computed from today |
 | Returns | yes | 30-day returns under the button |
 
-Fixes in theme commit 77b9a3d6 (waiting for the grouped publish tap): delivery date range, Starter set price,
+Fixes in theme commit 77b9a3d6 + FAQ commit d7ae8cef (published 2026-12-13 01:13 UTC, owner tap): delivery date range, Starter set price,
 keyboard focus outlines switched from sage (3.1:1 on the page background, below 3:1 on sand) to the text colour (13:1).
 
 Accessibility spot checks (WCAG 2.2 AA): body text 13.2:1; muted text 8.2:1; hero secondary text at 70% opacity on sand 4.97:1
