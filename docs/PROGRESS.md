@@ -2,6 +2,8 @@
 
 | Item | Status |
 |---|---|
+| Abandoned-checkout email (Shopify Messaging) | verified 2026-12-13: English copy, Active; not test-sent |
+| Store speed / tablet | verified 2026-12-13: PSI mobile home 98, product 99; tablet 768/820 ok; a11y fixes e7aabd93 awaiting publish |
 | Repo, schema, DB layer | completed and verified (tests) |
 | Task queue (leases, retries, dead letter, idempotency, dependencies, depth limits) | completed and verified |
 | Policy engine, modes, approvals, emergency stop | completed and verified |
@@ -32,3 +34,4 @@
 | Kindwater storefront (Shopify) | partial: theme committed not published, products held at 0 stock, policies drafted; see docs/STORE_BUILD.md |
 | AI selling skills (`.claude/skills/`: listing, launch readiness, ad creative, support reply) + tooling register (docs/AI_TOOLING.md) | implemented-untested: skill files tested for format/guardrails; not yet run on the live store (Shopify connector needs reconnect) |
 | GitHub marketing skills (14 from coreyhaines31/marketingskills, frontend-design from anthropics/skills), Markdown-only, pinned; shared context `.claude/product-marketing.md` | implemented-untested: format/licence/no-executables tests pass; not yet used on a live page |
+| Store review 2026-12-13 (photos on guides, page SEO titles, hero photo, footer Help menu) | store data fixes verified live; theme fixes committed, published 2026-12-13 00:28 UTC (owner tap) |
