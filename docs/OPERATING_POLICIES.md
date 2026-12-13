@@ -23,6 +23,7 @@ Floor rule: every order keeps at least **$8 and 15%** contribution after supplie
 | Starter set (3 cartridges) | $68.99 | $36.99 | $79.99 | $69.99 |
 | Refill, 1 | $24.99 | $16.99 | $29.99 | $24.99 |
 | Refill, 2 | $37.99 | $23.99 | $44.99 | $38.99 |
+| Two bathrooms (2 filters), proposed | $69.99 | $35.99 (est.) | $84.99 | not live; owner card 2026-12-13 4:30 PM ET |
 
 - Agents may change a price inside [floor at the verified cost, ceiling], at most once per product per day, and must
   read it back and log it. A lower price is only allowed when the lower supplier cost was verified that day and is not
@@ -60,3 +61,8 @@ Floor rule: every order keeps at least **$8 and 15%** contribution after supplie
 - Kindwater only, no second store until 25 profitable orders a week for 3 weeks plus the owner's OK.
 - Complementary products may be researched and prepared as DRAFT; making one live needs a card.
 - Never delete products or their history; archive instead.
+
+## Offer decisions log
+- 2026-12-13: Refill plan (cartridge every 4 months, $24.99, skip/cancel any time, Shopify Subscriptions app): DRAFT only; goes live after the sample confirms the cartridge fits, because it promises repeat deliveries. No plan discount unless the supplier sale cost is confirmed.
+- 2026-12-13: 10% welcome code: HOLD; breaks the floor at list cost (filter $35.99 -> +$5.62). Decide after the Dec 14 supplier check; if allowed, filter and set only.
+- 2026-12-13: "Two bathrooms" 2-filter set $74.99 (+$15.22, 20% at list cost): auto mode blocked the variant create; sent to the owner as a card.
