@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 (2026-12-13) Kindwater strategy, offers and experiment register
+- `docs/strategy/KINDWATER_STRATEGY.md`: CEO verdict (no defensible advantage today), positioning, profit per offer at sale and list supplier cost, break-even and cash flow, top 10 opportunities, 7-day sprint, grouped owner approvals.
+- `docs/strategy/CUSTOMER_LANGUAGE.md` + `research/strategy/customer_language.json`: customer-language database v1 (evidence vs hypothesis, sourced).
+- `commerce_hq/offers.py` + `research/strategy/offer_inputs.json`: offer economics, $8/15% floor check, lowest safe price.
+- `commerce_hq/experiments.py` + `research/strategy/experiments.json` + `docs/strategy/EXPERIMENTS.md`: ICE-ranked experiment register (10 entries).
+
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
 - Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.

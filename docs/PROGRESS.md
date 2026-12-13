@@ -32,3 +32,4 @@
 | Kindwater storefront (Shopify) | partial: theme committed not published, products held at 0 stock, policies drafted; see docs/STORE_BUILD.md |
 | AI selling skills (`.claude/skills/`: listing, launch readiness, ad creative, support reply) + tooling register (docs/AI_TOOLING.md) | implemented-untested: skill files tested for format/guardrails; not yet run on the live store (Shopify connector needs reconnect) |
 | GitHub marketing skills (14 from coreyhaines31/marketingskills, frontend-design from anthropics/skills), Markdown-only, pinned; shared context `.claude/product-marketing.md` | implemented-untested: format/licence/no-executables tests pass; not yet used on a live page |
+| Kindwater strategy, offer economics, customer-language DB, experiment register | partial (desk research, 2026-12-13; no sales data; supplier sale end unverified) |
