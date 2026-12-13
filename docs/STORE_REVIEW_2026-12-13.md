@@ -137,3 +137,7 @@ The live theme is 191926403226 (role MAIN; its name still says "UX staging ... (
 - Declined: "fits standard 1/2-inch arms" (thread size unverified), "refills always in stock" (drop-ship, can't
   promise). Fit-trial return promise waits for ops to confirm the refund terms (cartridge water-contact rule).
 - Review app + post-delivery review request: needs an owner install and sends customer messages; held until first order.
+- 21:40 UTC LIVE after owner tap: refund policy fit-trial paragraph (ops L-006; saved in admin via Chrome because the
+  app lacks write_legal_policies), fit line under the buy buttons (commit 42d21b08), email signup (6cb6a935 + schema
+  fix c71b8bdd). Verified on the live store (signup form present, no Liquid error, fit line, policy text).
+  store/policies/refund.html updated to match ("shower head" -> "shower filter").
