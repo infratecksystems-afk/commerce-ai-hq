@@ -5,6 +5,9 @@ KW-HEAD-1 +$21.73; new test keeps the estimated-cost flag covered).
 Live this session: AliExpress item pages read in the owner's Chrome (ship to Abingdon, Virginia); CJdropshipping search stopped at a
 human-verification page (not bypassed). Shopify connector: productUpdate x2 and productOptionUpdate x1 on wnejeq-hg, userErrors empty,
 variants read back ("Shower filter" $39.99, "Starter set (filter + 2 extra cartridges)" $64.99).
+2026-12-12 (0.2.1, overview page): `python -m pytest -q tests` -> **60 passed** (no code changed). Overview page checked with Playwright
+at 400px light and dark and 1100px light: no console errors, no sideways scroll. Store facts on it re-read live via the Shopify connector 18:33 UTC
+(Kindwater, Basic, 2 ACTIVE products, prices $39.99 / $64.99 / $22.99 / $31.99, stock 0, 0 media, 0 orders). Shift refresh step: implemented-untested (no shift has run it yet).
 
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock

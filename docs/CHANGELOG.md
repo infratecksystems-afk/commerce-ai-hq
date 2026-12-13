@@ -6,6 +6,9 @@
 - Shopify (live): products renamed and rewritten to match the listing: "Kindwater Shower Filter" (variants "Shower filter", "Starter set (filter + 2 extra cartridges)"), refill copy updated. Prices unchanged; still 0 stock and tagged verify-before-launch. Supplier photos not used (copied-brand images).
 - Shopify (live, owner's decision): 2 clean supplier photos on the shower filter, 1 on the refill, alt text marked "supplier photo"; 6 images left out (Amazon logo, claim text, duplicates). See the supplier confirmation record.
 - Tests: pricing-guard test follows the verified costs; new test keeps the estimated-cost flag covered.
+## 0.2.1 (2026-12-12) Owner overview page
+- `docs/overview/index.html`: one-page, plain-words overview for the owner (order flow, agents by real status, daily shifts, on/off switches, money per sale, owner steps). Published as artifact https://claude.ai/artifact/HXeV3uQqJru6ewse67zYVx. Live facts sit in one JSON block.
+- Shift playbook: new OWNER OVERVIEW PAGE step; shifts refresh only that JSON block with real numbers.
 
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).

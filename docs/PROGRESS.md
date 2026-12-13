@@ -35,3 +35,4 @@
 | GitHub marketing skills (14 from coreyhaines31/marketingskills, frontend-design from anthropics/skills), Markdown-only, pinned; shared context `.claude/product-marketing.md` | implemented-untested: format/licence/no-executables tests pass; not yet used on a live page |
 | Telegram, cloud deployment, Phase 5 agents | planned |
 | Short-video content, week 1 (7 TikTok/Reels scripts, schedule, filming guide: `docs/marketing/VIDEO_WEEK_1.md`) | planned (drafts; nothing posted; accounts not created) |
+| Owner overview page (artifact, docs/overview/index.html) | verified as a page (Playwright, live store facts 18:33 UTC); daily refresh by shifts implemented-untested |
