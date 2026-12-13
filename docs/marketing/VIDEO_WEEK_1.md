@@ -1,13 +1,16 @@
 # Kindwater: first week of short videos (TikTok + Instagram Reels)
 
 Status: **planned** (drafts only). Nothing has been posted. Posting needs the owner's OK and an approved
-`approvals` row (docs/APPROVAL_POLICIES.md). Written 2026-12-12.
+`approvals` row (docs/APPROVAL_POLICIES.md). Written 2026-12-12; **revised the same day for the confirmed product**:
+an inline shower filter that screws on between the shower arm and your own shower head (not a handheld head).
+Box: filter housing with one cartridge, plumber's tape, 2 washers. Cartridge life about 4-6 months (maker).
+Source: research/2026-12-12-supplier-confirmation.md (PR 13).
 
 ## The short version (read this first)
 
 - **7 videos, one a day**, the same video posted to TikTok and to Instagram Reels.
 - **3 of them can be made today**, with no product: videos 1, 2 and 3. They only need a phone and your shower or sink.
-- **4 need the real shower head** (videos 4 to 7). Film them the day the ~$20 sample arrives.
+- **4 need the real filter** (videos 4 to 7). Film them the day the ~$20 sample arrives.
 - **Your steps:** create the two store accounts (they need your phone number), spend 10-15 minutes a day for
   3-5 days just watching shower and bathroom videos on them so the apps learn what the account is about,
   then film and post. Details in "Before you start".
@@ -22,7 +25,7 @@ Status: **planned** (drafts only). Nothing has been posted. Posting needs the ow
    A business account gets TikTok's free music library that is cleared for selling.
 2. **Create an Instagram account** with the same name, then Settings > Account type > **Switch to professional
    account** > Business.
-3. **Bio for both** (copy this): `Kindwater. Vitamin C filtered shower heads. Store opening soon.`
+3. **Bio for both** (copy this): `Kindwater. Vitamin C shower filters. Keep your own shower head. Store opening soon.`
    After the store opens, add the store link.
 4. **Warm-up, 3 to 5 days:** once a day, scroll shower, bathroom-refresh and cleaning videos for 10-15 minutes.
    Like and follow a few. Do not post yet. Don't buy followers or likes, ever.
@@ -43,12 +46,12 @@ skill file, not a platform rule; we will move it once we see our own numbers).
 | Tue | 2. "Why we made Kindwater" | No |
 | Wed | 3. "Vitamin C vs chlorine, the science in 30 seconds" | No |
 | Thu | 4. "What's in the box" | Yes |
-| Fri | 5. "Swap your shower head in about a minute" | Yes |
+| Fri | 5. "Filter your shower without changing your shower head" | Yes |
 | Sat | 6. "When to change the cartridge" | Yes |
 | Sun | 7. "What it does, and what it doesn't" | Yes (or text only) |
 
 If the sample is late, post videos 1-3 and then pause; do **not** fill gaps with stock or AI footage of a
-shower head pretending to be ours.
+filter pretending to be ours.
 
 If the store is still closed when a video goes up, use the "store not open yet" ending (shown on each script).
 
@@ -70,12 +73,12 @@ app's business/commercial music library.
   2. (2-7 s) Hand under the water. Text: **"US tap water is treated with chlorine or chloramine to kill germs."**
   3. (7-12 s) Wide shot of the bathroom. Text: **"That's a good thing. It's why tap water is safe."**
   4. (12-17 s) Close-up of the shower head. Text: **"But by the time it reaches your shower, its job is done."**
-  5. (17-20 s) Text card: **"So what if you could neutralise the chlorine at the shower head? Tomorrow."**
+  5. (17-20 s) Text card: **"So what if the water met vitamin C before it reached your shower head? Tomorrow."**
 - **Voice (optional, read slowly):** "Your tap water is treated with chlorine or chloramine to keep it safe. That
-  job is done before it reaches your shower. Here's what we do about the chlorine part."
-- **Caption:** `Tap water is treated to be safe. That's good. Here's what happens at the shower head. Follow for part 2.`
+  job is done before it reaches your shower. Here's what we do about the chlorine part, before it reaches your shower head."
+- **Caption:** `Tap water is treated to be safe. That's good. Here's what can happen before it reaches your shower head. Follow for part 2.`
 - **Hashtags (max 5):** `#showerhead #bathroomrefresh #showertok #homeupgrade #kindwater`
-- **Ending, store closed:** text "Follow for part 2." **Store open:** "Shower head link in bio."
+- **Ending, store closed:** text "Follow for part 2." **Store open:** "Shower filter link in bio."
 - **Fact sources:** chlorine/chloramine disinfection and safety, CDC:
   https://cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html ;
   EPA says chloraminated water meeting standards is safe for drinking and bathing: https://www.epa.gov/node/121941
@@ -93,12 +96,12 @@ app's business/commercial music library.
   1. (0-3 s) Hook text.
   2. (3-9 s) Slow shot across a tidy bathroom shelf. Text: **"No made-up promises."**
   3. (9-15 s) Close-up of water drops on tiles. Text: **"No fake reviews. No 'only 3 left'."**
-  4. (15-21 s) Text: **"Just a vitamin C filtered shower head and refills, at a fair price."**
+  4. (15-21 s) Text: **"Just a vitamin C shower filter for the shower head you already have, and refills."**
   5. (21-25 s) Text: **"Kindwater."** (brand name, store font if possible)
 - **Caption:** `A small shower brand that tells you what the product does and nothing more. Follow along while we launch.`
 - **Hashtags:** `#smallbusiness #showerhead #bathroomrefresh #honestbrand #kindwater`
-- **Ending:** store closed: "Follow along." Store open: "Link in bio. $39.99, free US shipping."
-  (Price and free shipping match the store as built, docs/STORE_BUILD.md, PR 10. Check before posting.)
+- **Ending:** store closed: "Follow along." Store open: "Link in bio. Free US shipping."
+  (Add the price only after checking it in the store that day.)
 
 ---
 
@@ -128,48 +131,51 @@ app's business/commercial music library.
 ### Video 4. "What's in the box" (needs the sample)
 
 - **Length:** about 20 s
-- **Hook:** box on a counter, hands opening it. Text: **"$39.99 shower head. Let's see what you get."**
+- **Hook:** box on a counter, hands opening it. Text: **"A shower filter that keeps your shower head. Let's open it."**
 - **Shots:**
   1. (0-3 s) Open the box, top-down view.
-  2. (3-12 s) Lift out each piece, one per second: head, hose, holder, cartridge, washers, anything else.
-     Text names each piece. **Only list what is really in the box.** [CHECK ON SAMPLE]
-  3. (12-17 s) Close-up of the cartridge. Text: **"Vitamin C cartridge. Refills are $16.99."**
-  4. (17-20 s) Text: **"Install tomorrow."**
-- **Caption:** `Everything in the box, nothing skipped. Install video tomorrow.`
-- **Hashtags:** `#unboxing #showerhead #bathroomupgrade #showerfilter #kindwater`
+  2. (3-12 s) Lift out each piece, one per second. The listing shows: filter housing (with the cartridge inside),
+     plumber's tape, 2 rubber washers. Text names each piece. **Only list what is really in the box.** [CHECK ON SAMPLE]
+  3. (12-17 s) Unscrew the housing and show the cartridge. Text: **"20-layer cartridge with vitamin C beads. Lasts about
+     4-6 months (maker's rating)."**
+  4. (17-20 s) Text: **"No new shower head needed. Install tomorrow."**
+- **Caption:** `Everything in the box, nothing skipped. It goes between your shower arm and the head you already have.`
+- **Hashtags:** `#unboxing #showerfilter #bathroomupgrade #showertok #kindwater`
 - **Note:** if the box is the supplier's plain box, say so. Don't add a Kindwater logo that buyers won't receive.
+  Don't say a price on screen unless you checked it in the store that day.
 
 ---
 
-### Video 5. "Swap your shower head in about a minute" (needs the sample)
+### Video 5. "Filter your shower without changing your shower head" (needs the sample)
 
 - **Length:** 30-35 s (one real take, sped up 2x is fine; say "sped up" on screen if you do)
-- **Hook:** hand unscrewing the old head. Text: **"Renters: you can do this. No tools."** [CHECK ON SAMPLE:
-  only say "no tools" if it really goes on by hand]
+- **Hook:** hand unscrewing the shower head. Text: **"Keep the shower head you like. Add this."**
 - **Shots:**
   1. (0-3 s) Hook.
-  2. (3-10 s) Old head off. Text: **"Unscrew the old head (keep it if you rent)."**
-  3. (10-18 s) Wrap plumber's tape if needed, screw on the holder/hose. Text: **"Screw on. Hand tight."**
-  4. (18-25 s) Click the head in, turn the water on. Text: **"Fits standard US shower arms."** [CHECK ON SAMPLE:
-     the 1/2-inch fit is on the listing, not yet confirmed]
-  5. (25-35 s) Water running. Text: **"That's it. Real time: __ minutes."** (fill in your real time)
-- **Caption:** `Real install, real time. Keep your old head if you rent and put it back when you move.`
-- **Hashtags:** `#rentertips #showerhead #diyhome #bathroomupgrade #kindwater`
+  2. (3-8 s) Shower head off the arm. Text: **"Unscrew your shower head. Keep it."**
+  3. (8-14 s) Wrap plumber's tape on the arm's thread, clockwise. Text: **"Tape the thread, clockwise."**
+  4. (14-20 s) Screw the filter onto the arm. Text: **"Filter on. Hand tight."** [CHECK ON SAMPLE: only say
+     "hand tight" if it really seals by hand]
+  5. (20-27 s) Screw the old shower head onto the filter. Text: **"Your shower head goes back on."**
+  6. (27-35 s) Water running. Text: **"Run it 1-2 minutes. Real time: __ minutes."** (fill in your real time)
+- **Caption:** `Real install, real time. The filter sits between the pipe and your own shower head. Renters: it all unscrews when you move.`
+- **Hashtags:** `#rentertips #showerfilter #diyhome #bathroomupgrade #kindwater`
+- **Do not say:** "fits every shower" or "no tools" unless the sample proves it. "Fits standard US 1/2-inch shower
+  arms" only after the sample confirms the thread. [CHECK ON SAMPLE]
 
 ---
 
 ### Video 6. "When to change the cartridge" (needs the sample)
 
 - **Length:** about 20 s
-- **Hook:** new cartridge next to the shower head. Text: **"The part nobody tells you: filters need changing."**
+- **Hook:** new cartridge next to the filter. Text: **"The part nobody tells you: filters need changing."**
 - **Shots:**
   1. (0-3 s) Hook.
-  2. (3-10 s) Twist the head open, swap the cartridge. Text: **"Twist, swap, close."** [CHECK ON SAMPLE]
-  3. (10-16 s) Text: **"Change it about every 2-3 months."** [CHECK ON SAMPLE / supplier sheet; if the
-     supplier gives no number, remove this line]
-  4. (16-20 s) Text: **"Refill $16.99, or 2 for $29.99."**
-- **Caption:** `How a refill swap looks. Set a phone reminder for the change date.`
-- **Hashtags:** `#showerfilter #homehacks #showerhead #cleantok #kindwater`
+  2. (3-10 s) Unscrew the housing, swap the cartridge, close it. Text: **"Unscrew, swap, close."** [CHECK ON SAMPLE]
+  3. (10-16 s) Text: **"About every 4 to 6 months (the maker's rating). Sooner for big households."**
+  4. (16-20 s) Text: **"Refills on our site, free US shipping."** (Add prices only after checking them in the store.)
+- **Caption:** `How a refill swap looks. Set a phone reminder 4 months from today.`
+- **Hashtags:** `#showerfilter #homehacks #cleantok #showertok #kindwater`
 
 ---
 
@@ -181,10 +187,11 @@ app's business/commercial music library.
   1. "It DOES: put vitamin C in the water path. Vitamin C neutralises chlorine (USDA source in caption)."
   2. "It DOESN'T: soften hard water." [Keep only if the supplier sheet doesn't claim softening; we never claim it]
   3. "It DOESN'T: make tap water 'safe'. Your water is already treated to be safe."
-  4. "It DOESN'T: last forever. Cartridges need changing." 
+  4. "It DOESN'T: last forever. Cartridges need changing, about every 4-6 months."
+  4b. "It DOESN'T: replace your shower head. You keep yours."
   5. "Questions? Ask in the comments. We answer every one."
 - **Caption:** `No hype version. Ask us anything in the comments. Vitamin C + chlorine source: USDA Forest Service, 2005.`
-- **Hashtags:** `#honestreview #showerfilter #showerhead #bathroomrefresh #kindwater`
+- **Hashtags:** `#honestreview #showerfilter #showertok #bathroomrefresh #kindwater`
   (`#honestreview` is fine here because it is our own honest list, not a customer review; never pose as a customer.)
 
 ## How to film on a phone (plain guide)
