@@ -13,6 +13,11 @@ More options > "AI-generated content". Video 3 has no AI footage.
 
 Post video 1 first.
 
+**Bio link** (paste in the TikTok profile's Website field once the /pages/start page is published):
+`https://wnejeq-hg.myshopify.com/pages/start?utm_source=tiktok&utm_medium=social`
+(Instagram: `utm_source=instagram`; Pinterest: `utm_source=pinterest`.) Until that page is live, use
+`https://wnejeq-hg.myshopify.com/products/shower-filter?utm_source=tiktok&utm_medium=social`.
+
 | # | File | Caption (paste) |
 |---|---|---|
 | 1 | kw-pro-01-keep-your-shower-head.mp4 (15 s) | `You don't need a new shower head. This filter screws on between the arm and the head you already have. Link in bio. #showerfilter #showerhead #bathroomupgrade #homehacks #kindwater` |
