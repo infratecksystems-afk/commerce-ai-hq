@@ -10,6 +10,9 @@ at 400px light and dark and 1100px light: no console errors, no sideways scroll.
 (Kindwater, Basic, 2 ACTIVE products, prices $39.99 / $64.99 / $22.99 / $31.99, stock 0, 0 media, 0 orders). Shift refresh step: implemented-untested (no shift has run it yet).
 2026-12-12 19:05 UTC (launch, list-price costs): `python -m pytest -q tests` -> **60 passed**. Live read via Shopify connector: password off, free US rate active, 4 variants stock 0 / DENY, only privacy policy present.
 2026-12-12 (competitor analysis): `python -m pytest -q tests` -> **60 passed** (no code changed). Live storefront checks from the owner's Chrome: 19:30 and 19:36 UTC all four variants `available: false`, cart/add 422 "sold out"; ~19:45 UTC after the launch thread's market + ship-from fix: all `available: true`, cart/add 200, shipping_rates for VA 24210 = Free standard shipping $0.00; cart cleared. Checkout payment page not tested.
+2026-12-13 (creator plan, docs only): no code change; `python -m pytest -q tests` -> **60 passed**.
+
+2026-12-13 (SEO pass, store content only, no code change): Shopify GraphQL read-back verified 2 product SEO fields, 1 product description, 1 article title tag, 5 article bodies. `python -m pytest -q tests` -> **60 passed**.
 
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
@@ -61,3 +64,9 @@ Not yet tested live: Wikimedia API, competitor sites, Shopify store, Anthropic A
 through the Shopify connector: products, pages, menus and US shipping rate read back after each write; theme
 homepage and product page screenshotted at desktop and mobile before commit. Not tested: checkout (no payments yet),
 storefront in English (store language is still French).
+
+## 2026-12-12 free sales channels
+- python -m pytest -q tests: 60 passed (docs-only change).
+
+## 2026-12-12 UX/CRO pass
+- `python -m pytest -q tests`: 60 passed (no code changed; store content and staged theme only).

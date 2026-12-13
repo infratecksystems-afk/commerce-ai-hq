@@ -38,3 +38,10 @@
 | Telegram, cloud deployment, Phase 5 agents | planned |
 | Short-video content, week 1 (7 TikTok/Reels scripts, schedule, filming guide: `docs/marketing/VIDEO_WEEK_1.md`) | planned (drafts; nothing posted; accounts not created) |
 | Owner overview page (artifact, docs/overview/index.html) | verified as a page (Playwright, live store facts 18:33 UTC); daily refresh by shifts implemented-untested |
+
+## 2026-12-12 free sales channels
+- Free channels pass: Shop app verified; Google & YouTube installed (partial, needs owner Google sign-in); Microsoft Channel blocked (market-driven shipping); 3 new guides published; free-traffic kit written. See docs/marketing/FREE_CHANNELS.md.
+
+## 2026-12-12 UX/CRO pass
+- Product content for shower-filter updated live (verified by API response). Theme changes staged on unpublished theme 191926403226 (verified by screenshots), not published: owner tap needed.
+| Kindwater SEO pass (titles/meta, internal links, structured-data + Merchant Center audit) | verified (content writes read back 2026-12-13); theme JSON-LD fixes planned (theme thread); Search Console blocked (owner Google sign-in); Merchant Center 'Limited' cause is a hypothesis (no MC access) |
