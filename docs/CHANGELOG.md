@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased (2026-12-13) Store review
+- Shopper walk-through of the live store (`docs/STORE_REVIEW_2026-12-13.md`): guide articles get real photos (placeholder T-shirt removed), SEO titles on contact/shipping/returns pages, home hero switched to the real fitted-filter photo (new `split` layout in `kw-hero`), footer Help menu, empty social links removed. Theme changes committed on 191926403226, awaiting owner publish.
+
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
 - Schema v2 (additive): store_snapshots, store_products, store_orders (no customer data), product_costs, ops_findings, support_drafts, telegram_updates.
