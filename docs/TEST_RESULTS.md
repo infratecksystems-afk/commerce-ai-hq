@@ -22,6 +22,8 @@ at 400px light and dark and 1100px light: no console errors, no sideways scroll.
 - `python -m pytest -q tests`: 60 passed (no code changed; docs only).
 - Store checks: theme_screenshot phone + desktop of home, product, cart, Guides list and a guide after the changes; article images confirmed by `articles { image }` query.
 2026-12-13 (store launch playbook, docs only): `python -m pytest -q tests` -> **60 passed** on main + this branch. No code changed.
+2026-12-13 (0.2.1): `python -m pytest -q tests` -> **66 passed** (new tests/test_offers.py: contribution matches the PR 17 table, floor rule, lowest safe price, commission, input file renders, experiment register valid and ranked).
+Live reads: Shopify connector 01:12 UTC: 2 products ACTIVE, live prices $29.99 / $44.99 / $14.99 / $24.99, unit costs $25.15 / $49.65 / $12.25 / $24.50, 0 orders. AliExpress item page from the cloud session: robot check (sale end not verifiable tonight).
 
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock

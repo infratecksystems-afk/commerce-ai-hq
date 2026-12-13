@@ -21,6 +21,11 @@
 - Shopper walk-through of the live store (`docs/STORE_REVIEW_2026-12-13.md`): guide articles get real photos (placeholder T-shirt removed), SEO titles on contact/shipping/returns pages, home hero switched to the real fitted-filter photo (new `split` layout in `kw-hero`), footer Help menu, empty social links removed. Theme changes committed on 191926403226, published 2026-12-13 00:28 UTC (owner tap).
 ## Unreleased (2026-12-13) Store launch playbook
 - `docs/STORE_LAUNCH_PLAYBOOK.md`: honest review of the Dec 12 Kindwater launch, the 13 AI roles, phases 0-11 with owner taps and Chrome/extension steps, owner-only steps, tool limits, fastest order, and a starter brief for the next store. Copy in project files `commerce-ai-hq/playbook/` and as a shareable doc.
+## 0.2.1 (2026-12-13) Kindwater strategy, offers and experiment register
+- `docs/strategy/KINDWATER_STRATEGY.md`: CEO verdict (no defensible advantage today), positioning, profit per offer at sale and list supplier cost, break-even and cash flow, top 10 opportunities, 7-day sprint, grouped owner approvals.
+- `docs/strategy/CUSTOMER_LANGUAGE.md` + `research/strategy/customer_language.json`: customer-language database v1 (evidence vs hypothesis, sourced).
+- `commerce_hq/offers.py` + `research/strategy/offer_inputs.json`: offer economics, $8/15% floor check, lowest safe price.
+- `commerce_hq/experiments.py` + `research/strategy/experiments.json` + `docs/strategy/EXPERIMENTS.md`: ICE-ranked experiment register (10 entries).
 
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
