@@ -9,6 +9,7 @@ variants read back ("Shower filter" $39.99, "Starter set (filter + 2 extra cartr
 at 400px light and dark and 1100px light: no console errors, no sideways scroll. Store facts on it re-read live via the Shopify connector 18:33 UTC
 (Kindwater, Basic, 2 ACTIVE products, prices $39.99 / $64.99 / $22.99 / $31.99, stock 0, 0 media, 0 orders). Shift refresh step: implemented-untested (no shift has run it yet).
 2026-12-12 19:05 UTC (launch, list-price costs): `python -m pytest -q tests` -> **60 passed**. Live read via Shopify connector: password off, free US rate active, 4 variants stock 0 / DENY, only privacy policy present.
+2026-12-12 (competitor analysis): `python -m pytest -q tests` -> **60 passed** (no code changed). Live storefront checks from the owner's Chrome: 19:30 and 19:36 UTC all four variants `available: false`, cart/add 422 "sold out"; ~19:45 UTC after the launch thread's market + ship-from fix: all `available: true`, cart/add 200, shipping_rates for VA 24210 = Free standard shipping $0.00; cart cleared. Checkout payment page not tested.
 
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
