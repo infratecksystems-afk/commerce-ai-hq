@@ -2,6 +2,13 @@
 
 | Item | Status |
 |---|---|
+| Skill library (2026-12-13): 12 new own skills + 4 upgraded, required sections enforced by tests; 31-capability map in docs/SKILLS_MATRIX.md | implemented (documents); first uses by other threads pending |
+| Capability inventory + agent evaluation (docs/CAPABILITY_INVENTORY.md) | verified against the persistent DB task history 2026-12-13 |
+| Operations review (`ops.py`): P0-P3 alerts, duplicate cancel, stalled tasks, agent scorecards, network-block no-retry | verified: unit tests + run on a copy of the persistent DB (7 P1 alerts, agent states) |
+| Business report (`bi.py`): test orders excluded, missing metrics marked unavailable, ShopifyQL metrics capture | verified: ShopifyQL sessions/referrer/sales read live via the connector 2026-12-13 (20 sessions, all direct, 0 orders) |
+| Telegram alerts (`telegram-test`, `/alerts`, alert delivery once per key) | blocked: TELEGRAM_* variables missing and api.telegram.org not allowed (checked 2026-12-13); code mock-tested |
+| Shift playbook: Kindwater P0-P3 work queue replaces new-product hunting; metrics + ops step | implemented-untested (first run: morning shift 2026-12-13) |
+| Paused schedule jobs in the persistent DB: catalog_sync, store_sync, demand_scan, rank, advance_pipeline | done 2026-12-13 (reversible: `schedule <job> on`) |
 | Repo, schema, DB layer | completed and verified (tests) |
 | Task queue (leases, retries, dead letter, idempotency, dependencies, depth limits) | completed and verified |
 | Policy engine, modes, approvals, emergency stop | completed and verified |

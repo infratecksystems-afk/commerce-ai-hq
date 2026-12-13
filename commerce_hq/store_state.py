@@ -19,7 +19,8 @@ def normalize_graphql(d: dict) -> dict:
         products.append({k: n.get(k) for k in ("id", "title", "handle", "status", "tags", "totalInventory", "tracksInventory", "updatedAt")}
                         | {"media_count": len(n["media"]["nodes"]), "description_chars": len((n.get("description") or "").strip()),
                            "variants": n["variants"]["nodes"]})
-    orders = [{"id": o["id"], "name": o["name"], "createdAt": o["createdAt"],
+    orders = [{"id": o["id"], "name": o["name"], "createdAt": o["createdAt"], "test": bool(o.get("test")),
+               "sourceName": o.get("sourceName"),
                "displayFinancialStatus": o["displayFinancialStatus"], "displayFulfillmentStatus": o["displayFulfillmentStatus"],
                "total": o["totalPriceSet"]["shopMoney"]["amount"], "currency": o["totalPriceSet"]["shopMoney"]["currencyCode"]}
               for o in d["orders"]["nodes"]]
@@ -56,11 +57,13 @@ def save_snapshot(conn, state: dict, source: str, simulated: bool = False) -> in
         conn.execute("DELETE FROM store_products WHERE store=?", (store,))
     for o in state.get("orders", []):
         conn.execute(
-            "INSERT INTO store_orders(store,gid,name,created_at,financial_status,fulfillment_status,total,currency,synced_at,simulated) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(store,gid) DO UPDATE SET financial_status=excluded.financial_status, "
-            "fulfillment_status=excluded.fulfillment_status, total=excluded.total, synced_at=excluded.synced_at",
+            "INSERT INTO store_orders(store,gid,name,created_at,financial_status,fulfillment_status,total,currency,synced_at,simulated,"
+            "test,source_name) VALUES (?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(store,gid) DO UPDATE SET financial_status=excluded.financial_status, "
+            "fulfillment_status=excluded.fulfillment_status, total=excluded.total, synced_at=excluded.synced_at, test=excluded.test, "
+            "source_name=excluded.source_name",
             (store, o["id"], o["name"], o["createdAt"], o.get("displayFinancialStatus"), o.get("displayFulfillmentStatus"),
-             float(o["total"]) if o.get("total") is not None else None, o.get("currency"), fetched, int(simulated)))
+             float(o["total"]) if o.get("total") is not None else None, o.get("currency"), fetched, int(simulated),
+             int(bool(o.get("test"))), o.get("sourceName")))
     return sid
 
 
@@ -125,7 +128,7 @@ def orders(conn, store: str | None = None, limit: int = 200) -> list[dict]:
 def money(conn) -> dict:
     """Actual revenue from synced orders (paid or partially refunded counted at order total; refunds tracked separately)."""
     paid = ("PAID", "PARTIALLY_REFUNDED", "PARTIALLY_PAID")
-    rows = db.rows(conn, "SELECT * FROM store_orders WHERE simulated=0")
+    rows = db.rows(conn, "SELECT * FROM store_orders WHERE simulated=0 AND test=0")   # test orders are never sales
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     revenue = sum(r["total"] or 0 for r in rows if (r["financial_status"] or "").upper() in paid)
     refunded = sum(r["total"] or 0 for r in rows if (r["financial_status"] or "").upper() == "REFUNDED")

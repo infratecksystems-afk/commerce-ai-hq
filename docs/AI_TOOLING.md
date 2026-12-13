@@ -37,3 +37,10 @@ for the pinned commits). All of them read `.claude/product-marketing.md`, which 
 | [anthropics/skills](https://github.com/anthropics/skills) (Apache-2.0) | **Adopted `frontend-design`** | Better storefront and landing-page design. docx/pdf/xlsx/pptx/skill-creator are already on the account. |
 | [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) (MIT) | Rejected | 160+ one-file templates with generic text and repeated promotion of the vendor's own product; no store-specific substance beyond what we have. |
 | Directories (awesome-claude-skills, skills.sh, claudemarketplaces) | Used only to find the above | Aggregators, not sources. |
+
+## Third pass: own skill library (2026-12-13)
+
+No external skill, plugin, app or package was installed. Twelve skills were written in-house from public documentation
+(sources listed in each SKILL.md; review method in `.claude/skills/security-privacy-review/SKILL.md`). Map and status:
+docs/SKILLS_MATRIX.md. Telegram stays the only planned external channel: official Bot API, owner-only chat, token in the
+environment, blocked until the owner sets it up (docs/OPERATIONS.md).

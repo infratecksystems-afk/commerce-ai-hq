@@ -423,3 +423,22 @@ CREATE TABLE IF NOT EXISTS telegram_updates (
     handled_at TEXT NOT NULL,
     reply TEXT
 );
+
+-- ---- Operations (schema v3) ---------------------------------------------------------------
+-- Owner-facing alerts raised by the operations review. One row per key, so a repeating problem is
+-- counted, not re-sent. level: P0 (money or a customer at risk now) .. P3 (housekeeping).
+CREATE TABLE IF NOT EXISTS alerts (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    key TEXT NOT NULL UNIQUE,
+    level TEXT NOT NULL,
+    source TEXT NOT NULL,
+    message TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'open',   -- open | resolved
+    first_seen TEXT NOT NULL,
+    last_seen TEXT NOT NULL,
+    seen_count INTEGER NOT NULL DEFAULT 1,
+    delivered_at TEXT,                     -- when the owner was told (Telegram); NULL = not delivered yet
+    delivery_note TEXT,
+    resolved_at TEXT
+);
+

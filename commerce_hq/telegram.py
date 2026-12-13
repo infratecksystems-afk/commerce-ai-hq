@@ -6,6 +6,7 @@ The bot token comes from TELEGRAM_BOT_TOKEN in the environment, never from chat.
 
 Commands
   /status              health, mode, store snapshot age, open findings
+  /alerts              open P0-P2 alerts from the operations review
   /launch              launch-readiness checklist
   /approvals           pending approvals
   /approve N [note]    approve approval N (owner action, logged)
@@ -71,11 +72,37 @@ class Bot:
         self._call("sendMessage", {"chat_id": self.owner, "text": text[:4000]})
 
 
+def self_test(env=None, transport=None) -> dict:
+    """Check the owner's Telegram set-up without printing secrets: variables present, token valid (getMe),
+    and one test message delivered to the owner chat. Returns a status dict; never raises."""
+    env = os.environ if env is None else env
+    missing = [k for k in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_OWNER_CHAT_ID") if not env.get(k)]
+    if missing:
+        return {"status": "blocked", "step": "env", "detail": f"missing environment variable(s): {', '.join(missing)}"}
+    bot = Bot(None, env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_OWNER_CHAT_ID"], transport=transport)
+    try:
+        me = bot._call("getMe", {})
+    except Exception as e:  # noqa: BLE001
+        msg = str(e)
+        step = "network" if ("agent proxy" in msg or "403" in msg or "allowlist" in msg) else "token"
+        return {"status": "blocked" if step == "network" else "failed", "step": step, "detail": msg[:200].replace(env["TELEGRAM_BOT_TOKEN"], "***")}
+    try:
+        bot.notify("Commerce AI HQ test message: alerts will arrive here. No action needed.")
+    except Exception as e:  # noqa: BLE001
+        return {"status": "failed", "step": "send", "bot": me.get("username"),
+                "detail": str(e)[:200].replace(env["TELEGRAM_BOT_TOKEN"], "***") + " (has the owner pressed Start in the bot chat?)"}
+    return {"status": "verified", "step": "send", "bot": me.get("username")}
+
+
 def handle(conn, text: str) -> str:
     parts = text.split(maxsplit=2)
     cmd = parts[0].lower().split("@")[0] if parts else ""
     if cmd in ("/start", "/help"):
-        return "Commands: /status /launch /approvals /approve N /reject N /stop /resume /report"
+        return "Commands: /status /alerts /launch /approvals /approve N /reject N /stop /resume /report"
+    if cmd == "/alerts":
+        from .ops import open_alerts
+        rows = open_alerts(conn, ("P0", "P1", "P2"))
+        return "\n".join(f"{a['level']} {a['message']}" for a in rows) or "No open alerts."
     if cmd == "/status":
         h = health_snapshot(conn)
         snap = store_state.latest(conn)

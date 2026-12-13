@@ -8,6 +8,10 @@
   import-store FILE.json       load a read-only store capture (store/snapshots/) into the store mirror
   load-costs FILE.json         load the per-SKU cost basis (store/costs.json) for the pricing guard
   telegram [--once]            run the owner's Telegram command center (needs TELEGRAM_BOT_TOKEN, TELEGRAM_OWNER_CHAT_ID)
+  telegram-test                check the Telegram set-up and send the owner one test message
+  ops-review                   operations review: alerts (P0-P3), stalled/duplicate tasks, agent scorecards
+  bi-report [--metrics F] [--md]  business report; missing figures are marked unavailable
+  schedule [JOB on|off] [--why TEXT]  list the worker schedule, or switch one job on/off (logged)
   launch                       print the launch-readiness checklist
   report                       print the executive report as JSON
   status                       health snapshot
@@ -41,6 +45,15 @@ def main(argv=None):
     sub.add_parser("load-costs").add_argument("file")
     t = sub.add_parser("telegram")
     t.add_argument("--once", action="store_true")
+    sub.add_parser("telegram-test")
+    sub.add_parser("ops-review")
+    b = sub.add_parser("bi-report")
+    b.add_argument("--metrics")
+    b.add_argument("--md", action="store_true")
+    sc = sub.add_parser("schedule")
+    sc.add_argument("job", nargs="?")
+    sc.add_argument("state", nargs="?", choices=["on", "off"])
+    sc.add_argument("--why", default="")
     sub.add_parser("launch")
     sub.add_parser("report")
     sub.add_parser("status")
@@ -52,6 +65,10 @@ def main(argv=None):
         return
     if a.cmd == "worker":
         runtime.run_worker(once=a.once, interval_s=a.interval)
+        return
+    if a.cmd == "telegram-test":
+        from .telegram import self_test
+        print(json.dumps(self_test(), indent=2))
         return
     conn = db.connect()
     db.init(conn)
@@ -80,6 +97,20 @@ def main(argv=None):
             bot.poll_once(0 if a.once else 30)
             if a.once:
                 break
+    elif a.cmd == "ops-review":
+        from . import ops
+        print(json.dumps(ops.review(conn), indent=2, default=str))
+    elif a.cmd == "bi-report":
+        from . import bi
+        r = bi.report(conn, bi.load_metrics(a.metrics))
+        print(bi.to_markdown(r) if a.md else json.dumps(r, indent=2, default=str))
+    elif a.cmd == "schedule":
+        if a.job and a.state:
+            n = conn.execute("UPDATE schedule SET enabled=? WHERE job=?", (int(a.state == "on"), a.job)).rowcount
+            if not n:
+                sys.exit(f"no schedule job '{a.job}'")
+            db.log_activity(conn, "owner-cli", f"schedule_{a.state}", f"{a.job}: {a.why}")
+        print(json.dumps(db.rows(conn, "SELECT job, agent_id, task_type, every_minutes, enabled, last_enqueued_at FROM schedule ORDER BY job"), indent=2))
     elif a.cmd == "report":
         from .agents.master import build_report
         print(json.dumps(build_report(conn), indent=2, default=str))
