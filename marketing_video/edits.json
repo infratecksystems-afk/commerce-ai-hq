@@ -136,12 +136,12 @@
    {
     "start": 5.4,
     "end": 8.6,
-    "text": "Maker's spec \u00b7 supplier photo"
+    "text": "Maker's spec · supplier photo"
    },
    {
     "start": 8.6,
     "end": 11.6,
-    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+    "text": "Source: USDA Forest Service · AI-generated scene"
    }
   ]
  },
@@ -407,7 +407,7 @@
    {
     "start": 0,
     "end": 9.6,
-    "text": "Supplier photo \u00b7 maker's spec and rating"
+    "text": "Supplier photo · maker's spec and rating"
    }
   ]
  },
@@ -562,12 +562,12 @@
    {
     "start": 2.4,
     "end": 5.6,
-    "text": "Maker's rating \u00b7 supplier photo"
+    "text": "Maker's rating · supplier photo"
    },
    {
     "start": 5.6,
     "end": 8.8,
-    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+    "text": "Source: USDA Forest Service · AI-generated scene"
    }
   ]
  },
@@ -856,7 +856,7 @@
    {
     "start": 5.6,
     "end": 8.8,
-    "text": "Source: EPA, Consumer Confidence Reports \u00b7 AI-generated scene"
+    "text": "Source: EPA, Consumer Confidence Reports · AI-generated scene"
    },
    {
     "start": 8.8,
@@ -995,12 +995,12 @@
    {
     "start": 5.6,
     "end": 8.8,
-    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+    "text": "Source: USDA Forest Service · AI-generated scene"
    },
    {
     "start": 8.8,
     "end": 12,
-    "text": "Maker's rating \u00b7 supplier photo"
+    "text": "Maker's rating · supplier photo"
    }
   ]
  },
@@ -2031,7 +2031,7 @@
    {
     "start": 0,
     "end": 2.6,
-    "text": "shower head: wait\u2026 am I being replaced?"
+    "text": "shower head: wait… am I being replaced?"
    },
    {
     "start": 2.6,
@@ -2046,7 +2046,7 @@
    {
     "start": 8.4,
     "end": 12,
-    "text": "shower head: \u2026ok cool"
+    "text": "shower head: …ok cool"
    }
   ],
   "chips": [
@@ -2141,17 +2141,17 @@
    {
     "start": 0,
     "end": 2.4,
-    "text": "things I didn't buy:\n\u2717 a new shower head"
+    "text": "things I didn't buy:\n✗ a new shower head"
    },
    {
     "start": 2.4,
     "end": 4.8,
-    "text": "things I didn't buy:\n\u2717 a new shower head\n\u2717 new plumbing"
+    "text": "things I didn't buy:\n✗ a new shower head\n✗ new plumbing"
    },
    {
     "start": 4.8,
     "end": 7.6,
-    "text": "things I did buy:\n\u2713 this. it goes in the middle"
+    "text": "things I did buy:\n✓ this. it goes in the middle"
    },
    {
     "start": 7.6,
@@ -2244,7 +2244,7 @@
    {
     "start": 3.4,
     "end": 7.0,
-    "text": "maker's spec \u00b7 source: USDA Forest Service"
+    "text": "maker's spec · source: USDA Forest Service"
    }
   ]
  },
@@ -2543,8 +2543,1048 @@
    {
     "start": 0,
     "end": 6.5,
-    "text": "supplier's demo video \u00b7 maker's spec"
+    "text": "supplier's demo video · maker's spec"
    }
   ]
+ },
+ {
+  "id": "kw-r2-01-guess-the-glass",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 12,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 4,
+    "from": 12.5,
+    "zoom": [
+     1.0,
+     1.04
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 4,
+    "end": 8,
+    "from": 19,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 8,
+    "end": 12,
+    "from": 26,
+    "zoom": [
+     1.04,
+     1.0
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 4,
+    "text": "guess which glass went through the filter"
+   },
+   {
+    "start": 4,
+    "end": 8,
+    "text": "the maker drops in a chlorine test.\nwatch the left one"
+   },
+   {
+    "start": 8,
+    "end": 12,
+    "text": "left = straight from the tap. right = through the filter. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 12,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "comment your guess before the end 👀 #showerfilter #guessinggame #showertok #vitamincshowerfilter"
+ },
+ {
+  "id": "kw-r2-02-no-talking-install",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 10,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 4.5,
+    "from": 6,
+    "zoom": [
+     1.0,
+     1.03
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 4.5,
+    "end": 8,
+    "from": 12.5,
+    "zoom": [
+     1.02,
+     1.0
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 8,
+    "end": 10,
+    "view": [
+     [
+      410,
+      190,
+      330
+     ],
+     [
+      410,
+      190,
+      290
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 4.5,
+    "text": "no talking. just the install"
+   },
+   {
+    "start": 4.5,
+    "end": 8,
+    "text": "that's it"
+   },
+   {
+    "start": 8,
+    "end": 10,
+    "text": "link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 8,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "no tools needed #asmr #showerfilter #satisfying #bathroomupgrade"
+ },
+ {
+  "id": "kw-r2-03-gift",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 11,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3,
+    "view": [
+     [
+      480,
+      300,
+      560
+     ],
+     [
+      470,
+      290,
+      480
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 3,
+    "end": 6.5,
+    "view": [
+     [
+      400,
+      400,
+      440
+     ],
+     [
+      400,
+      400,
+      400
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 6.5,
+    "end": 11,
+    "from": 6,
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "gift idea for the person who says\n\"I don't need anything\""
+   },
+   {
+    "start": 3,
+    "end": 6.5,
+    "text": "a filter for the shower they already have"
+   },
+   {
+    "start": 6.5,
+    "end": 11,
+    "text": "screws on in a minute. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 6.5,
+    "end": 11,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "they'll use it every single day #giftideas #christmasgift #showerfilter #giftsforher #giftsforhim"
+ },
+ {
+  "id": "kw-r2-04-told-my-partner",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 12,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3,
+    "view": [
+     [
+      430,
+      240,
+      420
+     ],
+     [
+      420,
+      240,
+      360
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 3,
+    "end": 6,
+    "view": [
+     [
+      410,
+      190,
+      360
+     ],
+     [
+      410,
+      190,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 6,
+    "end": 9,
+    "view": [
+     [
+      400,
+      400,
+      420
+     ],
+     [
+      400,
+      400,
+      370
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 9,
+    "end": 12,
+    "view": [
+     [
+      380,
+      250,
+      600
+     ],
+     [
+      380,
+      240,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "me: I got us a shower filter"
+   },
+   {
+    "start": 3,
+    "end": 6,
+    "text": "them: we have a shower head??"
+   },
+   {
+    "start": 6,
+    "end": 9,
+    "text": "me: it goes IN BETWEEN. look at it"
+   },
+   {
+    "start": 9,
+    "end": 12,
+    "text": "them, 3 days later: ok it's kind of nice. link in bio"
+   }
+  ],
+  "chips": [],
+  "tiktokCaption": "every couple has this conversation #couplestok #showerfilter #relatable #apartmentlife"
+ },
+ {
+  "id": "kw-r2-05-pool-smell",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 11,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 3.5,
+    "from": 19,
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 3.5,
+    "end": 7,
+    "from": 26,
+    "zoom": [
+     1.0,
+     1.04
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 7,
+    "end": 11,
+    "view": [
+     [
+      400,
+      400,
+      440
+     ],
+     [
+      400,
+      400,
+      380
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "shower smells a bit like a pool?"
+   },
+   {
+    "start": 3.5,
+    "end": 7,
+    "text": "that's often chlorine from the city water"
+   },
+   {
+    "start": 7,
+    "end": 11,
+    "text": "this has a vitamin C layer, and vitamin C reacts with chlorine. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 7,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "if your shower smells like the community pool #showerfilter #chlorine #vitamincshowerfilter #showertok"
+ },
+ {
+  "id": "kw-r2-06-two-minutes",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 10,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 5,
+    "from": 6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 5,
+    "end": 10,
+    "view": [
+     [
+      410,
+      200,
+      420
+     ],
+     [
+      410,
+      190,
+      330
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.5,
+    "text": "things that take 2 minutes:\n✓ making coffee"
+   },
+   {
+    "start": 2.5,
+    "end": 5,
+    "text": "things that take 2 minutes:\n✓ making coffee\n✓ this"
+   },
+   {
+    "start": 5,
+    "end": 10,
+    "text": "it screws on between the arm and your head. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 5,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "honestly faster than the coffee #lifehacks #showerfilter #bathroomupgrade #easyinstall"
+ },
+ {
+  "id": "kw-r2-07-guests-coming",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 11,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3.5,
+    "view": [
+     [
+      480,
+      300,
+      580
+     ],
+     [
+      480,
+      300,
+      500
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 3.5,
+    "end": 7,
+    "view": [
+     [
+      410,
+      190,
+      360
+     ],
+     [
+      410,
+      190,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 7,
+    "end": 11,
+    "view": [
+     [
+      400,
+      400,
+      440
+     ],
+     [
+      400,
+      400,
+      380
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "family staying over for the holidays?"
+   },
+   {
+    "start": 3.5,
+    "end": 7,
+    "text": "quick guest bathroom upgrade they'll actually use"
+   },
+   {
+    "start": 7,
+    "end": 11,
+    "text": "20 layers, vitamin C, nothing to drill. link in bio"
+   }
+  ],
+  "chips": [],
+  "tiktokCaption": "the guest bathroom glow up #holidayprep #guestbathroom #showerfilter #hostingtips"
+ },
+ {
+  "id": "kw-r2-08-explaining-to-mom",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 12,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 0,
+    "end": 3,
+    "view": [
+     [
+      400,
+      280,
+      300
+     ],
+     [
+      400,
+      300,
+      280
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 3,
+    "end": 6,
+    "view": [
+     [
+      400,
+      400,
+      300
+     ],
+     [
+      400,
+      410,
+      280
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 6,
+    "end": 9,
+    "view": [
+     [
+      400,
+      520,
+      300
+     ],
+     [
+      400,
+      505,
+      280
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 9,
+    "end": 12,
+    "view": [
+     [
+      410,
+      190,
+      380
+     ],
+     [
+      410,
+      190,
+      320
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "me explaining the filter to my mom:"
+   },
+   {
+    "start": 3,
+    "end": 6,
+    "text": "\"it's 20 layers, mom\""
+   },
+   {
+    "start": 6,
+    "end": 9,
+    "text": "\"one of them is vitamin C\"\nmom: \"for the SHOWER?\""
+   },
+   {
+    "start": 9,
+    "end": 12,
+    "text": "yes mom. for the shower. link in bio"
+   }
+  ],
+  "chips": [],
+  "tiktokCaption": "she wants one now #momsoftiktok #showerfilter #vitamincshowerfilter #relatable"
+ },
+ {
+  "id": "kw-r2-09-unpopular-opinion",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 11,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3.5,
+    "view": [
+     [
+      470,
+      300,
+      420
+     ],
+     [
+      470,
+      300,
+      380
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 3.5,
+    "end": 7,
+    "view": [
+     [
+      410,
+      190,
+      340
+     ],
+     [
+      410,
+      190,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 7,
+    "end": 11,
+    "view": [
+     [
+      380,
+      250,
+      600
+     ],
+     [
+      380,
+      240,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "unpopular opinion: you don't need a new shower head"
+   },
+   {
+    "start": 3.5,
+    "end": 7,
+    "text": "you need this in the middle"
+   },
+   {
+    "start": 7,
+    "end": 11,
+    "text": "keep the head you like. link in bio"
+   }
+  ],
+  "chips": [],
+  "tiktokCaption": "keep your shower head #unpopularopinion #showerfilter #bathroomupgrade #showertok"
+ },
+ {
+  "id": "kw-r2-10-new-apartment",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 12,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3,
+    "view": [
+     [
+      480,
+      300,
+      580
+     ],
+     [
+      480,
+      300,
+      520
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 3,
+    "end": 6,
+    "view": [
+     [
+      280,
+      150,
+      420
+     ],
+     [
+      300,
+      160,
+      380
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 6,
+    "end": 9,
+    "view": [
+     [
+      410,
+      190,
+      340
+     ],
+     [
+      410,
+      190,
+      290
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 9,
+    "end": 12,
+    "view": [
+     [
+      400,
+      400,
+      440
+     ],
+     [
+      400,
+      400,
+      400
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "new apartment checklist:\n✓ wifi\n✓ curtains"
+   },
+   {
+    "start": 3,
+    "end": 6,
+    "text": "new apartment checklist:\n✓ wifi\n✓ curtains\n✓ check the shower arm"
+   },
+   {
+    "start": 6,
+    "end": 9,
+    "text": "✓ screw this on"
+   },
+   {
+    "start": 9,
+    "end": 12,
+    "text": "unscrews when you move out. link in bio"
+   }
+  ],
+  "chips": [],
+  "tiktokCaption": "moving soon? save this #newapartment #movingtips #renterfriendly #showerfilter"
+ },
+ {
+  "id": "kw-r2-11-nobody-told-me",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 11,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3.5,
+    "view": [
+     [
+      470,
+      300,
+      420
+     ],
+     [
+      460,
+      290,
+      380
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 3.5,
+    "end": 7.5,
+    "from": 6,
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 7.5,
+    "end": 11,
+    "view": [
+     [
+      410,
+      190,
+      360
+     ],
+     [
+      410,
+      190,
+      300
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "nobody told me I didn't have to replace my shower head"
+   },
+   {
+    "start": 3.5,
+    "end": 7.5,
+    "text": "the filter just screws on in between"
+   },
+   {
+    "start": 7.5,
+    "end": 11,
+    "text": "same head, now filtered. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 3.5,
+    "end": 7.5,
+    "text": "supplier's demo video"
+   }
+  ],
+  "tiktokCaption": "wish I knew this sooner #showerfilter #nobodytoldme #bathroomupgrade #renterfriendly"
+ },
+ {
+  "id": "kw-r2-12-straight-answer",
+  "style": "native",
+  "aiFootage": false,
+  "duration": 13,
+  "clipFrames": 368,
+  "scenes": [
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 0,
+    "end": 3,
+    "view": [
+     [
+      410,
+      190,
+      380
+     ],
+     [
+      410,
+      190,
+      340
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 3,
+    "end": 6.5,
+    "view": [
+     [
+      400,
+      330,
+      320
+     ],
+     [
+      400,
+      350,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "cartridge-closeup.png",
+    "start": 6.5,
+    "end": 10,
+    "view": [
+     [
+      400,
+      480,
+      320
+     ],
+     [
+      400,
+      470,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "img": "product-installed.png",
+    "start": 10,
+    "end": 13,
+    "view": [
+     [
+      380,
+      250,
+      600
+     ],
+     [
+      380,
+      240,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "\"does it soften hard water?\""
+   },
+   {
+    "start": 3,
+    "end": 6.5,
+    "text": "no. it doesn't soften water"
+   },
+   {
+    "start": 6.5,
+    "end": 10,
+    "text": "it has a vitamin C layer for chlorine, plus 19 other filter layers"
+   },
+   {
+    "start": 10,
+    "end": 13,
+    "text": "that's the honest version. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 6.5,
+    "end": 10,
+    "text": "maker's spec"
+   }
+  ],
+  "tiktokCaption": "straight answer, no hype #showerfilter #hardwater #honestreview #showertok"
  }
 ]

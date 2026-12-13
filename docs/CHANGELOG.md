@@ -98,3 +98,6 @@
 - Added kw-real-01-drop-test and kw-real-02-screws-on built from the supplier's own listing video (subtitles/voice removed). Captions: marketing_video/CAPTIONS-REAL.md.
 ## 2026-12-12 Supplier alternatives
 - Research `research/2026-12-12-supplier-alternatives.md`: no verified drop-ship source beats the current supplier on everyday price; US-warehouse AliExpress listings are tiny-stock and dearer; Alibaba bulk is borderline on filters and fails on refills. CJ blocked by human verification.
+
+## 2026-12-13 batch 2 videos
+- 12 new native-style videos (kw-r2-01..12) from supplier footage and product photos; captions in marketing_video/CAPTIONS-BATCH2.md; 17-day posting order logged in content-log.csv (KWV-019..035).
