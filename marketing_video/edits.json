@@ -1,0 +1,414 @@
+[
+ {
+  "id": "kw-pro-01-keep-your-shower-head",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.2,
+    "from": 0.0,
+    "zoom": [
+     1.18,
+     1.06
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.2,
+    "end": 5.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      440,
+      330,
+      620
+     ],
+     [
+      425,
+      270,
+      430
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Kindwater filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your own shower head",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.4,
+    "end": 8.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      440
+     ],
+     [
+      520,
+      440,
+      290
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 8.6,
+    "end": 11.6,
+    "from": 4.2,
+    "zoom": [
+     1.05,
+     1.16
+    ]
+   },
+   {
+    "type": "end",
+    "start": 11.6,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Keep your shower head. Filter the water.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "Don't replace your *shower head.*"
+   },
+   {
+    "start": 2.3,
+    "end": 5.4,
+    "text": "Add a filter *between* the arm and the head."
+   },
+   {
+    "start": 5.5,
+    "end": 8.6,
+    "text": "20-stage cartridge with a *vitamin C* layer."
+   },
+   {
+    "start": 8.7,
+    "end": 11.6,
+    "text": "Vitamin C reacts with *chlorine.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 5.4,
+    "end": 8.6,
+    "text": "Maker's spec \u00b7 supplier photo"
+   },
+   {
+    "start": 8.6,
+    "end": 11.6,
+    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-02-why-vitamin-c",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 3.0,
+    "zoom": [
+     1.25,
+     1.12
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.2,
+    "zoom": [
+     1.04,
+     1.14
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.6,
+    "end": 8.8,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      300
+     ],
+     [
+      520,
+      450,
+      400
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 11.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      460,
+      330,
+      660
+     ],
+     [
+      425,
+      260,
+      450
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Vitamin C layer inside",
+      "pop": true
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 11.8,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "A vitamin C shower filter for the head you already have.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Why put *vitamin C* in a shower filter?"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "US tap water is treated with *chlorine* or chloramine."
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Vitamin C *reacts with chlorine.*"
+   },
+   {
+    "start": 8.9,
+    "end": 11.8,
+    "text": "So the water meets it *before* your shower head."
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "Source: CDC",
+    "top": 1000
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: USDA Forest Service (2005)"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-03-whats-inside",
+  "duration": 13,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      240
+     ],
+     [
+      520,
+      440,
+      280
+     ]
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 6.2,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      300
+     ],
+     [
+      440,
+      420,
+      660
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       520,
+       330
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "20 stages of media",
+      "pop": true
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.2,
+    "end": 9.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      360
+     ],
+     [
+      165,
+      580,
+      290
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 9.6,
+    "end": 13,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Shower filter + refill cartridges.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "What's *inside* a shower filter?"
+   },
+   {
+    "start": 2.7,
+    "end": 6.2,
+    "text": "20 stages, one of them *vitamin C.*"
+   },
+   {
+    "start": 6.3,
+    "end": 9.6,
+    "text": "Swap the cartridge about every *4 to 6 months.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 9.6,
+    "text": "Supplier photo \u00b7 maker's spec and rating"
+   }
+  ]
+ }
+]

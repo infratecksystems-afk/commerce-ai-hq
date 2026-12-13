@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased (2026-12-12) Short videos made in code
+- Edited shorts (`edit.html`, `edits.json`, `render-edits.js`): real supplier photos with zooms and callouts, an AI shower clip (Canva) with its water sound, word-pop captions, end card. 3 videos (15/15/13 s), captions in `CAPTIONS-PRO.md`.
 - `marketing_video/`: code-rendered vertical videos (HTML + Playwright + ffmpeg). Week-1 videos 1-3 rendered (21/24/30 s, 1080x1920, silent AAC), captions in `marketing_video/CAPTIONS.md`. No prices, sourced claims only, no AI imagery.
 
 ## 0.2.0 (2026-12-12) Main plan: store operations slice

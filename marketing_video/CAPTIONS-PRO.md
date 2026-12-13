@@ -1,0 +1,25 @@
+# Kindwater edited shorts (pro set): post-ready captions
+
+Status: **implemented-untested** (rendered and frame-checked; not posted; no view data yet).
+Files: `out/kw-pro-*.mp4` (rebuild: `NODE_PATH=$(npm root -g) node marketing_video/render-edits.js`),
+copies in project files `commerce-ai-hq/marketing/videos/pro/`.
+
+Made from: the store's two supplier photos (real product, unchanged), one AI-generated shower clip
+(Canva, fictional bathroom, no product shown), captions/callouts/zooms in code. Sound: the clip's own water
+sound; add a song from TikTok's commercial music library on top.
+
+**AI label:** videos 1 and 2 contain realistic AI footage. When posting, turn on
+More options > "AI-generated content". Video 3 has no AI footage.
+
+Post video 1 first.
+
+| # | File | Caption (paste) |
+|---|---|---|
+| 1 | kw-pro-01-keep-your-shower-head.mp4 (15 s) | `You don't need a new shower head. This filter screws on between the arm and the head you already have. Link in bio. #showerfilter #showerhead #bathroomupgrade #homehacks #kindwater` |
+| 2 | kw-pro-02-why-vitamin-c.mp4 (15 s) | `Why vitamin C? It reacts with chlorine (source: USDA Forest Service). Link in bio. #vitaminc #showerfilter #showertok #bathroomrefresh #kindwater` |
+| 3 | kw-pro-03-whats-inside.mp4 (13 s) | `What's inside a 20-stage shower filter, and when to swap the cartridge (maker's rating). #showerfilter #whatsinside #bathroomupgrade #showertok #kindwater` |
+
+Claims used and their sources: "20-stage cartridge with a vitamin C layer" and "swap about every 4-6 months"
+= maker's listing (AliExpress 3256809230136700, research/2026-12-12-supplier-confirmation.md);
+"US tap water is treated with chlorine or chloramine" = CDC; "vitamin C reacts with chlorine" = USDA Forest
+Service 2005 tech tip (chlorine only, never chloramine). No prices, no health, skin or hair claims.
