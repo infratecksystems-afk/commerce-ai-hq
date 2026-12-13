@@ -1535,5 +1535,416 @@
     "text": "maker's rating"
    }
   ]
+ },
+ {
+  "id": "kw-v3-01-landlord",
+  "style": "native",
+  "duration": 12,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 1.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      300,
+      180,
+      640
+     ],
+     [
+      320,
+      190,
+      560
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 1.6,
+    "end": 3.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      200,
+      520
+     ],
+     [
+      410,
+      195,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 3.6,
+    "end": 6.2,
+    "img": "product-installed.png",
+    "view": [
+     [
+      170,
+      90,
+      300
+     ],
+     [
+      520,
+      360,
+      320
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       150,
+       55
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "arm"
+     },
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "filter"
+     },
+     {
+      "at": [
+       520,
+       400
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "same old head"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.2,
+    "end": 9.0,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      420
+     ],
+     [
+      520,
+      440,
+      250
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 9.0,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      560
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 1.6,
+    "text": "POV: your landlord said don't touch the shower head"
+   },
+   {
+    "start": 1.6,
+    "end": 3.6,
+    "text": "so you didn't. you just added this in the middle"
+   },
+   {
+    "start": 3.6,
+    "end": 6.2,
+    "text": "arm. filter. same old shower head."
+   },
+   {
+    "start": 6.2,
+    "end": 9.0,
+    "text": "20 layers in there. one of them is vitamin C"
+   },
+   {
+    "start": 9.0,
+    "end": 12,
+    "text": "and it comes off when you move out. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 6.2,
+    "end": 9.0,
+    "text": "maker's spec"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-02-the-head-stays",
+  "style": "native",
+  "duration": 10,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 1.3,
+    "img": "product-installed.png",
+    "view": [
+     [
+      480,
+      330,
+      320
+     ],
+     [
+      480,
+      330,
+      290
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 1.3,
+    "end": 2.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      300
+     ],
+     [
+      410,
+      190,
+      260
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 3.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      260,
+      130,
+      440
+     ],
+     [
+      270,
+      140,
+      400
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 3.8,
+    "end": 6.8,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      300
+     ],
+     [
+      520,
+      440,
+      220
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.8,
+    "end": 10,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      620
+     ],
+     [
+      380,
+      250,
+      560
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 1.3,
+    "text": "the shower head stays."
+   },
+   {
+    "start": 1.3,
+    "end": 2.6,
+    "text": "the filter goes in the middle."
+   },
+   {
+    "start": 2.6,
+    "end": 3.8,
+    "text": "that's it."
+   },
+   {
+    "start": 3.8,
+    "end": 6.8,
+    "text": "vitamin C layer inside. it reacts with chlorine."
+   },
+   {
+    "start": 6.8,
+    "end": 10,
+    "text": "that's the whole video. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 3.8,
+    "end": 6.8,
+    "text": "source: USDA Forest Service"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-03-roommate",
+  "style": "native",
+  "duration": 12,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      200,
+      420
+     ],
+     [
+      410,
+      190,
+      330
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 5.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      330,
+      260
+     ],
+     [
+      520,
+      560,
+      260
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.4,
+    "end": 8.2,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      160,
+      580,
+      400
+     ],
+     [
+      160,
+      580,
+      320
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.2,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "roommate: why is there a black thing on the shower arm"
+   },
+   {
+    "start": 2.4,
+    "end": 5.4,
+    "text": "me: it's a 20-stage filter. one layer is vitamin C"
+   },
+   {
+    "start": 5.4,
+    "end": 8.2,
+    "text": "me: the cartridge swaps out every 4 to 6 months"
+   },
+   {
+    "start": 8.2,
+    "end": 12,
+    "text": "roommate: so we keep the shower head?\nme: we keep the shower head"
+   }
+  ],
+  "chips": [
+   {
+    "start": 2.4,
+    "end": 8.2,
+    "text": "maker's spec"
+   }
+  ]
  }
 ]
