@@ -1,6 +1,6 @@
 # Commerce AI HQ shift playbook
 
-Scheduled runs read this file. Morning runs follow sections RULES, CONTEXT, STORE CHECK, MORNING. Evening runs follow RULES, CONTEXT, STORE CHECK, EVENING.
+Scheduled runs read this file. Morning runs follow sections RULES, CONTEXT, STORE CHECK, MORNING. Midday runs follow RULES, CONTEXT, MIDDAY. Evening runs follow RULES, CONTEXT, STORE CHECK, EVENING. Where a scheduled task prompt is stricter or older than this file, this file and docs/OPERATING_POLICIES.md win (owner-approved 2026-12-13).
 
 
 ## RULES
@@ -9,7 +9,7 @@ STANDING RULES (from the repo's CLAUDE.md, never break them):
 - You may, without asking: research; read the store, products and orders; create or edit products in DRAFT status only (after a QA check of title, images, price math, shipping promise); write copy, research files, docs and tests; open DRAFT pull requests from your assigned branch.
 - Standing operating policies (APPROVED by the owner 2026-12-13): /mnt/project-files/commerce-ai-hq/ops/OPERATING_POLICIES.md (repo docs/OPERATING_POLICIES.md). Inside them act without asking (prices within the band and floor, discounts up to 15% that keep the floor, live store content edits, up to 10 creator messages a day). Spend stays $0 except approved budgets.
 - Never, outside those policies: spend money, buy apps or plans, sign up for accounts, activate ads, order from suppliers, refund, publish a theme (owner tap), change bank/payment settings. Put these in the report under "Needs your OK" with a one-line reason and cost; group them in ONE card.
-- Do not touch the storefront theme/design: the "Build the store ready to sell" thread owns it.
+- Theme design changes go on an unpublished theme copy and need the owner's publish tap; content edits are allowed by policy s4.
 - Never ask for keys in chat. Keep InfraTeck AI HQ separate (never read or write its repo).
 - Keep AI/tool spend proportional: stop when the useful work is done.
 
@@ -56,3 +56,18 @@ ALSO CHECK: open pull requests from shift runs (CI status, anything broken); whe
 RECORD: prepend a 2-4 line "evening" entry to /mnt/project-files/commerce-ai-hq/shift/LOG.md (re-read it just before writing). Only touch the repo if something is broken and the fix is small; then test, update the docs and open a DRAFT pull request.
 
 OWNER REPORT: write /mnt/project-files/commerce-ai-hq/shift/reports/<YYYY-MM-DD>-evening.md and end with the same text as your final message, under 80 words: "Evening check <date>" / Store: <orders, sales> / Needs your OK: <list or "nothing new"> / Anything wrong: <or "all normal">. If nothing happened, say "Quiet day, nothing new" in one line. If mcp__hearthbot__post_message is available, post it there only when something needs the owner.
+
+## MIDDAY
+GROWTH RUN (about 30-45 minutes). Nobody hands out tasks: pick your own from this list, do it, verify it, log it.
+1. Read ops/EXEC_MEETING_*.md (newest), ops/BROWSER_QUEUE.md and the top of shift/LOG.md. Skip anything another open thread owns (check `list_threads` if available, and open PR titles); send that thread a short message instead of redoing it.
+2. Do TODAY'S CHECK (rotation by weekday, US Eastern). Every number needs a source URL or a tool read; record results in the named file:
+   - Mon: competitor prices and offers for vitamin C / inline shower filters (marketing/COMPETITOR_ANALYSIS.md, research/ in repo).
+   - Tue: supplier price and delivery for our AliExpress listing and one alternative (owner's Chrome if on; else note blocked) -> store/costs.json proposal + docs/OPERATING_POLICIES.md price band.
+   - Wed: customer voice: new public reviews/questions about shower filters -> strategy/CUSTOMER_LANGUAGE.md; turn one finding into a store FAQ/copy fix (allowed live by policy s4).
+   - Thu: search: Search Console (BQ-002), Merchant Center (BQ-003), product/guide SEO; request indexing for new pages.
+   - Fri: re-score experiments (`python -m commerce_hq.experiments`), close finished ones with results.
+   - Sat: content performance: content-log.csv, ShopifyQL referrers by source; tell the video thread what to make more of.
+   - Sun: weekly executive meeting: write ops/EXEC_MEETING_<date>.md in the same format (state, diagnosis, options, decisions, owners, 7-day goals), reviewing last week's goals against real numbers.
+3. EXECUTE one improvement the approved policies allow (docs/OPERATING_POLICIES.md): e.g. a store copy/FAQ fix, a guide page, a price inside the band when cost evidence supports it, a discount that keeps the floor, up to 10 creator messages. Read it back to verify. Anything outside policy goes to ONE grouped owner card.
+4. Skills/libraries: if a free, reputable tool or skill would clearly help, review it with skill `security-privacy-review` first; add it only to the repo on your branch with tests, never paid.
+RECORD: prepend a short "midday" entry to shift/LOG.md (what you checked, what you changed with evidence, what's next). Post to the owner only if you changed something live or need them; keep it under 80 words.
