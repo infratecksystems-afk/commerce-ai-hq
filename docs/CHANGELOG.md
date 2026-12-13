@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-13 money-model items
+- Email signup section kw-signup (no code) on home, theme commit 6cb6a935 awaiting publish; product description mentions Two bathrooms set.
+
 ## 2026-12-13 laptop pass
 - Abandoned-checkout email now English and active; PSI mobile home 98/96/96/92, product 99/82/96/100; tablet 768/820 checked; theme commit e7aabd93 (contrast, cart button label, home meta description) awaiting publish.
 

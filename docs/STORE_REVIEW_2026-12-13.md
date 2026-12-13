@@ -125,3 +125,15 @@ gallery thumbnails are small (about 100 px); left as is.
 
 Note: the owner's Chrome had a preview cookie for the old theme 191913951386, so it showed the old rain-shower hero.
 The live theme is 191926403226 (role MAIN; its name still says "UX staging ... (unpublished)", which is only a label).
+
+## Money-model store items (from strategy/COMPETITOR_MONEY_MODELS.md section 3), 2026-12-13 21:40 UTC
+
+- Email capture: new section `kw-signup` (Shopify customer form, tags `newsletter,kw-signup`) on the home page
+  before the FAQ: "Get refill reminders and install tips" (cartridge reminder, install + fit-check tips, early sale
+  notice). No welcome code: ops says 10% breaks the $8/15% floor at list cost. Theme commit 6cb6a935, awaiting the
+  owner's publish tap. Checked on 390 px and 1440 px.
+- Two bathrooms variant (2 filters, $74.99, added by ops): variant picker checked on phone and desktop; product
+  description "Which set" and box list updated (live, product text).
+- Declined: "fits standard 1/2-inch arms" (thread size unverified), "refills always in stock" (drop-ship, can't
+  promise). Fit-trial return promise waits for ops to confirm the refund terms (cartridge water-contact rule).
+- Review app + post-delivery review request: needs an owner install and sends customer messages; held until first order.
