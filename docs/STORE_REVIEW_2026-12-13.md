@@ -76,3 +76,4 @@ Not done, and why:
 - **Checkout:** not exercised (placing an order is a commercial action; store host blocked).
 - Material design changes are committed on the live theme without publishing (visitors see nothing until the owner's
   tap), which keeps them as reviewable as a separate unpublished theme, without duplicating the theme.
+- FAQ update from the strategy thread's customer-language brief (theme commit after 77b9a3d6, same grouped publish): new questions on leaks, coloured first water and chloramine (we make no chloramine claim); handheld answer now mentions the added length; removed "the maker lists the filter as a universal fit" (breaks the no-universal-fit rule). Applied on home, product and /pages/start.

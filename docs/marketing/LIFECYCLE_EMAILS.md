@@ -66,3 +66,26 @@ The reminder should count from **delivery**, not from the order: most orders arr
 3. Send a test to yourself, check it reads in English, save.
 Note: in December 2026 the Shopify Messaging app showed "store currently ineligible"; if it still does, the
 automation may not send at all until Shopify lifts that (re-check after the first orders).
+
+## Day-0 install email (replaces 2a "what happens next"; brief from docs/strategy/CUSTOMER_LANGUAGE.md)
+
+- **Trigger:** order placed. **Send:** right away (or 1 day after). **Subject:** `Your Kindwater order: fitting tips and what's next`
+- **Body:**
+
+> Hi {{first_name}},
+>
+> Thanks for your order. Most orders arrive 10 to 20 days after you order; we'll email tracking when it ships.
+>
+> Three things that make fitting easy:
+> 1. **No drips:** check the rubber washer sits flat in each end, wrap the arm's thread 3 or 4 times clockwise with
+>    the plumber's tape from the box, then tighten by hand plus a quarter turn. Still a drip? Reply and we'll help.
+> 2. **Flush it:** run the shower for a minute or two after fitting. A little coloured water at first is loose
+>    carbon from the new cartridge and clears quickly.
+> 3. **Note the date:** the maker rates each cartridge for about 4 to 6 months. We'll send one reminder about
+>    4 months after it arrives. That's the only reminder.
+>
+> Install guide: {{store}}/blogs/guides/how-to-install-a-shower-filter
+>
+> Kindwater
+
+Never mention softening hard water: vitamin C does not soften water (CUSTOMER_LANGUAGE.md section 1).
