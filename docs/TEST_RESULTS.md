@@ -13,6 +13,11 @@ at 400px light and dark and 1100px light: no console errors, no sideways scroll.
 2026-12-13 (creator plan, docs only): no code change; `python -m pytest -q tests` -> **60 passed**.
 
 2026-12-13 (SEO pass, store content only, no code change): Shopify GraphQL read-back verified 2 product SEO fields, 1 product description, 1 article title tag, 5 article bodies. `python -m pytest -q tests` -> **60 passed**.
+2026-12-13 (videos 4-6 + content engine): no Python changes; `python -m pytest -q tests` -> 60 passed. 3 more MP4s rendered (h264 1080x1920 + aac, 15 s each), frames checked by eye; content-log.csv parses (9 rows).
+
+2026-12-13 (edited shorts): no Python changes; `python -m pytest -q tests` -> 60 passed. ffprobe: 3 x h264 1080x1920 + aac (15/15/13 s); audio mean -42 dB (water only); frames checked by eye.
+
+2026-12-12 (short videos): `python -m pytest -q tests` -> **60 passed** (no Python changes). Videos rendered with `node marketing_video/render.js`; ffprobe: 3 x h264 1080x1920 + aac, 21/24/30 s; frames checked by eye (text in the safe zone, no carry-over between videos after a fix).
 
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock
@@ -70,3 +75,4 @@ storefront in English (store language is still French).
 
 ## 2026-12-12 UX/CRO pass
 - `python -m pytest -q tests`: 60 passed (no code changed; store content and staged theme only).
+- 2026-12-13 19:50 UTC: pytest 60 passed (video thread, real-footage round).

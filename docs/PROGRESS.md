@@ -45,3 +45,8 @@
 ## 2026-12-12 UX/CRO pass
 - Product content for shower-filter updated live (verified by API response). Theme changes staged on unpublished theme 191926403226 (verified by screenshots), not published: owner tap needed.
 | Kindwater SEO pass (titles/meta, internal links, structured-data + Merchant Center audit) | verified (content writes read back 2026-12-13); theme JSON-LD fixes planned (theme thread); Search Console blocked (owner Google sign-in); Merchant Center 'Limited' cause is a hypothesis (no MC access) |
+| Short videos, week 1 (1-3) code-rendered (`marketing_video/`) | implemented-untested: rendered and frame-checked; not posted (no TikTok/Instagram accounts yet). AI footage: 1 Canva clip, then Canva AI limit reached; product photos and Canva downloads blocked by the environment network (cdn.shopify.com, media.canva.com) |
+| Short videos, edited set (`marketing_video/render-edits.js`, 3 videos with product photos + AI clip) | implemented-untested: rendered and frame-checked; not posted. Videos 1-2 need TikTok's AI-generated label |
+| Creative studio + content engine (docs/marketing/CREATIVE_STUDIO.md, CONTENT_ENGINE.md, content-log.csv): 9 videos with ids KWV-001..009 | implemented-untested: nothing posted, no performance data; product photography planned (sample not arrived) |
+
+- 2026-12-13: real-footage videos (kw-real-01/02) from supplier listing video: implemented, frames checked by eye; not posted.

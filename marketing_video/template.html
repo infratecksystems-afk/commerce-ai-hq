@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'KWSerif'; src: url('fonts/Fraunces.woff2') format('woff2'); font-weight: 100 900; }
+  @font-face { font-family: 'KWSans'; src: url('fonts/Inter.woff2') format('woff2'); font-weight: 100 900; }
+  :root { --cream: #F6F1E9; --ink: #1E2A27; --accent: #2F6F6A; --orange: #E8892B; --muted: #6B746F; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 1080px; height: 1920px; overflow: hidden; background: var(--cream); position: relative; }
+  canvas { position: absolute; inset: 0; }
+  #brand { position: absolute; top: 150px; width: 100%; text-align: center; font-family: KWSerif; font-size: 46px;
+           color: var(--ink); letter-spacing: 1px; opacity: .85; }
+  #brand small { display: block; font-family: KWSans; font-size: 24px; letter-spacing: 6px; color: var(--muted);
+                 text-transform: uppercase; margin-top: 8px; }
+  /* text stays in the middle: TikTok/Reels cover the bottom ~25% and the right edge with buttons */
+  #stage { position: absolute; left: 90px; right: 150px; top: 360px; height: 800px; display: flex;
+           flex-direction: column; justify-content: center; }
+  .line { font-family: KWSerif; color: var(--ink); line-height: 1.12; }
+  .hook { font-size: 104px; font-weight: 500; }
+  .body { font-size: 80px; font-weight: 400; }
+  .end  { font-size: 120px; font-weight: 500; text-align: center; }
+  .w { display: inline-block; white-space: pre; will-change: transform, opacity; }
+  .hl { color: var(--accent); font-style: italic; }
+  .note { font-family: KWSans; font-size: 34px; color: var(--muted); margin-top: 44px; line-height: 1.35; }
+  .endsub { font-family: KWSans; font-size: 44px; color: var(--ink); text-align: center; margin-top: 36px; line-height: 1.35; }
+  .pill { display: inline-block; margin-top: 56px; padding: 26px 56px; border-radius: 80px; background: var(--ink);
+          color: var(--cream); font-family: KWSans; font-weight: 600; font-size: 44px; }
+  #ai { position: absolute; left: 90px; right: 150px; top: 1390px; font-family: KWSans; font-size: 26px; color: var(--muted); }
+</style>
+</head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="brand">Kindwater<small>shower filters</small></div>
+<div id="stage"></div>
+<div id="ai"></div>
+<script>
+// Deterministic pseudo-random so every render is identical.
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+const R = rng(7);
+const streaks = Array.from({length: 70}, () => ({ x: R()*1080, y0: R()*2400, v: 900 + R()*900, len: 60 + R()*160, w: 1 + R()*2.5, a: .08 + R()*.14 }));
+const drops = Array.from({length: 26}, () => ({ x: 60 + R()*960, y: 300 + R()*1400, r: 6 + R()*16, ph: R()*6 }));
+const ctx = document.getElementById('cv').getContext('2d');
+let SPEC = null;
+const ease = x => x<0?0:x>1?1:1-Math.pow(1-x,3);
+
+function drawBackground(t, scene, sceneT) {
+  ctx.clearRect(0,0,1080,1920);
+  // soft vertical light
+  const g = ctx.createLinearGradient(0,0,0,1920);
+  g.addColorStop(0,'#F9F5EE'); g.addColorStop(1,'#EFE7DB'); ctx.fillStyle = g; ctx.fillRect(0,0,1080,1920);
+  // falling water streaks
+  for (const s of streaks) {
+    const y = ((s.y0 + s.v * t) % 2400) - 300;
+    ctx.strokeStyle = `rgba(70,120,125,${s.a})`; ctx.lineWidth = s.w; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(s.x, y); ctx.lineTo(s.x, y + s.len); ctx.stroke();
+  }
+  // still droplets that gently swell
+  for (const d of drops) {
+    const r = d.r * (0.92 + 0.08*Math.sin(t*1.3 + d.ph));
+    const rg = ctx.createRadialGradient(d.x - r*.35, d.y - r*.35, r*.1, d.x, d.y, r);
+    rg.addColorStop(0,'rgba(255,255,255,.55)'); rg.addColorStop(1,'rgba(70,120,125,.10)');
+    ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(d.x, d.y, r, 0, Math.PI*2); ctx.fill();
+  }
+  if (scene === 'orange') drawOrange(540, 1210, 110, sceneT);
+  if (scene === 'layer') drawLayer(t, sceneT);
+}
+
+// A plain orange slice (illustration of vitamin C as a food, not a product picture)
+function drawOrange(cx, cy, r, st) {
+  const k = ease(st/0.6); r = r * k; if (r <= 1) return;
+  ctx.save(); ctx.globalAlpha = k;
+  ctx.fillStyle = '#E8892B'; ctx.beginPath(); ctx.arc(cx,cy,r,0,Math.PI*2); ctx.fill();
+  ctx.fillStyle = '#FBE3B8'; ctx.beginPath(); ctx.arc(cx,cy,r*.9,0,Math.PI*2); ctx.fill();
+  for (let i=0;i<10;i++) {
+    const a0 = i*Math.PI/5 + .05, a1 = (i+1)*Math.PI/5 - .05;
+    ctx.fillStyle = '#F2A33A'; ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,r*.84,a0,a1); ctx.closePath(); ctx.fill();
+  }
+  ctx.fillStyle = '#FBE3B8'; ctx.beginPath(); ctx.arc(cx,cy,r*.12,0,Math.PI*2); ctx.fill();
+  ctx.restore();
+}
+
+// Abstract idea of water passing a vitamin C layer: streaks above, a band of orange dots, calmer streaks below.
+function drawLayer(t, st) {
+  const k = ease(st/0.6); const y = 1230;
+  ctx.save(); ctx.globalAlpha = k;
+  ctx.fillStyle = 'rgba(232,137,43,.16)'; ctx.fillRect(90, y-40, 900, 80);
+  const RR = rng(11);
+  for (let i=0;i<46;i++) { ctx.fillStyle = 'rgba(232,137,43,.85)'; ctx.beginPath(); ctx.arc(110 + RR()*860, y-28 + RR()*56, 7 + RR()*6, 0, Math.PI*2); ctx.fill(); }
+  ctx.restore();
+}
+
+function buildBeat(b) {
+  const stage = document.getElementById('stage'); stage.innerHTML = '';
+  const div = document.createElement('div'); div.className = 'line ' + (b.style || 'body');
+  // *a few words* = highlighted
+  const toks = b.text.match(/\*[^*]+\*[.,!?]?|\S+/g) || [];
+  let i = 0, first = true;
+  for (const tok of toks) {
+    const hl = tok.startsWith('*');
+    const words = hl ? [tok.replace(/\*/g, '').replace(/\s+/g, '\u00A0')] : [tok];
+    for (const wd of words) {
+      if (!first) div.appendChild(document.createTextNode(' ')); first = false;
+      const sp = document.createElement('span'); sp.className = 'w' + (hl ? ' hl' : '');
+      sp.textContent = wd; sp.dataset.i = i++; div.appendChild(sp);
+    }
+  }
+  stage.appendChild(div);
+  if (b.note) { const n = document.createElement('div'); n.className = 'note'; n.textContent = b.note; stage.appendChild(n); }
+  if (b.sub) { const n = document.createElement('div'); n.className = 'endsub'; n.textContent = b.sub; stage.appendChild(n); }
+  if (b.pill) { const w = document.createElement('div'); w.style.textAlign = 'center'; const n = document.createElement('div'); n.className = 'pill'; n.textContent = b.pill; w.appendChild(n); stage.appendChild(w); }
+  stage.dataset.built = b.start;
+}
+
+window.load = spec => { SPEC = spec; document.getElementById('stage').dataset.built = ''; document.getElementById('ai').textContent = spec.footer || ''; };
+window.seek = t => {
+  const b = SPEC.beats.find(b => t >= b.start && t < b.end) || SPEC.beats[SPEC.beats.length-1];
+  const st = t - b.start;
+  drawBackground(t, b.scene, st);
+  const stage = document.getElementById('stage');
+  if (stage.dataset.built != String(b.start)) buildBeat(b);
+  const out = b.last ? 1 : 1 - ease((t - (b.end - 0.35)) / 0.35);
+  for (const w of stage.querySelectorAll('.w')) {
+    const k = ease((st - w.dataset.i * 0.07) / 0.45);
+    w.style.opacity = Math.min(k, out); w.style.transform = `translateY(${(1-k)*36}px)`;
+  }
+  for (const n of stage.querySelectorAll('.note,.endsub,.pill')) {
+    const k = ease((st - 0.5) / 0.5); n.style.opacity = Math.min(k, out);
+  }
+};
+</script>
+</body>
+</html>

@@ -12,6 +12,11 @@
 ## Unreleased (2026-12-12) Launch
 - `store/costs.json`: cost basis moved to the confirmed supplier's non-sale list prices (free US shipping); test expectations updated.
 - `docs/LAUNCH.md`: purchase blockers checked live, margin table at list cost, safe prices proposed (set $69.99, refill $24.99, 2-pack $38.99).
+## Unreleased (2026-12-12) Short videos made in code
+- Native style mode (`"style": "native"` in edits.json): TikTok-app text boxes, no progress bar or designed end card, light handheld drift, film grain, supplier CG leaves cropped out. 3 native videos (owner said the pro set looked AI-made).
+- Edited shorts 4-6 (3 things before you buy, new head or filter, chlorine or chloramine). `docs/marketing/CREATIVE_STUDIO.md` (creative brief, visual identity, shot list, phone guide) and `docs/marketing/CONTENT_ENGINE.md` (pipeline, asset ids KWV-###, UTM links, results log `content-log.csv`).
+- Edited shorts (`edit.html`, `edits.json`, `render-edits.js`): real supplier photos with zooms and callouts, an AI shower clip (Canva) with its water sound, word-pop captions, end card. 3 videos (15/15/13 s), captions in `CAPTIONS-PRO.md`.
+- `marketing_video/`: code-rendered vertical videos (HTML + Playwright + ffmpeg). Week-1 videos 1-3 rendered (21/24/30 s, 1080x1920, silent AAC), captions in `marketing_video/CAPTIONS.md`. No prices, sourced claims only, no AI imagery.
 
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
@@ -60,3 +65,6 @@
 
 ## 2026-12-12 free sales channels
 - Added docs/marketing/FREE_CHANNELS.md and FREE_TRAFFIC_KIT.md.
+## 2026-12-13 (video thread, real footage)
+- marketing_video: supplier clip support (clipDir/frames, supplier clips picture-only), native chips on dark pills, zoom floor 1.035.
+- Added kw-real-01-drop-test and kw-real-02-screws-on built from the supplier's own listing video (subtitles/voice removed). Captions: marketing_video/CAPTIONS-REAL.md.

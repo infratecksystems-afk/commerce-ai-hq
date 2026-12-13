@@ -1,0 +1,2550 @@
+[
+ {
+  "id": "kw-pro-01-keep-your-shower-head",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.2,
+    "from": 0.0,
+    "zoom": [
+     1.18,
+     1.06
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.2,
+    "end": 5.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      440,
+      330,
+      620
+     ],
+     [
+      425,
+      270,
+      430
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Kindwater filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your own shower head",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.4,
+    "end": 8.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      440
+     ],
+     [
+      520,
+      440,
+      290
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 8.6,
+    "end": 11.6,
+    "from": 4.2,
+    "zoom": [
+     1.05,
+     1.16
+    ]
+   },
+   {
+    "type": "end",
+    "start": 11.6,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Keep your shower head. Filter the water.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "Don't replace your *shower head.*"
+   },
+   {
+    "start": 2.3,
+    "end": 5.4,
+    "text": "Add a filter *between* the arm and the head."
+   },
+   {
+    "start": 5.5,
+    "end": 8.6,
+    "text": "20-stage cartridge with a *vitamin C* layer."
+   },
+   {
+    "start": 8.7,
+    "end": 11.6,
+    "text": "Vitamin C reacts with *chlorine.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 5.4,
+    "end": 8.6,
+    "text": "Maker's spec \u00b7 supplier photo"
+   },
+   {
+    "start": 8.6,
+    "end": 11.6,
+    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-02-why-vitamin-c",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 3.0,
+    "zoom": [
+     1.25,
+     1.12
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.2,
+    "zoom": [
+     1.04,
+     1.14
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.6,
+    "end": 8.8,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      300
+     ],
+     [
+      520,
+      450,
+      400
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 11.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      460,
+      330,
+      660
+     ],
+     [
+      425,
+      260,
+      450
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Vitamin C layer inside",
+      "pop": true
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 11.8,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "A vitamin C shower filter for the head you already have.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Why put *vitamin C* in a shower filter?"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "US tap water is treated with *chlorine* or chloramine."
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Vitamin C *reacts with chlorine.*"
+   },
+   {
+    "start": 8.9,
+    "end": 11.8,
+    "text": "So the water meets it *before* your shower head."
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "Source: CDC",
+    "top": 1000
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: USDA Forest Service (2005)"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-03-whats-inside",
+  "duration": 13,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      240
+     ],
+     [
+      520,
+      440,
+      280
+     ]
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 6.2,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      300
+     ],
+     [
+      440,
+      420,
+      660
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       520,
+       330
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "20 stages of media",
+      "pop": true
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.2,
+    "end": 9.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      360
+     ],
+     [
+      165,
+      580,
+      290
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 9.6,
+    "end": 13,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Shower filter + refill cartridges.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "What's *inside* a shower filter?"
+   },
+   {
+    "start": 2.7,
+    "end": 6.2,
+    "text": "20 stages, one of them *vitamin C.*"
+   },
+   {
+    "start": 6.3,
+    "end": 9.6,
+    "text": "Swap the cartridge about every *4 to 6 months.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 9.6,
+    "text": "Supplier photo \u00b7 maker's spec and rating"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-04-3-things-before-you-buy",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 0.3,
+    "zoom": [
+     1.2,
+     1.08
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 5.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      380
+     ],
+     [
+      165,
+      580,
+      300
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 8.0,
+    "zoom": [
+     1.04,
+     1.14
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      460,
+      330,
+      660
+     ],
+     [
+      425,
+      270,
+      460
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your own shower head",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Know what you're buying.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "3 things to know *before* you buy a shower filter."
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "1. Cartridges run out. Plan a swap every *4 to 6 months.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "2. Vitamin C reacts with *chlorine.* Check which one your water uses."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "3. An inline filter lets you *keep your shower head.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "Maker's rating \u00b7 supplier photo"
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-05-new-head-or-filter",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      620,
+      440,
+      300
+     ],
+     [
+      610,
+      430,
+      360
+     ]
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 4.2,
+    "zoom": [
+     1.08,
+     1.18
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.6,
+    "end": 8.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      430,
+      300,
+      700
+     ],
+     [
+      420,
+      280,
+      560
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your own shower head",
+      "anchor": "right"
+     },
+     {
+      "at": [
+       210,
+       70
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Shower arm",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      300,
+      450,
+      620
+     ],
+     [
+      250,
+      500,
+      480
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right",
+      "pop": true
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Keep your shower head. Filter the water.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "New filtered shower head, or *keep yours?*"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "Like your shower head? You can *keep it.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "An inline filter goes *between* the arm and the head."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "When it runs out, swap *the cartridge,* not the head."
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Supplier photo"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-06-chlorine-or-chloramine",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 2.2,
+    "zoom": [
+     1.3,
+     1.15
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.4,
+    "zoom": [
+     1.02,
+     1.12
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 5.0,
+    "zoom": [
+     1.12,
+     1.04
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      300
+     ],
+     [
+      520,
+      450,
+      420
+     ]
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Straight answers about shower water.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Is your tap water *chlorine* or *chloramine?*"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "US utilities use one or the other to keep water *safe.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Your utility's yearly *water quality report* or a quick call tells you."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "Our filter is built around vitamin C, which reacts with *chlorine.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "Source: CDC",
+    "top": 1000
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: EPA, Consumer Confidence Reports \u00b7 AI-generated scene"
+   },
+   {
+    "start": 8.8,
+    "end": 12,
+    "text": "Source: USDA Forest Service (2005)"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-07-what-it-doesnt-do",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      280
+     ],
+     [
+      520,
+      440,
+      330
+     ]
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.3,
+    "zoom": [
+     1.03,
+     1.13
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 4.6,
+    "zoom": [
+     1.14,
+     1.05
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      380
+     ],
+     [
+      165,
+      580,
+      300
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Straight answers about shower water.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "What a vitamin C shower filter *doesn't* do."
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "It doesn't *soften* hard water."
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Our vitamin C source covers *chlorine,* not chloramine."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "And cartridges run out. Swap every *4 to 6 months.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Supplier photo"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+   },
+   {
+    "start": 8.8,
+    "end": 12,
+    "text": "Maker's rating \u00b7 supplier photo"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-08-renting",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 0.4,
+    "zoom": [
+     1.22,
+     1.1
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 5.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      430,
+      300,
+      700
+     ],
+     [
+      420,
+      280,
+      560
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your shower head",
+      "anchor": "right"
+     },
+     {
+      "at": [
+       210,
+       70
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Shower arm",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.6,
+    "end": 8.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      620,
+      440,
+      320
+     ],
+     [
+      610,
+      430,
+      380
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 8.8,
+    "end": 12,
+    "from": 8.6,
+    "zoom": [
+     1.04,
+     1.12
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Keep your shower head. Filter the water.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Renting? You can still *filter your shower.*"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "It goes between the arm and the head. *No new plumbing.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Keep the shower head that *came with the place.*"
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "Moving out? Unscrew it and *put the head back.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 8.8,
+    "text": "Supplier photo"
+   },
+   {
+    "start": 8.8,
+    "end": 12,
+    "text": "AI-generated scene"
+   }
+  ]
+ },
+ {
+  "id": "kw-native-01-keep-your-shower-head",
+  "style": "native",
+  "duration": 14,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.0,
+    "from": 0.2,
+    "zoom": [
+     1.12,
+     1.06
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.0,
+    "end": 5.0,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      520
+     ],
+     [
+      350,
+      190,
+      430
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "filter"
+     },
+     {
+      "at": [
+       200,
+       60
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "shower arm"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.0,
+    "end": 8.2,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      470
+     ],
+     [
+      520,
+      440,
+      360
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 8.2,
+    "end": 11.2,
+    "from": 4.4,
+    "zoom": [
+     1.06,
+     1.12
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 11.2,
+    "end": 14,
+    "from": 8.6,
+    "zoom": [
+     1.04,
+     1.08
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.0,
+    "text": "you don't need a new shower head"
+   },
+   {
+    "start": 2.0,
+    "end": 5.0,
+    "text": "this goes between the arm and the head you already have"
+   },
+   {
+    "start": 5.0,
+    "end": 8.2,
+    "text": "20 stages inside, one is vitamin C"
+   },
+   {
+    "start": 8.2,
+    "end": 11.2,
+    "text": "vitamin C reacts with chlorine"
+   },
+   {
+    "start": 11.2,
+    "end": 14,
+    "text": "link in bio if you want one"
+   }
+  ],
+  "chips": [
+   {
+    "start": 5.0,
+    "end": 8.2,
+    "text": "maker's spec"
+   },
+   {
+    "start": 8.2,
+    "end": 11.2,
+    "text": "source: USDA Forest Service"
+   }
+  ]
+ },
+ {
+  "id": "kw-native-02-renting",
+  "style": "native",
+  "duration": 14,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.2,
+    "from": 0.4,
+    "zoom": [
+     1.1,
+     1.05
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.2,
+    "end": 5.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      520
+     ],
+     [
+      340,
+      200,
+      440
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "filter"
+     }
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.4,
+    "end": 8.6,
+    "from": 8.4,
+    "zoom": [
+     1.03,
+     1.09
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.6,
+    "end": 11.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      420
+     ],
+     [
+      165,
+      580,
+      340
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 11.6,
+    "end": 14,
+    "from": 5.2,
+    "zoom": [
+     1.06,
+     1.1
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "renting and can't change the shower head?"
+   },
+   {
+    "start": 2.2,
+    "end": 5.4,
+    "text": "you don't have to. this screws on between the arm and the head"
+   },
+   {
+    "start": 5.4,
+    "end": 8.6,
+    "text": "keep the head that came with the place"
+   },
+   {
+    "start": 8.6,
+    "end": 11.6,
+    "text": "swap the cartridge every 4 to 6 months"
+   },
+   {
+    "start": 11.6,
+    "end": 14,
+    "text": "moving out? unscrew it and put the head back"
+   }
+  ],
+  "chips": [
+   {
+    "start": 8.6,
+    "end": 11.6,
+    "text": "maker's rating"
+   }
+  ]
+ },
+ {
+  "id": "kw-native-03-what-it-doesnt-do",
+  "style": "native",
+  "duration": 14,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      360
+     ],
+     [
+      520,
+      440,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.3,
+    "zoom": [
+     1.03,
+     1.09
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 4.6,
+    "zoom": [
+     1.08,
+     1.03
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 11.8,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      420
+     ],
+     [
+      165,
+      580,
+      340
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 11.8,
+    "end": 14,
+    "from": 0.6,
+    "zoom": [
+     1.08,
+     1.04
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "what a vitamin C shower filter does NOT do"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "it doesn't soften hard water"
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "vitamin C reacts with chlorine. our source doesn't cover chloramine"
+   },
+   {
+    "start": 8.8,
+    "end": 11.8,
+    "text": "and the cartridge runs out, about every 4 to 6 months"
+   },
+   {
+    "start": 11.8,
+    "end": 14,
+    "text": "still want one? link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "source: USDA Forest Service"
+   },
+   {
+    "start": 8.8,
+    "end": 11.8,
+    "text": "maker's rating"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-01-landlord",
+  "style": "native",
+  "duration": 12,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 1.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      300,
+      180,
+      640
+     ],
+     [
+      320,
+      190,
+      560
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 1.6,
+    "end": 3.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      200,
+      520
+     ],
+     [
+      410,
+      195,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 3.6,
+    "end": 6.2,
+    "img": "product-installed.png",
+    "view": [
+     [
+      170,
+      90,
+      300
+     ],
+     [
+      520,
+      360,
+      320
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       150,
+       55
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "arm"
+     },
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "filter"
+     },
+     {
+      "at": [
+       520,
+       400
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "same old head"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.2,
+    "end": 9.0,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      420
+     ],
+     [
+      520,
+      440,
+      250
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 9.0,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      560
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 1.6,
+    "text": "POV: your landlord said don't touch the shower head"
+   },
+   {
+    "start": 1.6,
+    "end": 3.6,
+    "text": "so you didn't. you just added this in the middle"
+   },
+   {
+    "start": 3.6,
+    "end": 6.2,
+    "text": "arm. filter. same old shower head."
+   },
+   {
+    "start": 6.2,
+    "end": 9.0,
+    "text": "20 layers in there. one of them is vitamin C"
+   },
+   {
+    "start": 9.0,
+    "end": 12,
+    "text": "and it comes off when you move out. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 6.2,
+    "end": 9.0,
+    "text": "maker's spec"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-02-the-head-stays",
+  "style": "native",
+  "duration": 10,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 1.3,
+    "img": "product-installed.png",
+    "view": [
+     [
+      480,
+      330,
+      320
+     ],
+     [
+      480,
+      330,
+      290
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 1.3,
+    "end": 2.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      300
+     ],
+     [
+      410,
+      190,
+      260
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 3.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      260,
+      130,
+      440
+     ],
+     [
+      270,
+      140,
+      400
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 3.8,
+    "end": 6.8,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      300
+     ],
+     [
+      520,
+      440,
+      220
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.8,
+    "end": 10,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      620
+     ],
+     [
+      380,
+      250,
+      560
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 1.3,
+    "text": "the shower head stays."
+   },
+   {
+    "start": 1.3,
+    "end": 2.6,
+    "text": "the filter goes in the middle."
+   },
+   {
+    "start": 2.6,
+    "end": 3.8,
+    "text": "that's it."
+   },
+   {
+    "start": 3.8,
+    "end": 6.8,
+    "text": "vitamin C layer inside. it reacts with chlorine."
+   },
+   {
+    "start": 6.8,
+    "end": 10,
+    "text": "that's the whole video. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 3.8,
+    "end": 6.8,
+    "text": "source: USDA Forest Service"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-03-roommate",
+  "style": "native",
+  "duration": 12,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      200,
+      420
+     ],
+     [
+      410,
+      190,
+      330
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 5.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      330,
+      260
+     ],
+     [
+      520,
+      560,
+      260
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.4,
+    "end": 8.2,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      160,
+      580,
+      400
+     ],
+     [
+      160,
+      580,
+      320
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.2,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "roommate: why is there a black thing on the shower arm"
+   },
+   {
+    "start": 2.4,
+    "end": 5.4,
+    "text": "me: it's a 20-stage filter. one layer is vitamin C"
+   },
+   {
+    "start": 5.4,
+    "end": 8.2,
+    "text": "me: the cartridge swaps out every 4 to 6 months"
+   },
+   {
+    "start": 8.2,
+    "end": 12,
+    "text": "roommate: so we keep the shower head?\nme: we keep the shower head"
+   }
+  ],
+  "chips": [
+   {
+    "start": 2.4,
+    "end": 8.2,
+    "text": "maker's spec"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-04-am-i-being-replaced",
+  "style": "native",
+  "duration": 12,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      480,
+      330,
+      330
+     ],
+     [
+      480,
+      330,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 5.2,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      320
+     ],
+     [
+      410,
+      190,
+      280
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.2,
+    "end": 8.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      320
+     ],
+     [
+      520,
+      440,
+      230
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.4,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "shower head: wait\u2026 am I being replaced?"
+   },
+   {
+    "start": 2.6,
+    "end": 5.2,
+    "text": "filter: no bro. I just live in the pipe now"
+   },
+   {
+    "start": 5.2,
+    "end": 8.4,
+    "text": "filter: 20 layers, one's vitamin C. you just keep doing the spray thing"
+   },
+   {
+    "start": 8.4,
+    "end": 12,
+    "text": "shower head: \u2026ok cool"
+   }
+  ],
+  "chips": [
+   {
+    "start": 5.2,
+    "end": 8.4,
+    "text": "maker's spec"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-05-didnt-buy",
+  "style": "native",
+  "duration": 11,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      480,
+      330,
+      330
+     ],
+     [
+      480,
+      330,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 4.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      260,
+      140,
+      440
+     ],
+     [
+      270,
+      150,
+      400
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 4.8,
+    "end": 7.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      330
+     ],
+     [
+      410,
+      190,
+      270
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 7.6,
+    "end": 11,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "things I didn't buy:\n\u2717 a new shower head"
+   },
+   {
+    "start": 2.4,
+    "end": 4.8,
+    "text": "things I didn't buy:\n\u2717 a new shower head\n\u2717 new plumbing"
+   },
+   {
+    "start": 4.8,
+    "end": 7.6,
+    "text": "things I did buy:\n\u2713 this. it goes in the middle"
+   },
+   {
+    "start": 7.6,
+    "end": 11,
+    "text": "same shower head, now with a vitamin C filter. link in bio"
+   }
+  ],
+  "chips": []
+ },
+ {
+  "id": "kw-v3-06-zoom-in",
+  "style": "native",
+  "duration": 10,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 3.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      420,
+      420,
+      800
+     ],
+     [
+      520,
+      440,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 3.4,
+    "end": 7.0,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      330,
+      200
+     ],
+     [
+      520,
+      590,
+      200
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 7.0,
+    "end": 10,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.4,
+    "text": "zooming into a shower filter because nobody shows the inside"
+   },
+   {
+    "start": 3.4,
+    "end": 7.0,
+    "text": "20 stages. one of them is vitamin C, which reacts with chlorine"
+   },
+   {
+    "start": 7.0,
+    "end": 10,
+    "text": "and it sits between the arm and your own shower head"
+   }
+  ],
+  "chips": [
+   {
+    "start": 3.4,
+    "end": 7.0,
+    "text": "maker's spec \u00b7 source: USDA Forest Service"
+   }
+  ]
+ },
+ {
+  "id": "kw-v3-07-maintenance",
+  "style": "native",
+  "duration": 11,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.6,
+    "img": "product-installed.png",
+    "view": [
+     [
+      410,
+      190,
+      330
+     ],
+     [
+      410,
+      190,
+      290
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.6,
+    "end": 6.0,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      160,
+      580,
+      420
+     ],
+     [
+      160,
+      580,
+      330
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.0,
+    "end": 8.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      330
+     ],
+     [
+      520,
+      450,
+      260
+     ]
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.6,
+    "end": 11,
+    "img": "product-installed.png",
+    "view": [
+     [
+      380,
+      260,
+      600
+     ],
+     [
+      380,
+      250,
+      540
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "\"is a shower filter a lot of maintenance?\""
+   },
+   {
+    "start": 2.6,
+    "end": 6.0,
+    "text": "you swap this cartridge every 4 to 6 months"
+   },
+   {
+    "start": 6.0,
+    "end": 8.6,
+    "text": "that's the maintenance"
+   },
+   {
+    "start": 8.6,
+    "end": 11,
+    "text": "set a phone reminder and forget about it"
+   }
+  ],
+  "chips": [
+   {
+    "start": 2.6,
+    "end": 6.0,
+    "text": "maker's rating"
+   }
+  ]
+ },
+ {
+  "id": "kw-real-01-drop-test",
+  "style": "native",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 3.5,
+    "from": 19.8,
+    "zoom": [
+     1.08,
+     1.0
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 3.5,
+    "end": 6.5,
+    "from": 24.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 6.5,
+    "end": 9.5,
+    "from": 6.2,
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 9.5,
+    "end": 12.5,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      520
+     ],
+     [
+      350,
+      195,
+      440
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 12.5,
+    "end": 15,
+    "from": 27.6,
+    "zoom": [
+     1.02,
+     1.08
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "left glass: tap water. right glass: through this filter"
+   },
+   {
+    "start": 3.5,
+    "end": 6.5,
+    "text": "the maker's test drops turn yellow when there's chlorine"
+   },
+   {
+    "start": 6.5,
+    "end": 9.5,
+    "text": "this is the filter they used"
+   },
+   {
+    "start": 9.5,
+    "end": 12.5,
+    "text": "made to go between your shower arm and your shower head"
+   },
+   {
+    "start": 12.5,
+    "end": 15,
+    "text": "their test, not ours. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 9.5,
+    "text": "supplier's demo video"
+   },
+   {
+    "start": 12.5,
+    "end": 15,
+    "text": "supplier's demo video"
+   }
+  ]
+ },
+ {
+  "id": "kw-real-02-screws-on",
+  "style": "native",
+  "duration": 10,
+  "clipFrames": 368,
+  "aiFootage": false,
+  "scenes": [
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 0,
+    "end": 3.5,
+    "from": 6.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "type": "clip",
+    "clipDir": "supplier1",
+    "frames": 920,
+    "start": 3.5,
+    "end": 6.5,
+    "from": 12.5,
+    "zoom": [
+     1.04,
+     1.0
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 6.5,
+    "end": 10,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      540
+     ],
+     [
+      350,
+      195,
+      440
+     ]
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "it just screws on"
+   },
+   {
+    "start": 3.5,
+    "end": 6.5,
+    "text": "water goes through 20 layers on the way out"
+   },
+   {
+    "start": 6.5,
+    "end": 10,
+    "text": "on a shower it goes between the arm and your head. link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 6.5,
+    "text": "supplier's demo video \u00b7 maker's spec"
+   }
+  ]
+ }
+]
