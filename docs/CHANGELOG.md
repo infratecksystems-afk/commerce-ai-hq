@@ -26,6 +26,19 @@
 - `docs/strategy/CUSTOMER_LANGUAGE.md` + `research/strategy/customer_language.json`: customer-language database v1 (evidence vs hypothesis, sourced).
 - `commerce_hq/offers.py` + `research/strategy/offer_inputs.json`: offer economics, $8/15% floor check, lowest safe price.
 - `commerce_hq/experiments.py` + `research/strategy/experiments.json` + `docs/strategy/EXPERIMENTS.md`: ICE-ranked experiment register (10 entries).
+## 0.3.0 (2026-12-13) Skill library and daily operations
+- Skill library: 12 new skills (`ai-workforce-ops`, `business-intelligence`, `security-privacy-review`, `growth-strategy`, `customer-voice-research`,
+  `offer-economics`, `ux-usability-audit`, `product-photography`, `merchant-center-feed`, `creator-affiliate`, `retention-lifecycle`,
+  `supplier-fulfillment-qc`); the 4 earlier own skills gain Purpose/Methodology/Sources/Quality checklist/KPIs/Limitations sections.
+- docs/CAPABILITY_INVENTORY.md, docs/SKILLS_MATRIX.md (31 capabilities -> skills, agent evaluation, duplicate/stalled work), docs/OPERATIONS.md.
+- Schema v3: `alerts` table; `store_orders.test` and `source_name` columns (added to existing DBs on init). STORE_QUERY reads `test`, `sourceName`.
+- `commerce_hq/ops.py`: P0-P3 labels, deduplicated alerts, Telegram delivery once per alert, duplicate-task cancel, stalled tasks, agent scorecards.
+- `commerce_hq/bi.py`: business report with verified / estimate / unavailable / not_applicable per metric; ShopifyQL metrics capture; tracking register.
+- Test orders excluded from revenue (`store_state.money`), the BI report and the Order Monitor.
+- Runtime: failures caused by the network allowlist are dead-lettered at once instead of retried.
+- `scripts/shift_cycle.py`: `--metrics`, `--slot` (idempotency keys per run), ops review + alert delivery + BI summary in its output.
+- CLI: `ops-review`, `bi-report [--metrics F] [--md]`, `telegram-test`, `schedule [JOB on|off]`. Telegram: `/alerts` command, `self_test()`.
+- Shift playbook (project folder + docs/SHIFT_PLAYBOOK.md): Kindwater P0-P3 work queue; metrics + operations review step.
 
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).

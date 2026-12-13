@@ -24,6 +24,16 @@ at 400px light and dark and 1100px light: no console errors, no sideways scroll.
 2026-12-13 (store launch playbook, docs only): `python -m pytest -q tests` -> **60 passed** on main + this branch. No code changed.
 2026-12-13 (0.2.1): `python -m pytest -q tests` -> **66 passed** (new tests/test_offers.py: contribution matches the PR 17 table, floor rule, lowest safe price, commission, input file renders, experiment register valid and ranked).
 Live reads: Shopify connector 01:12 UTC: 2 products ACTIVE, live prices $29.99 / $44.99 / $14.99 / $24.99, unit costs $25.15 / $49.65 / $12.25 / $24.50, 0 orders. AliExpress item page from the cloud session: robot check (sale end not verifiable tonight).
+2026-12-13 (0.3.0, skill library + operations): `python -m pytest -q tests` -> **76 passed** (new tests/test_ops_bi.py: 14 tests for priority
+labels, alert dedup/re-open, Telegram delivery once and failure retry, duplicate cancel, stalled + network-blocked tasks, scorecards, findings ->
+alerts, test-order exclusion, unavailable metrics, metrics capture, Order Monitor skipping test orders, schema v3 column upgrade, Telegram
+self-test paths, `/alerts`, `schedule` CLI; tests/test_skills.py: required sections + matrix coverage).
+Live checks this session:
+- Shopify connector ShopifyQL (2026-12-13 ~01:20 UTC): sessions 20 / conversion 0.0 for the last 7 days, referrer all `direct`, sales 0 orders / $0.
+  `Order.test`, `sourceName` and `customerJourneySummary` validated in a query (no orders to return). `webPixel` refused: needs `read_pixels`.
+- `scripts/shift_cycle.py --no-persist --metrics ...` on a copy of the persistent DB: ran; 7 P1 alerts (2 network-blocked Shopify jobs,
+  5 findings priced on stale costs), BI 5 verified / 6 unavailable / 3 not applicable; Shopify host refused as expected.
+- `python -m commerce_hq telegram-test`: blocked (TELEGRAM_* variables missing); api.telegram.org refused by the network policy.
 
 2026-12-12 (0.2.0, main plan slice): `python -m pytest -q tests` -> **60 passed** (new tests/test_operations.py: 26 tests for schema
 upgrade, real-capture import, product audit, pricing guard + floor, price-change approval gating, variant price + store query via mock

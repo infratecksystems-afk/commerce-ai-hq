@@ -5,10 +5,17 @@ description: Check whether the Shopify store can take a real order and list exac
 
 # Store launch readiness
 
-Tools: Shopify connector (`store_info`, then its `admin-pages` skill for exact admin links, and
-`editing-themes` for storefront checks), `marketing:seo-audit` for the homepage and product pages.
+## Purpose
+Prove the store can take and fulfil a real order, and list exactly what is missing with admin links.
 
-## Check (read-only)
+## Methodology
+Read-only checklist across plan, payments, shipping, policies, taxes, theme, domain and tracking; every item verified / missing / blocked with evidence.
+
+## Approved tools
+Shopify connector (`store_info`, then its `admin-pages` skill for exact admin links, and `editing-themes` for storefront checks), `marketing:seo-audit` for the homepage and product pages.
+
+
+## Procedure (read-only)
 1. Plan and "ready to sell" state (`store_info`). A paid plan is a subscription: owner decision.
 2. Payments provider active, test order possible.
 3. Shipping zones and rates match supplier shipping times in the product record.
@@ -25,3 +32,18 @@ Tools: Shopify connector (`store_info`, then its `admin-pages` skill for exact a
 A checklist with verified / missing / blocked per item and the admin link for each missing one.
 Changes to settings that cost money or go live (plan, payments, password removal) go to the owner.
 Theme edits go to an unpublished theme copy first.
+
+## Quality checklist
+- [ ] Each item has evidence (screenshot, query, admin page)
+- [ ] Money/go-live settings left to the owner
+- [ ] Re-run after any settings change
+
+## KPIs
+Launch checklist items done / total (launch.py), time from blocker found to fixed.
+
+## Sources
+- Shopify Help Center (setup, payments, shipping, policies): https://help.shopify.com/en/manual
+- Shopify test orders: https://help.shopify.com/en/manual/checkout-settings/test-orders
+
+## Limitations
+Some settings (payments, policies) are only visible in the owner's admin; the app lacks the policy scope.

@@ -51,7 +51,7 @@ def test_schema_v2_upgrade_from_v1(tmp_path):
     db.init(c)
     c.execute("UPDATE schema_version SET version=1")
     db.init(c)
-    assert c.execute("SELECT version FROM schema_version").fetchone()[0] == db.SCHEMA_VERSION == 2
+    assert c.execute("SELECT version FROM schema_version").fetchone()[0] == db.SCHEMA_VERSION == 3
 
 
 def test_real_capture_loads_and_audit_flags_launch_gaps(conn):

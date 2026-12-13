@@ -5,6 +5,13 @@
 | Store open for orders (docs/LAUNCH.md) | partial: password off, free US shipping, products active verified; verified: Add to cart works on the live store, free US rate at checkout (19:10 UTC); payments accepting (owner screenshot); all 5 policies saved (19:16 UTC); payments unverified; 4 of 5 policies missing |
 | Competitor and market analysis (shower filter, US) | verified 2026-12-12 19:00-19:45 UTC from live pages (research/2026-12-12-competitor-analysis.md). Verdict: offer not competitive (filter +33%, refills +79% vs AquaHomeGroup, 10-20 day delivery vs 2-5). Amazon unreadable (blocked). Price change awaits owner |
 | Store launch playbook (`docs/STORE_LAUNCH_PLAYBOOK.md`): Dec 12 feedback, team roles, phases, owner-only steps, starter brief for the next store | completed (documentation; not yet tried on a second store) |
+| Skill library (2026-12-13): 12 new own skills + 4 upgraded, required sections enforced by tests; 31-capability map in docs/SKILLS_MATRIX.md | implemented (documents); first uses by other threads pending |
+| Capability inventory + agent evaluation (docs/CAPABILITY_INVENTORY.md) | verified against the persistent DB task history 2026-12-13 |
+| Operations review (`ops.py`): P0-P3 alerts, duplicate cancel, stalled tasks, agent scorecards, network-block no-retry | verified: unit tests + run on a copy of the persistent DB (7 P1 alerts, agent states) |
+| Business report (`bi.py`): test orders excluded, missing metrics marked unavailable, ShopifyQL metrics capture | verified: ShopifyQL sessions/referrer/sales read live via the connector 2026-12-13 (20 sessions, all direct, 0 orders) |
+| Telegram alerts (`telegram-test`, `/alerts`, alert delivery once per key) | blocked: TELEGRAM_* variables missing and api.telegram.org not allowed (checked 2026-12-13); code mock-tested |
+| Shift playbook: Kindwater P0-P3 work queue replaces new-product hunting; metrics + ops step | implemented-untested (first run: morning shift 2026-12-13) |
+| Paused schedule jobs in the persistent DB: catalog_sync, store_sync, demand_scan, rank, advance_pipeline | done 2026-12-13 (reversible: `schedule <job> on`) |
 | Repo, schema, DB layer | completed and verified (tests) |
 | Task queue (leases, retries, dead letter, idempotency, dependencies, depth limits) | completed and verified |
 | Policy engine, modes, approvals, emergency stop | completed and verified |

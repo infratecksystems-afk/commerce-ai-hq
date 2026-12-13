@@ -48,7 +48,7 @@ query StoreState {
             variants(first: 50) { nodes { id title price compareAtPrice sku inventoryPolicy inventoryQuantity } } }
   }
   orders(first: 100, sortKey: CREATED_AT, reverse: true) {
-    nodes { id name createdAt displayFinancialStatus displayFulfillmentStatus
+    nodes { id name createdAt test sourceName displayFinancialStatus displayFulfillmentStatus
             totalPriceSet { shopMoney { amount currencyCode } } }
   }
 }"""
