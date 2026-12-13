@@ -18,3 +18,13 @@ Guide SEO title tags: all 9 articles already had `global.title_tag` (earlier not
 - Prices (temporary market match owned by another thread).
 - Abandoned-checkout email language: not readable through the API; still the owner's admin step.
 - Product photos: still the 2 clean supplier photos; the others carry Amazon logos or health claims.
+
+## Marketing pass (CRO + SEO skills), 2026-12-13 00:35 UTC
+
+- Product page already passes the phone first-screen check (photo, title, price, set picker, Add to cart); sticky add-to-cart is on.
+- Structured data already present: Product (product-information), Article (main-blog-post), Organization with return policy (header).
+- Fixes (theme commit aabcdad6, waiting for the owner's publish tap):
+  - Home hero note shows the live starting price ("From $29.99 · Free US shipping · 30-day returns") via a new `price_product` setting (reads the product price, so it follows any price change).
+  - Product card links "View" -> "Shop the filter" / "Shop refills".
+  - Every guide article ends with a product block ("Ready to filter your shower?"), so organic readers get a buy path.
+- Deliberately not added: star ratings, review counts, "bestseller" or scarcity badges (no real data).
