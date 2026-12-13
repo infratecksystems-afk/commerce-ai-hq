@@ -42,6 +42,24 @@
                  font-family: KWSans; font-weight: 800; font-size: 56px; }
   #end .f { position: absolute; top: 1300px; width: 100%; text-align: center; font-family: KWSans; font-size: 38px; color: #4d5753; }
   #end img { position: absolute; left: 190px; top: 790px; width: 700px; height: 330px; object-fit: contain; }
+
+  /* ---- native style: looks like text added in the TikTok app, not a designed ad ---- */
+  body.native #progress, body.native #brand, body.native #vignette, body.native #lines, body.native .dot { display: none !important; }
+  body.native #cap { top: 1020px; font-weight: 600; font-size: 58px; line-height: 1.38; letter-spacing: 0; }
+  body.native #cap .w { display: inline; -webkit-text-stroke: 0; text-shadow: none; color: #111; background: #fff; padding: 4px 6px;
+                        box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  body.native #cap .hl { color: #111; }
+  body.native .chip { background: none; color: #fff; font-weight: 500; font-size: 26px; padding: 0; text-shadow: 0 1px 6px rgba(0,0,0,.8); top: 1330px; }
+  body.native.light .chip { color: #333; text-shadow: none; }
+  body.native .callout { background: #fff; color: #111; font-weight: 600; font-size: 40px; border-radius: 10px; padding: 8px 16px;
+                         box-shadow: 0 2px 10px rgba(0,0,0,.18); }
+  body.native .callout.pop { background: #fff; }
+  body.native #end { background: transparent; }
+  body.native #end .t, body.native #end .s, body.native #end img, body.native #end .f { display: none; }
+  body.native #end .p { top: 1020px; }
+  body.native #end .p span { background: #fff; color: #111; font-weight: 600; font-size: 58px; padding: 10px 22px; border-radius: 8px; }
+  #grain { position: absolute; inset: 0; pointer-events: none; opacity: 0; mix-blend-mode: overlay; }
+  body.native #grain { opacity: .22; }
 </style>
 </head>
 <body>
@@ -55,6 +73,7 @@
   <div id="cap"></div>
   <div id="chips"></div>
   <div id="end"><div class="t">Kindwater</div><div class="s"></div><img><div class="p"><span>Link in bio</span></div><div class="f"></div></div>
+  <canvas id="grain" width="540" height="960"></canvas>
   <div id="flash"></div>
   <div id="progress"></div>
 </div>
@@ -67,6 +86,8 @@ const $ = id => document.getElementById(id);
 function setCaption(c) {
   const el = $('cap'); el.innerHTML = '';
   if (!c) return;
+  if (SPEC && SPEC.style === 'native') { const sp = document.createElement('span'); sp.className = 'w'; sp.style.whiteSpace = 'normal';
+    sp.textContent = c.text.replace(/\*/g, ''); sp.dataset.i = 0; el.appendChild(sp); return; }
   const toks = c.text.match(/\*[^*]+\*[.,!?]?|\S+/g) || [];
   let i = 0;
   toks.forEach((tok, n) => {
@@ -77,15 +98,25 @@ function setCaption(c) {
   });
 }
 
-window.load = spec => { SPEC = spec; curCap = null; setCaption(null); };
+window.load = spec => { SPEC = spec; curCap = null; setCaption(null); document.body.className = spec.style === 'native' ? 'native' : ''; };
+function drawGrain(t) {
+  const g = document.getElementById('grain'), c = g.getContext('2d'), d = c.createImageData(540, 960);
+  let s = (Math.floor(t * 30) * 2654435761) >>> 0;
+  for (let i = 0; i < d.data.length; i += 4) { s = (s * 1664525 + 1013904223) >>> 0; const v = s >>> 24; d.data[i] = d.data[i+1] = d.data[i+2] = v; d.data[i+3] = 255; }
+  c.putImageData(d, 0, 0);
+}
 window.seek = async t => {
   const D = SPEC.duration;
   $('progress').style.width = (1080 * Math.min(1, t / D)) + 'px';
   const sc = SPEC.scenes.find(s => t >= s.start && t < s.end) || SPEC.scenes[SPEC.scenes.length - 1];
   const st = t - sc.start, len = sc.end - sc.start, k = ease(st / len) * 0.85 + (st / len) * 0.15;
   // punch-in on every cut
-  const punch = 1 + 0.10 * (1 - ease(st / 0.28));
-  $('flash').style.opacity = sc.flash === false ? 0 : Math.max(0, 0.55 * (1 - st / 0.12));
+  const native = SPEC.style === 'native';
+  const punch = native ? 1 : 1 + 0.10 * (1 - ease(st / 0.28));
+  const hx = native ? 6 * Math.sin(t * 1.7) + 3 * Math.sin(t * 4.1) : 0, hy = native ? 5 * Math.sin(t * 1.3 + 1) + 2 * Math.sin(t * 3.7) : 0;
+  const hr = native ? 0.25 * Math.sin(t * 0.9) : 0;
+  if (native) { drawGrain(t); document.body.classList.toggle('light', sc.type !== 'clip'); }
+  $('flash').style.opacity = (sc.flash === false || native) ? 0 : Math.max(0, 0.55 * (1 - st / 0.12));
   const lines = $('lines'); lines.innerHTML = ''; $('callouts').innerHTML = '';
   $('end').style.display = 'none';
   const dark = sc.type === 'photo' || sc.type === 'end';
@@ -99,7 +130,7 @@ window.seek = async t => {
     const src = 'assets/clip/f' + String(idx).padStart(4, '0') + '.jpg';
     if (!$('clip').src.endsWith(src)) { $('clip').src = src; await $('clip').decode(); }
     const z = lerp(sc.zoom[0], sc.zoom[1], k) * punch;
-    $('clip').style.transform = `scale(${z})`;
+    $('clip').style.transform = `translate(${hx}px, ${hy}px) rotate(${hr}deg) scale(${z})`;
   } else {
     $('clip').style.display = 'none'; $('photoLayer').style.display = 'block';
     const v0 = sc.view[0], v1 = sc.view[1] || sc.view[0];
@@ -107,10 +138,11 @@ window.seek = async t => {
     const s = 1080 / w, ox = 540 - cx * s, oy = (sc.centerY || 660) - cy * s;
     const img = $('photo'); const src = 'assets/' + sc.img;
     if (!img.src.endsWith(src)) { img.src = src; await img.decode(); }
-    img.style.transform = `translate(${ox}px, ${oy}px) scale(${s})`;
+    img.style.transform = `translate(${ox + hx}px, ${oy + hy}px) scale(${s})`;
     for (const [n, c] of (sc.callouts || []).entries()) {
       const a = ease((st - 0.35 - n * 0.35) / 0.3); if (a <= 0) continue;
-      const px = ox + c.at[0] * s, py = oy + c.at[1] * s, lx = c.label[0], ly = c.label[1];
+      const px = ox + c.at[0] * s + hx, py = oy + c.at[1] * s + hy; let lx = c.label[0], ly = c.label[1];
+      if (native) { lx = px + (c.anchor === 'right' ? -34 : 34); ly = py; }
       lines.innerHTML += `<line x1="${px}" y1="${py}" x2="${lerp(px, lx, a)}" y2="${lerp(py, ly, a)}" stroke="#fff" stroke-width="7" stroke-linecap="round"/>` +
                          `<line x1="${px}" y1="${py}" x2="${lerp(px, lx, a)}" y2="${lerp(py, ly, a)}" stroke="#1E2A27" stroke-width="3" stroke-linecap="round"/>`;
       const d = document.createElement('div'); d.className = 'dot'; d.style.left = px + 'px'; d.style.top = py + 'px'; $('callouts').appendChild(d);

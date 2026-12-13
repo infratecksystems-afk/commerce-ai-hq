@@ -1161,5 +1161,379 @@
     "text": "AI-generated scene"
    }
   ]
+ },
+ {
+  "id": "kw-native-01-keep-your-shower-head",
+  "style": "native",
+  "duration": 14,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.0,
+    "from": 0.2,
+    "zoom": [
+     1.12,
+     1.06
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.0,
+    "end": 5.0,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      520
+     ],
+     [
+      350,
+      190,
+      430
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "filter"
+     },
+     {
+      "at": [
+       200,
+       60
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "shower arm"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.0,
+    "end": 8.2,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      450,
+      470
+     ],
+     [
+      520,
+      440,
+      360
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 8.2,
+    "end": 11.2,
+    "from": 4.4,
+    "zoom": [
+     1.06,
+     1.12
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 11.2,
+    "end": 14,
+    "from": 8.6,
+    "zoom": [
+     1.04,
+     1.08
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.0,
+    "text": "you don't need a new shower head"
+   },
+   {
+    "start": 2.0,
+    "end": 5.0,
+    "text": "this goes between the arm and the head you already have"
+   },
+   {
+    "start": 5.0,
+    "end": 8.2,
+    "text": "20 stages inside, one is vitamin C"
+   },
+   {
+    "start": 8.2,
+    "end": 11.2,
+    "text": "vitamin C reacts with chlorine"
+   },
+   {
+    "start": 11.2,
+    "end": 14,
+    "text": "link in bio if you want one"
+   }
+  ],
+  "chips": [
+   {
+    "start": 5.0,
+    "end": 8.2,
+    "text": "maker's spec"
+   },
+   {
+    "start": 8.2,
+    "end": 11.2,
+    "text": "source: USDA Forest Service"
+   }
+  ]
+ },
+ {
+  "id": "kw-native-02-renting",
+  "style": "native",
+  "duration": 14,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.2,
+    "from": 0.4,
+    "zoom": [
+     1.1,
+     1.05
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 2.2,
+    "end": 5.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      330,
+      200,
+      520
+     ],
+     [
+      340,
+      200,
+      440
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       0,
+       0
+      ],
+      "text": "filter"
+     }
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.4,
+    "end": 8.6,
+    "from": 8.4,
+    "zoom": [
+     1.03,
+     1.09
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.6,
+    "end": 11.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      420
+     ],
+     [
+      165,
+      580,
+      340
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 11.6,
+    "end": 14,
+    "from": 5.2,
+    "zoom": [
+     1.06,
+     1.1
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "renting and can't change the shower head?"
+   },
+   {
+    "start": 2.2,
+    "end": 5.4,
+    "text": "you don't have to. this screws on between the arm and the head"
+   },
+   {
+    "start": 5.4,
+    "end": 8.6,
+    "text": "keep the head that came with the place"
+   },
+   {
+    "start": 8.6,
+    "end": 11.6,
+    "text": "swap the cartridge every 4 to 6 months"
+   },
+   {
+    "start": 11.6,
+    "end": 14,
+    "text": "moving out? unscrew it and put the head back"
+   }
+  ],
+  "chips": [
+   {
+    "start": 8.6,
+    "end": 11.6,
+    "text": "maker's rating"
+   }
+  ]
+ },
+ {
+  "id": "kw-native-03-what-it-doesnt-do",
+  "style": "native",
+  "duration": 14,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      360
+     ],
+     [
+      520,
+      440,
+      300
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.3,
+    "zoom": [
+     1.03,
+     1.09
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 4.6,
+    "zoom": [
+     1.08,
+     1.03
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 11.8,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      420
+     ],
+     [
+      165,
+      580,
+      340
+     ]
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 11.8,
+    "end": 14,
+    "from": 0.6,
+    "zoom": [
+     1.08,
+     1.04
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "what a vitamin C shower filter does NOT do"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "it doesn't soften hard water"
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "vitamin C reacts with chlorine. our source doesn't cover chloramine"
+   },
+   {
+    "start": 8.8,
+    "end": 11.8,
+    "text": "and the cartridge runs out, about every 4 to 6 months"
+   },
+   {
+    "start": 11.8,
+    "end": 14,
+    "text": "still want one? link in bio"
+   }
+  ],
+  "chips": [
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "source: USDA Forest Service"
+   },
+   {
+    "start": 8.8,
+    "end": 11.8,
+    "text": "maker's rating"
+   }
+  ]
  }
 ]
