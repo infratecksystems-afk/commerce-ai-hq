@@ -77,3 +77,17 @@ Not done, and why:
 - Material design changes are committed on the live theme without publishing (visitors see nothing until the owner's
   tap), which keeps them as reviewable as a separate unpublished theme, without duplicating the theme.
 - FAQ update from the strategy thread's customer-language brief (theme commit after 77b9a3d6, same grouped publish): new questions on leaks, coloured first water and chloramine (we make no chloramine claim); handheld answer now mentions the added length; removed "the maker lists the filter as a universal fit" (breaks the no-universal-fit rule). Applied on home, product and /pages/start.
+
+## SEO theme fixes from the SEO audit (project files marketing/SEO_AUDIT.md), 2026-12-13 01:20 UTC
+
+- Product JSON-LD: theme default replaced by `snippets/kw-product-jsonld.liquid`: per-variant Offers with
+  OfferShippingDetails (free, US, transit 10-20 days; handling/transit split left out until confirmed) and a
+  BreadcrumbList. Rendered JSON checked with python-liquid and mock data (valid JSON); not yet checked in Google's
+  Rich Results Test (store host blocked from this environment).
+- Article pages: BreadcrumbList added (Home > Guides > article).
+- Organization JSON-LD url now `{{ shop.url }}` (was the current page URL).
+- og:image now https.
+- /pages/start: `seo.hidden = 1` (noindex + out of sitemap), live immediately (store data).
+- Not done: logo (none uploaded yet; Organization markup already outputs it once `settings.logo` is set);
+  per-offer return policy (Organization-level MerchantReturnPolicy already present; refill return terms to confirm);
+  FAQ markup deliberately not added.
