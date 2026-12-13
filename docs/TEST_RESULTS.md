@@ -1,5 +1,7 @@
 # Test results
 
+2026-12-13 (videos 4-6 + content engine): no Python changes; `python -m pytest -q tests` -> 60 passed. 3 more MP4s rendered (h264 1080x1920 + aac, 15 s each), frames checked by eye; content-log.csv parses (9 rows).
+
 2026-12-13 (edited shorts): no Python changes; `python -m pytest -q tests` -> 60 passed. ffprobe: 3 x h264 1080x1920 + aac (15/15/13 s); audio mean -42 dB (water only); frames checked by eye.
 
 2026-12-12 (short videos): `python -m pytest -q tests` -> **60 passed** (no Python changes). Videos rendered with `node marketing_video/render.js`; ffprobe: 3 x h264 1080x1920 + aac, 21/24/30 s; frames checked by eye (text in the safe zone, no carry-over between videos after a fix).

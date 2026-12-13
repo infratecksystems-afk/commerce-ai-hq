@@ -410,5 +410,459 @@
     "text": "Supplier photo \u00b7 maker's spec and rating"
    }
   ]
+ },
+ {
+  "id": "kw-pro-04-3-things-before-you-buy",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 0.3,
+    "zoom": [
+     1.2,
+     1.08
+    ],
+    "flash": false
+   },
+   {
+    "type": "photo",
+    "start": 2.4,
+    "end": 5.6,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      170,
+      580,
+      380
+     ],
+     [
+      165,
+      580,
+      300
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 8.0,
+    "zoom": [
+     1.04,
+     1.14
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-installed.png",
+    "view": [
+     [
+      460,
+      330,
+      660
+     ],
+     [
+      425,
+      270,
+      460
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your own shower head",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Know what you're buying.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "3 things to know *before* you buy a shower filter."
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "1. Cartridges run out. Plan a swap every *4 to 6 months.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "2. Vitamin C reacts with *chlorine.* Check which one your water uses."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "3. An inline filter lets you *keep your shower head.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "Maker's rating \u00b7 supplier photo"
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: USDA Forest Service \u00b7 AI-generated scene"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-05-new-head-or-filter",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "photo",
+    "start": 0,
+    "end": 2.4,
+    "img": "product-installed.png",
+    "view": [
+     [
+      620,
+      440,
+      300
+     ],
+     [
+      610,
+      430,
+      360
+     ]
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 4.2,
+    "zoom": [
+     1.08,
+     1.18
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 5.6,
+    "end": 8.8,
+    "img": "product-installed.png",
+    "view": [
+     [
+      430,
+      300,
+      700
+     ],
+     [
+      420,
+      280,
+      560
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       410,
+       190
+      ],
+      "label": [
+       80,
+       300
+      ],
+      "text": "Filter",
+      "pop": true
+     },
+     {
+      "at": [
+       600,
+       430
+      ],
+      "label": [
+       1000,
+       1010
+      ],
+      "text": "Your own shower head",
+      "anchor": "right"
+     },
+     {
+      "at": [
+       210,
+       70
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Shower arm",
+      "anchor": "right"
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      300,
+      450,
+      620
+     ],
+     [
+      250,
+      500,
+      480
+     ]
+    ],
+    "callouts": [
+     {
+      "at": [
+       165,
+       520
+      ],
+      "label": [
+       1000,
+       300
+      ],
+      "text": "Refill cartridge",
+      "anchor": "right",
+      "pop": true
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-installed.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Keep your shower head. Filter the water.",
+    "foot": "Free US shipping",
+    "endImg": "product-installed.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "New filtered shower head, or *keep yours?*"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "Like your shower head? You can *keep it.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "An inline filter goes *between* the arm and the head."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "When it runs out, swap *the cartridge,* not the head."
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Supplier photo"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   }
+  ]
+ },
+ {
+  "id": "kw-pro-06-chlorine-or-chloramine",
+  "duration": 15,
+  "clipFrames": 368,
+  "aiFootage": true,
+  "scenes": [
+   {
+    "type": "clip",
+    "start": 0,
+    "end": 2.4,
+    "from": 2.2,
+    "zoom": [
+     1.3,
+     1.15
+    ],
+    "flash": false
+   },
+   {
+    "type": "clip",
+    "start": 2.4,
+    "end": 5.6,
+    "from": 8.4,
+    "zoom": [
+     1.02,
+     1.12
+    ]
+   },
+   {
+    "type": "clip",
+    "start": 5.6,
+    "end": 8.8,
+    "from": 5.0,
+    "zoom": [
+     1.12,
+     1.04
+    ]
+   },
+   {
+    "type": "photo",
+    "start": 8.8,
+    "end": 12,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      520,
+      440,
+      300
+     ],
+     [
+      520,
+      450,
+      420
+     ]
+    ]
+   },
+   {
+    "type": "end",
+    "start": 12,
+    "end": 15,
+    "img": "product-cutaway.png",
+    "view": [
+     [
+      400,
+      400,
+      800
+     ]
+    ],
+    "sub": "Straight answers about shower water.",
+    "foot": "Free US shipping",
+    "endImg": "product-cutaway.png"
+   }
+  ],
+  "captions": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Is your tap water *chlorine* or *chloramine?*"
+   },
+   {
+    "start": 2.5,
+    "end": 5.6,
+    "text": "US utilities use one or the other to keep water *safe.*"
+   },
+   {
+    "start": 5.7,
+    "end": 8.8,
+    "text": "Your utility's yearly *water quality report* or a quick call tells you."
+   },
+   {
+    "start": 8.9,
+    "end": 12,
+    "text": "Our filter is built around vitamin C, which reacts with *chlorine.*"
+   }
+  ],
+  "chips": [
+   {
+    "start": 0,
+    "end": 5.6,
+    "text": "AI-generated scene"
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "Source: CDC",
+    "top": 1000
+   },
+   {
+    "start": 5.6,
+    "end": 8.8,
+    "text": "Source: EPA, Consumer Confidence Reports \u00b7 AI-generated scene"
+   },
+   {
+    "start": 8.8,
+    "end": 12,
+    "text": "Source: USDA Forest Service (2005)"
+   }
+  ]
  }
 ]
