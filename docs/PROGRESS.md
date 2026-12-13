@@ -4,6 +4,7 @@
 |---|---|
 | Store open for orders (docs/LAUNCH.md) | partial: password off, free US shipping, products active verified; verified: Add to cart works on the live store, free US rate at checkout (19:10 UTC); payments accepting (owner screenshot); all 5 policies saved (19:16 UTC); payments unverified; 4 of 5 policies missing |
 | Competitor and market analysis (shower filter, US) | verified 2026-12-12 19:00-19:45 UTC from live pages (research/2026-12-12-competitor-analysis.md). Verdict: offer not competitive (filter +33%, refills +79% vs AquaHomeGroup, 10-20 day delivery vs 2-5). Amazon unreadable (blocked). Price change awaits owner |
+| Store launch playbook (`docs/STORE_LAUNCH_PLAYBOOK.md`): Dec 12 feedback, team roles, phases, owner-only steps, starter brief for the next store | completed (documentation; not yet tried on a second store) |
 | Repo, schema, DB layer | completed and verified (tests) |
 | Task queue (leases, retries, dead letter, idempotency, dependencies, depth limits) | completed and verified |
 | Policy engine, modes, approvals, emergency stop | completed and verified |
