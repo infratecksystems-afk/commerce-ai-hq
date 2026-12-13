@@ -17,6 +17,8 @@
 - Edited shorts 4-6 (3 things before you buy, new head or filter, chlorine or chloramine). `docs/marketing/CREATIVE_STUDIO.md` (creative brief, visual identity, shot list, phone guide) and `docs/marketing/CONTENT_ENGINE.md` (pipeline, asset ids KWV-###, UTM links, results log `content-log.csv`).
 - Edited shorts (`edit.html`, `edits.json`, `render-edits.js`): real supplier photos with zooms and callouts, an AI shower clip (Canva) with its water sound, word-pop captions, end card. 3 videos (15/15/13 s), captions in `CAPTIONS-PRO.md`.
 - `marketing_video/`: code-rendered vertical videos (HTML + Playwright + ffmpeg). Week-1 videos 1-3 rendered (21/24/30 s, 1080x1920, silent AAC), captions in `marketing_video/CAPTIONS.md`. No prices, sourced claims only, no AI imagery.
+## Unreleased (2026-12-13) Store review
+- Shopper walk-through of the live store (`docs/STORE_REVIEW_2026-12-13.md`): guide articles get real photos (placeholder T-shirt removed), SEO titles on contact/shipping/returns pages, home hero switched to the real fitted-filter photo (new `split` layout in `kw-hero`), footer Help menu, empty social links removed. Theme changes committed on 191926403226, published 2026-12-13 00:28 UTC (owner tap).
 
 ## 0.2.0 (2026-12-12) Main plan: store operations slice
 - Integrated open PRs 2, 3, 5, 6, 7, 8, 9, 10 into one branch (docs conflicts resolved by keeping both sides).
