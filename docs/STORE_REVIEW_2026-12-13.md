@@ -37,3 +37,9 @@ Guide SEO title tags: all 9 articles already had `global.title_tag` (earlier not
 - Theme commits 3d99abc3, cbc298dd, 68ec81f9 published 2026-12-13 00:41 UTC (owner tap).
 - Landing page `/pages/start` (page 168754741402, template `page.start.json`) for video/social traffic: hero copy matches pro video hooks ("Don't replace your shower head."), products second. Bio link with UTM: `/pages/start?utm_source=tiktok&utm_medium=social` (shared with the video thread via coordinator).
 - Next ideas not built: fold "What's in the box" and Starter set card into product cards for a shorter phone home page; real install photos/clip once the sample arrives.
+
+## Photo editing pass, 2026-12-13 00:45 UTC
+
+- Supplier photos edited in code (PIL, script copied to project files `commerce-ai-hq/photos/edited/edit.py`): white background flood-filled to the brand sand colour #EDE4D6 (white refill cartridge masked and kept white), plus a close-up crop of the cartridge layers. No AI-drawn product; the product pixels are the supplier's.
+- Uploaded via stagedUploadsCreate; Shower filter media now: cut-open on sand, fitted on sand, cartridge close-up. Refill: cut-open on sand, close-up. Old white versions detached from the products (kept in Files; the home hero still uses the white fitted photo inside its white card).
+- Alt text says "supplier photo, background recolored" / "crop of supplier photo".
