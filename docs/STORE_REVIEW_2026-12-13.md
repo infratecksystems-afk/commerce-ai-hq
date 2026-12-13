@@ -34,5 +34,6 @@ Guide SEO title tags: all 9 articles already had `global.title_tag` (earlier not
 - Home: products section moved directly under the hero/promise bar (was after steps and "why filter"). Theme commit 7ffd8466, published 00:38 UTC (owner tap).
 - Product page: "Not sure it will fit? Send us a photo" note (text block `text_kw_fit`) under the shipping/returns line.
 - Cart (drawer and page): `snippets/kw-cart-refill.liquid`, rendered at the top of `cart-summary`, offers one refill cartridge when the cart has the shower filter and no refill (plain form post to /cart/add, returns to /cart). Not visually verified: theme_screenshot cannot fill a cart.
-- Theme commit 3d99abc3, awaiting owner publish tap.
+- Theme commits 3d99abc3, cbc298dd, 68ec81f9 published 2026-12-13 00:41 UTC (owner tap).
+- Landing page `/pages/start` (page 168754741402, template `page.start.json`) for video/social traffic: hero copy matches pro video hooks ("Don't replace your shower head."), products second. Bio link with UTM: `/pages/start?utm_source=tiktok&utm_medium=social` (shared with the video thread via coordinator).
 - Next ideas not built: fold "What's in the box" and Starter set card into product cards for a shorter phone home page; real install photos/clip once the sample arrives.
