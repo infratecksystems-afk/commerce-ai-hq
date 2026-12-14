@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased (2026-12-13) Daily operations cycle 1
+- Live prices reverted early to the safe list-cost prices (owner card tap 3:16 PM ET): filter $39.99, Starter set $69.99, refill $24.99, 2 refills $38.99; read back. The Starter set had been live at $39.99, which the 11:40 PM revert task would have skipped.
+- `docs/OPERATING_POLICIES.md`: standing operating policies (directive s21), approved by the owner 2026-12-13.
+- `docs/ops/EXEC_MEETING_2026-12-13.md`: first executive meeting record (diagnosis: no outside traffic), 7-day objectives and owners.
+- `docs/ops/BROWSER_QUEUE.md`: shared browser task queue (directive s14). Google Search Console property created and verified, sitemap submitted, indexing requested for the product and home pages.
+- `docs/SHIFT_PLAYBOOK.md` (+ project copy): shifts follow the approved policies, work the browser queue and log referrers daily.
+
 ## Unreleased (2026-12-13) Integration of open PRs 11, 13-24
 - One branch merges PRs 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 into main.
 - `store/costs.json`: PR 13 (sale-price costs, verified) and PR 16 (list-price costs, estimate) clashed; kept PR 16 list prices ($25.15 filter / $12.25 cartridge) because the supplier sale ends 2026-12-13 23:59 ET and the live safe prices were set for list cost. The PR 13 entry below is superseded on this point.
