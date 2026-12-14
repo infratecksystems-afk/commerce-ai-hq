@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased (2026-12-14) Supplier price check after sale
+- `research/2026-12-14-supplier-price-check.md`: today's supplier price could not be read (cloud redirected to login; owner's Chrome offline). Margin table at live prices for list and sale cost; break-even costs for 10% commission/code (filter $22.33, cartridge $10.47). Decisions: no price change; creator commission and 10% welcome code on hold until the price is confirmed. `store/costs.json` unchanged (already list cost).
+
 ## Unreleased (2026-12-13) Integration of open PRs 11, 13-24
 - One branch merges PRs 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 into main.
 - `store/costs.json`: PR 13 (sale-price costs, verified) and PR 16 (list-price costs, estimate) clashed; kept PR 16 list prices ($25.15 filter / $12.25 cartridge) because the supplier sale ends 2026-12-13 23:59 ET and the live safe prices were set for list cost. The PR 13 entry below is superseded on this point.
