@@ -1,5 +1,7 @@
 # Test results
 
+2026-12-13 21:00 UTC (AI video workflow): `python -m pytest -q tests` -> **90 passed**. New: tests/test_ai_clips.py (shot rules, spec checker, finish+check on an ffmpeg test clip). Live: Canva create-video (h3max) refused with quota_exceeded; Figma Weave not linked; Zapier Google AI Studio has 0 connections.
+
 2026-12-13 19:50 UTC (integration of PRs 11, 13-24): `python -m pytest -q tests` -> **86 passed** in 1.1 s (after `pip install -r requirements.txt`). No live store calls.
 
 2026-12-12 (supplier confirmation): `python -m pytest -q tests` -> **61 passed** (pricing-guard test moved to the verified supplier costs:
