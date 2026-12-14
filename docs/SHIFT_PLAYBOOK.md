@@ -65,8 +65,8 @@ GROWTH RUN (about 30-45 minutes). Nobody hands out tasks: pick your own from thi
    - Mon: competitor prices and offers for vitamin C / inline shower filters (marketing/COMPETITOR_ANALYSIS.md, research/ in repo).
    - Tue: supplier price and delivery for our AliExpress listing and one alternative (owner's Chrome if on; else note blocked) -> store/costs.json proposal + docs/OPERATING_POLICIES.md price band.
    - Wed: customer voice + operator learning: (a) new public buyer reviews/questions about shower filters -> strategy/CUSTOMER_LANGUAGE.md; (b) one or two e-commerce operator community sources (e.g. Shopify Community forum, r/shopify or r/ecommerce threads, Shopify blog/case studies) on starting and running a small store; record each takeaway in ops/LEARNING_LOG.md with its source URL, marked hypothesis. Apply at most one, only if it clears the $8/15% floor and the policies (e.g. a FAQ/copy fix, allowed live by policy s4).
-   - Thu: search: Search Console (BQ-002), Merchant Center (BQ-003), product/guide SEO; request indexing for new pages.
-   - Fri: re-score experiments (`python -m commerce_hq.experiments`), close finished ones with results.
+   - Thu: search: Search Console (BQ-002), Merchant Center (BQ-003), product/guide SEO; request indexing for new pages. Run `python -m commerce_hq.catalog_readiness` on a fresh Shopify read of products (save it under research/catalog/) and fix gaps policy s4 allows; never add invented GTINs.
+   - Fri: re-score experiments (`python -m commerce_hq.experiments`), close finished ones with results. Judge any A/B result with `readout()` in commerce_hq/experiments.py: "too early" means keep running, don't call a winner.
    - Sat: content performance: content-log.csv, ShopifyQL referrers by source; tell the video thread what to make more of.
    - Sun: weekly executive meeting: write ops/EXEC_MEETING_<date>.md in the same format (state, diagnosis, options, decisions, owners, 7-day goals), reviewing last week's goals against real numbers.
 3. PROFIT FIRST: every change is judged by contribution per order after supplier cost, fees, handling and refund reserve (`python -m commerce_hq.offers`); before repeating an approach, check ops/LEARNING_LOG.md for past results and don't repeat a failed one without a reason.
@@ -78,7 +78,7 @@ RECORD: prepend a short "midday" entry to shift/LOG.md (what you checked, what y
 ## SCOUT
 SHORT SCOUT RUN (5-10 minutes, many times a day). Read RULES first, then only this section. Pick the topic by the run's start time:
 take the current hour (US Eastern, 0-23) modulo 5:
-- 0: new FREE tools, Shopify apps, MCP connectors, open-source e-commerce projects that could help Kindwater (skip anything the thread "Learn from open-source store projects" or ops/LEARNING_LOG.md already covers; anything to install goes through skill `security-privacy-review` and is never paid).
+- 0: new FREE tools, Shopify apps, MCP connectors, open-source e-commerce projects that could help Kindwater (skip anything the thread "Learn from open-source store projects" or ops/LEARNING_LOG.md already covers, and read docs/strategy/OPEN_SOURCE_REVIEW_2026-12-14.md (project copy strategy/) first: it lists what was adopted, rejected and the connectors to re-check; anything to install goes through skill `security-privacy-review` and is never paid).
 - 1: competitor moves (prices, bundles, new offers) on the vitamin C / inline shower filter sites already listed in marketing/COMPETITOR_ANALYSIS.md.
 - 2: buyer questions and complaints (public reviews, Q&A, forums) -> strategy/CUSTOMER_LANGUAGE.md if new.
 - 3: search gaps: ShopifyQL `FROM sessions SHOW sessions GROUP BY referrer_source SINCE -1d UNTIL today`, and one Google query a buyer might type; note missing pages or questions.
