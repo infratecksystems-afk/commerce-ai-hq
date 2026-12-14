@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (2026-12-14) Lessons from open-source store projects
+- `docs/strategy/OPEN_SOURCE_REVIEW_2026-12-14.md`: ~20 GitHub projects and the connector directory reviewed (licence, stars, what fits, what doesn't).
+- `commerce_hq/catalog_readiness.py` (idea from MIT 40RTY-ai/shopify-admin-skills, own code): read-only product data score; live snapshot `research/catalog/snapshot-2026-12-14.json` scores 96/100.
+- `commerce_hq/experiments.py`: `readout()` gives a Bayesian chance-to-win with a "too early" guard (approach from GrowthBook, own code).
+- Project files `shift/PLAYBOOK.md`: Thursday catalog check, Friday readout rule, Sunday tool and connector scout.
+
 ## Unreleased (2026-12-13) Integration of open PRs 11, 13-24
 - One branch merges PRs 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 into main.
 - `store/costs.json`: PR 13 (sale-price costs, verified) and PR 16 (list-price costs, estimate) clashed; kept PR 16 list prices ($25.15 filter / $12.25 cartridge) because the supplier sale ends 2026-12-13 23:59 ET and the live safe prices were set for list cost. The PR 13 entry below is superseded on this point.
