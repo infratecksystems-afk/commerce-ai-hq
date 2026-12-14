@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased (2026-12-14) Morning shift: two-bathroom cost row
+- `store/costs.json`: added KW-HEAD-2 ("Two bathrooms (2 filters)", live $74.99 since Dec 13) at 2 x filter list $25.15 = $50.30, basis estimate. Clears the Pricing Guard P1 "no recorded cost"; contribution at $74.99 = $15.22 (20.3%), above the $8 / 15% floor.
+
 ## Unreleased (2026-12-13) Integration of open PRs 11, 13-24
 - One branch merges PRs 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 into main.
 - `store/costs.json`: PR 13 (sale-price costs, verified) and PR 16 (list-price costs, estimate) clashed; kept PR 16 list prices ($25.15 filter / $12.25 cartridge) because the supplier sale ends 2026-12-13 23:59 ET and the live safe prices were set for list cost. The PR 13 entry below is superseded on this point.
