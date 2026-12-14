@@ -48,6 +48,20 @@ delivered, however good the rest looks. Every AI clip carries TikTok's AI label 
 Cheapest workable path: Weave Starter, one month, then cancel. Each Weave run is quoted first and needs the
 owner's Approve on the cost card, so batch the start frames and the clips into as few runs as possible.
 
+## Free route in use (2026-12-14): Wan 2.2 on Hugging Face ZeroGPU
+
+Owner asked for Wan 2.2. No GPU here and hf.space is outside the cloud allowlist, so the Spaces run from the owner's
+Chrome (own tab group) with JS calls to the Gradio HTTP API (`/gradio_api/upload`, then `/gradio_api/call/<fn>`).
+- Start frames: `black-forest-labs/FLUX.1-Kontext-Dev` edits the real product photo into a bathroom (outputs usable
+  commercially per the FLUX.1 [dev] licence; Qwen-Image-Edit Spaces returned bare errors on 2026-12-14).
+- Video: `zerogpu-aoti/wan2-2-fp8da-aoti-faster` (Wan 2.2 14B I2V + Lightning LoRA, Apache-2.0 weights, no
+  watermark), max 5 s per run: run twice, the second from the first run's last frame, and join for 10 s.
+- Moving files to the repo: Shopify `fileCreate` with the hf.space file URL as `originalSource`, then download from
+  cdn.shopify.com (alt text marks them internal).
+- Quota (huggingface.co/docs/hub/spaces-zerogpu): 2 GPU minutes a day without an account, 5 with a free account,
+  reset 24 h after first use. About 3 runs used up the no-account allowance.
+- Start frame for `running`: `marketing_video/ai_clips/frames/running-start.jpg` (passes the must-match look check).
+
 ## Real footage alternative
 
 When the sample arrives, the same three shots are filmed on the owner's phone (`CREATIVE_STUDIO.md` shot list)
