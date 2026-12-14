@@ -1,6 +1,6 @@
 # Commerce AI HQ shift playbook
 
-Scheduled runs read this file. Morning runs follow sections RULES, CONTEXT, STORE CHECK, MORNING. Midday runs follow RULES, CONTEXT, MIDDAY. Evening runs follow RULES, CONTEXT, STORE CHECK, EVENING. Where a scheduled task prompt is stricter or older than this file, this file and docs/OPERATING_POLICIES.md win (owner-approved 2026-12-13).
+Scheduled runs read this file. Morning runs follow sections RULES, CONTEXT, STORE CHECK, MORNING. Midday runs follow RULES, CONTEXT, MIDDAY. Scout runs follow RULES and SCOUT only. Evening runs follow RULES, CONTEXT, STORE CHECK, EVENING. Where a scheduled task prompt is stricter or older than this file, this file and docs/OPERATING_POLICIES.md win (owner-approved 2026-12-13).
 
 
 ## RULES
@@ -74,3 +74,16 @@ GROWTH RUN (about 30-45 minutes). Nobody hands out tasks: pick your own from thi
 5. Skills/libraries: if a free, reputable tool or skill would clearly help, review it with skill `security-privacy-review` first; add it only to the repo on your branch with tests, never paid.
 LEARN: for each decision or experiment you made or closed, add or update an entry in /mnt/project-files/commerce-ai-hq/ops/LEARNING_LOG.md (problem, evidence, alternatives, action, expected, actual, lesson, status). On Sunday, the executive meeting also copies lessons now marked proven into docs/STORE_LAUNCH_PLAYBOOK.md section "Lessons from live operation", its project copy playbook/STORE_LAUNCH_PLAYBOOK.md, and its Claude Doc https://claude.ai/artifact/H7aKuRRaGghHaaZfYJrpoE (if the Docs tools are available; else note it in the log). No new-store work until the owner's gate is met.
 RECORD: prepend a short "midday" entry to shift/LOG.md (what you checked, what you changed with evidence, what's next). Post to the owner only if you changed something live or need them; keep it under 80 words.
+
+## SCOUT
+SHORT SCOUT RUN (5-10 minutes, many times a day). Read RULES first, then only this section. Pick the topic by the run's start time:
+take the current hour (US Eastern, 0-23) modulo 5:
+- 0: new FREE tools, Shopify apps, MCP connectors, open-source e-commerce projects that could help Kindwater (skip anything the thread "Learn from open-source store projects" or ops/LEARNING_LOG.md already covers; anything to install goes through skill `security-privacy-review` and is never paid).
+- 1: competitor moves (prices, bundles, new offers) on the vitamin C / inline shower filter sites already listed in marketing/COMPETITOR_ANALYSIS.md.
+- 2: buyer questions and complaints (public reviews, Q&A, forums) -> strategy/CUSTOMER_LANGUAGE.md if new.
+- 3: search gaps: ShopifyQL `FROM sessions SHOW sessions GROUP BY referrer_source SINCE -1d UNTIL today`, and one Google query a buyer might type; note missing pages or questions.
+- 4: creator leads: one or two new US home/renter/cleaning creators with public business contact -> marketing/CREATORS.md (no messages from a scout run).
+Rules: $0 spend. Polite reading only: respect robots.txt, site terms and rate limits, one page at a time, never work around a login, robot check or block (log it and move on). TikTok: read-only, one page at a time, never in another thread's tab.
+ACT only if docs/OPERATING_POLICIES.md allows it and it clears the profit floor; otherwise note it for the midday run.
+RECORD: one line at the top of shift/LOG.md under a heading "## <date> scout" (create it once per day, then add lines under it): time, topic, finding or "nothing new". A real lesson or decision -> ops/LEARNING_LOG.md.
+Stay silent: message the owner only for something worth their attention (a real order, a broken store, a big competitor move), under 60 words. If nothing new, end quietly.
