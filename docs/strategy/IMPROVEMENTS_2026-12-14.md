@@ -32,3 +32,17 @@ Reading: real outside shoppers are still about zero. Price and page can't be jud
 | AliExpress review importers | reject | supplier reviews shown as Kindwater reviews would mislead buyers |
 | Traffic bots, follower/view sellers, backlink blasters | reject | fake traffic, against operating policy s5 |
 | Amazon review scrapers | reject | blocked here and against Amazon terms |
+
+## AI features on store sites: what has evidence, and what matters for us now
+
+Bottom line: these tools improve the share of visitors who buy. We have about zero outside visitors, so none of
+them can make money yet. Traffic first; then the cheap ones below.
+
+| Feature | Evidence (source; who says it) | Free and safe for us? | Matters now? |
+|---|---|---|---|
+| AI chat / shopping assistant | Shoppers who use AI chat convert 12.3% vs 3.1% (envive.ai roundup citing Rep AI; **vendor claims, correlation**: shoppers who chat are already keener). No independent controlled study found. | **Shopify Inbox** is free, with AI suggested replies built from store info, English only, on by default (help.shopify.com/manual/inbox/chat-settings-and-appearance/shopify-magic; Shopify Magic "free regardless of plan", help.shopify.com/manual/ai-powered-tools/shopify-magic). Needs the owner to install the app. Paid bots (Rep AI, Envive, Tidio AI): money. | Small: useful for "will it fit?" questions once visitors come. Owner tap. |
+| Abandoned-checkout email | Klaviyo 2026 benchmark (110,000+ of its customers): $6.77 revenue per recipient, top 10% $13.70 (klaviyo.com/blog/abandoned-cart-benchmarks; **vendor's own customer data**). | Shopify's built-in abandoned-checkout email is free and already Active (memory: its text was French; English rewrite handed to the owner's Chrome extension). | Yes, cheapest win once carts exist. Verify the English text (store/lifecycle thread). |
+| AI-driven shoppers (ChatGPT, Perplexity etc.) | Adobe: AI-referred traffic converted ~42% more than other traffic, March 2026 (via agencypartner.com summary; **secondary**). | Already done: store knowledge base published for agentic channels; Shopify Catalog says ineligible until order history. | Later; needs orders first. |
+| Product recommendations | Mostly vendor claims; no independent number found in this pass. | Shopify Search & Discovery (free) | No: we sell 2 products. |
+| AI site search | Vendor claims only. | Theme search is enough | No: 2 products. |
+| Open-source bots from GitHub (Chatwoot, Typebot, Rasa and similar) | n/a | Free code, but need hosting, upkeep and connecting to the store's data/credentials | **Reject for now**: cost and risk with nothing to gain at zero traffic. |
