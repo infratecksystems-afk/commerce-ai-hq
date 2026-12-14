@@ -3,6 +3,7 @@
   "costs": [
     {"sku": "KW-HEAD-1",   "unit_cost": 25.15, "shipping_cost": 0.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "filter variant '20 Stages Water Filt', list $25.15 (sale $11.89 until Dec 13)"},
     {"sku": "KW-SET-3",    "unit_cost": 49.65, "shipping_cost": 0.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "filter $25.15 + 2 x cartridge $12.25 at list"},
+    {"sku": "KW-HEAD-2",   "unit_cost": 50.30, "shipping_cost": 0.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "Two bathrooms: 2 x filter $25.15 at list (added 2026-12-14; variant went live Dec 13 without a cost row)"},
     {"sku": "KW-REFILL-1", "unit_cost": 12.25, "shipping_cost": 0.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "cartridge variant '20 Stages Filter', list $12.25 (sale $5.79 until Dec 13)"},
     {"sku": "KW-REFILL-2", "unit_cost": 24.50, "shipping_cost": 0.0, "basis": "estimate", "source_url": "https://www.aliexpress.us/item/3256809230136700.html", "note": "2 x cartridge $12.25 at list"}
   ]

@@ -1,5 +1,7 @@
 # Test results
 
+2026-12-14 12:50 UTC (morning shift, costs.json row): `python -m pytest -q tests` -> **86 passed**. shift_cycle on a live Shopify capture: P1 alerts 3 -> 2, high findings 3 -> 2 after the KW-HEAD-2 cost row.
+
 2026-12-13 19:50 UTC (integration of PRs 11, 13-24): `python -m pytest -q tests` -> **86 passed** in 1.1 s (after `pip install -r requirements.txt`). No live store calls.
 
 2026-12-12 (supplier confirmation): `python -m pytest -q tests` -> **61 passed** (pricing-guard test moved to the verified supplier costs:
