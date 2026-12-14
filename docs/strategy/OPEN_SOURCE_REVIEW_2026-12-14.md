@@ -20,7 +20,7 @@ hosting or logins and gives us nothing at our size.
 |---|---|---|---|
 | Score whether shoppers, Google and AI assistants can read each product, list each gap with its fix | [40RTY-ai/shopify-admin-skills](https://github.com/40RTY-ai/shopify-admin-skills) "agentic readiness audit" (MIT, 209 stars, updated Dec 13) | `commerce_hq/catalog_readiness.py`; real snapshot `research/catalog/snapshot-2026-12-14.json` | verified on tonight's live read: **96/100**. Only gaps: the internal `verify-before-launch` tag (kept on purpose until the sample, MAIN_PLAN step 4). Categories, alt text, SEO fields, SKUs and all 5 policies are already in place |
 | Bayesian "chance B beats A" with a minimum sample before any verdict | [growthbook/growthbook](https://github.com/growthbook/growthbook) stats engine (core MIT; licence file mixed, so no code copied) | `readout()` in `commerce_hq/experiments.py` | verified by tests. Tonight's traffic (20-23 visits a day) returns "too early", which is the honest answer |
-| Weekly tool and connector scout | owner's request | Sunday step in `shift/PLAYBOOK.md` (project files) | implemented-untested (first run Sun Dec 20) |
+| Regular tool and connector check | owner's request | No new job: the existing SCOUT run (topic 0, `shift/PLAYBOOK.md` in project files) now reads this file first; Thursday runs the catalog check, Friday uses `readout()` | implemented-untested |
 
 Two things the 40RTY audit does that we left out on purpose: it suggests an `llms.txt` file (log studies in 2026 found 97% of
 llms.txt files got zero requests and AI crawlers rarely read them: [ppc.land summary of Ahrefs/Originality.ai data](https://ppc.land/llms-txt-adoption-rises-8-8x-but-97-of-files-get-zero-ai-requests/);
@@ -44,7 +44,7 @@ Also learned: its queries use `ProductVariant.barcode`, which Shopify's current 
 
 ## New connectors and tools (searched 2026-12-14 in the Claude connector directory)
 
-None is worth connecting tonight. What exists, for the weekly scout to re-check:
+None is worth connecting tonight. What exists, for the SCOUT run to re-check:
 
 - **Already connected and unused for Kindwater: Zapier.** Could deliver shift alerts by email instead of the blocked Telegram
   route. Not set up: it sends messages, so it needs a written owner OK first.
