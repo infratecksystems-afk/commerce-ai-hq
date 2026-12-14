@@ -11,3 +11,4 @@ Seen (390 px theme screenshots of the live theme):
 - Guide page (leak fix): readable, end-of-article product cards work and now show distinct photos.
 - Collection page: two products, prices clear; no issues besides the identical photos (fixed).
 One card covers dba0fda9 + 3fba6a39.
+- 13:14 UTC: published after the owner's tap (dba0fda9 + 3fba6a39 live).
