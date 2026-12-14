@@ -1,0 +1,132 @@
+{
+ "_source": "Shopify Admin GraphQL read via the Shopify connector, store wnejeq-hg (Kindwater), 2026-12-14 ~04:40 UTC. Read-only; not simulated. Policy URLs omitted. Theme files: no robots.txt.liquid / llms.txt override; product metafield definitions: mm-google-shopping.custom_product only.",
+ "data": {
+  "shop": {
+   "name": "Kindwater",
+   "primaryDomain": {
+    "url": "https://wnejeq-hg.myshopify.com"
+   },
+   "shopPolicies": [
+    {
+     "type": "CONTACT_INFORMATION"
+    },
+    {
+     "type": "PRIVACY_POLICY"
+    },
+    {
+     "type": "REFUND_POLICY"
+    },
+    {
+     "type": "SHIPPING_POLICY"
+    },
+    {
+     "type": "TERMS_OF_SERVICE"
+    }
+   ]
+  },
+  "products": {
+   "nodes": [
+    {
+     "title": "Kindwater Shower Filter",
+     "handle": "shower-filter",
+     "status": "ACTIVE",
+     "descriptionHtml": "<p><strong>The Kindwater vitamin C shower filter is a 20-stage inline shower filter that goes between your shower arm and the shower head you already like.</strong> Water passes through a 20-stage cartridge with a vitamin C layer before it reaches you. When the cartridge is spent, you open the housing and drop in a new one.</p>\n<h3>Which set should I pick?</h3>\n<ul>\n<li>\n<strong>Starter set (our suggestion):</strong> the filter plus 2 extra cartridges, so 3 cartridges in total. The maker rates each cartridge for about 4 to 6 months, so you won't need to reorder for a good while.</li>\n<li>\n<strong>Shower filter:</strong> the filter with 1 cartridge. Pick this if you'd like to try it first. Refills are sold here any time.</li>\n<li>\n<strong>Two bathrooms:</strong> 2 filters, each with 1 cartridge, so you can fit one in each shower.</li>\n</ul>\n<p>All three ship free in the US, and all are covered by our 30-day returns.</p>\n<h3>Why people choose it</h3>\n<ul>\n<li>\n<strong>No new shower head to buy.</strong> Works with fixed and handheld heads that screw onto a shower arm.</li>\n<li>\n<strong>Fits in a few minutes.</strong> No plumber and no new pipes. Plumber's tape is in the box. <a href=\"/blogs/guides/how-to-install-a-shower-filter\">See the step-by-step install guide</a>.</li>\n<li>\n<strong>Long-lasting cartridge.</strong> The maker rates each cartridge for about 4 to 6 months.</li>\n<li>\n<strong>Refills whenever you need them.</strong> Replacement cartridges are sold here, any time, with free US shipping.</li>\n</ul>\n<h3>What's in the box</h3>\n<ul>\n<li>Filter housing with one 20-stage cartridge</li>\n<li>Plumber's tape</li>\n<li>2 rubber washers</li>\n<li>Starter set only: 2 extra cartridges</li>\n<li>Two bathrooms: two of everything above, one filter for each shower</li>\n</ul>\n<h3>Will it fit?</h3>\n<ul>\n<li>It goes between a shower arm and a shower head that screws onto it.</li>\n<li>It won't fit rain heads that come out of the ceiling with no arm, or shower heads that are built into the wall.</li>\n<li>Your shower head will sit lower by the length of the filter, so check the space if your head is already low.</li>\n<li>Not sure? <a href=\"/pages/contact\">Send us a photo of your shower</a> and we'll tell you before you order.</li>\n</ul>\n<h3>Inside the cartridge</h3>\n<p>The maker lists 20 layers, including vitamin C beads, KDF media, coconut-shell activated carbon, PP cotton and stainless steel screens. Vitamin C reacts with chlorine, which is why water crews use it to dechlorinate water (<a href=\"https://www.fs.usda.gov/t-d/pubs/html/05231301/05231301.html\" rel=\"noopener\" target=\"_blank\">USDA Forest Service</a>).</p>\n<h3>Shipping, returns and checkout</h3>\n<p>Free US shipping. Most orders arrive 10 to 20 days after you order, with tracking by email. Return the filter within 30 days of delivery for a refund. Checkout runs on Shopify's secure checkout. See <a href=\"/pages/shipping\">shipping</a>, <a href=\"/pages/returns\">returns</a> or <a href=\"/pages/contact\">contact us</a>.</p>\n<h3>Common questions</h3>\n<p><strong>Will it leak?</strong> Wrap the shower arm threads with 4 to 5 turns of the plumber's tape from the box, in the direction you'll screw the filter on. Make sure the rubber washer sits flat inside each joint, then tighten by hand. If it drips, unscrew it, reseat the washer and add a little more tape.</p>\n<p><strong>Will my water pressure drop?</strong> Any filter adds a little resistance. We haven't measured ours yet, so we won't promise a number. If the flow isn't right for you, send it back within 30 days of delivery.</p>\n<p><strong>The first water looks cloudy or tinted. Is that normal?</strong> Filters with carbon and vitamin C media can release fine particles at first. Let the shower run for a minute or two after fitting it or after changing the cartridge.</p>\n<p><strong>Does it remove chloramine or hard-water minerals?</strong> We don't claim either. Vitamin C is documented for chlorine. Many US cities use chloramine instead, and your water company's yearly water quality report says which one you have.</p>\n<p><strong>When do I change the cartridge?</strong> The maker rates each cartridge for about 4 to 6 months. Change it sooner if the chlorine smell comes back.</p>\n<h3>Good to know</h3>\n<p>Kindwater is a shower filter, not a water softener or a drinking-water filter. We don't quote removal percentages and we don't make skin, hair or health claims, because we don't have lab test documents for this cartridge.</p>",
+     "seo": {
+      "title": "Kindwater Vitamin C Inline Shower Filter, 20-Stage",
+      "description": "Inline 20-stage shower filter with a vitamin C layer. Keep your own shower head. Starter set adds 2 cartridges. Free US shipping, 30-day returns."
+     },
+     "category": {
+      "fullName": "Hardware > Plumbing > Plumbing Fixture Hardware & Parts > Shower Parts > Shower Water Filters"
+     },
+     "productType": "Shower Filter",
+     "vendor": "Kindwater",
+     "tags": [
+      "shower-filter",
+      "verify-before-launch"
+     ],
+     "media": {
+      "nodes": [
+       {
+        "alt": "Kindwater shower filter cut open to show the 20-stage cartridge, with a spare cartridge, plumber's tape and two washers (supplier photo, background recolored)",
+        "mediaContentType": "IMAGE"
+       },
+       {
+        "alt": "The filter fitted between a shower arm and a round shower head (supplier photo, background recolored)",
+        "mediaContentType": "IMAGE"
+       },
+       {
+        "alt": "Close-up of the layered filter media inside the cartridge (crop of supplier photo)",
+        "mediaContentType": "IMAGE"
+       }
+      ]
+     },
+     "variants": {
+      "nodes": [
+       {
+        "title": "Shower filter",
+        "sku": "KW-HEAD-1",
+        "price": "39.99"
+       },
+       {
+        "title": "Starter set (filter + 2 extra cartridges)",
+        "sku": "KW-SET-3",
+        "price": "69.99"
+       },
+       {
+        "title": "Two bathrooms (2 filters)",
+        "sku": "KW-HEAD-2",
+        "price": "74.99"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Kindwater Refill Cartridge",
+     "handle": "refill-cartridge",
+     "status": "ACTIVE",
+     "descriptionHtml": "<p>The Kindwater refill is a 20-stage vitamin C replacement cartridge for the Kindwater inline shower filter. Unscrew the housing, swap the old cartridge for a new one, and screw it back together. It takes about a minute.</p>\n<h3>When to change it</h3>\n<p>The maker rates each cartridge for about 4 to 6 months. Change it sooner with a large household or heavy daily use. A tip: write the date on the box when you fit a new one, or set a phone reminder.</p>\n<h3>Inside</h3>\n<ul>\n<li>20 filter layers, including vitamin C beads, KDF media and coconut-shell activated carbon (maker's list)</li>\n<li>Made for the Kindwater inline shower filter housing</li>\n</ul>\n<h3>Save with two</h3>\n<p>The 2-pack costs less per cartridge than buying one at a time. Free US shipping on every order, with tracking by email.</p>\n<p>Unopened cartridges can be returned within 30 days. For hygiene reasons, a cartridge that has had water through it can't be returned unless it arrived faulty. See <a href=\"/pages/returns\">returns</a>.</p>",
+     "seo": {
+      "title": "Kindwater Vitamin C Shower Filter Refill Cartridge",
+      "description": "20-stage vitamin C replacement cartridge for the Kindwater inline shower filter. Rated for about 4 to 6 months by the maker. Free US shipping."
+     },
+     "category": {
+      "fullName": "Hardware > Plumbing > Plumbing Fixture Hardware & Parts > Shower Parts > Shower Water Filters"
+     },
+     "productType": "Shower Filter Cartridge",
+     "vendor": "Kindwater",
+     "tags": [
+      "refill",
+      "shower-filter",
+      "verify-before-launch"
+     ],
+     "media": {
+      "nodes": [
+       {
+        "alt": "Kindwater shower filter cut open to show the 20-stage cartridge, with a spare cartridge, plumber's tape and two washers (supplier photo, background recolored)",
+        "mediaContentType": "IMAGE"
+       },
+       {
+        "alt": "Close-up of the layered filter media inside the cartridge (crop of supplier photo)",
+        "mediaContentType": "IMAGE"
+       }
+      ]
+     },
+     "variants": {
+      "nodes": [
+       {
+        "title": "1 cartridge",
+        "sku": "KW-REFILL-1",
+        "price": "24.99"
+       },
+       {
+        "title": "2 cartridges",
+        "sku": "KW-REFILL-2",
+        "price": "38.99"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}
