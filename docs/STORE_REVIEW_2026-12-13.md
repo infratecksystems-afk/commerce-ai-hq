@@ -141,3 +141,21 @@ The live theme is 191926403226 (role MAIN; its name still says "UX staging ... (
   app lacks write_legal_policies), fit line under the buy buttons (commit 42d21b08), email signup (6cb6a935 + schema
   fix c71b8bdd). Verified on the live store (signup form present, no Liquid error, fit line, policy text).
   store/policies/refund.html updated to match ("shower head" -> "shower filter").
+
+## Night pass as a first-time phone visitor, 2026-12-14 ~04:40 UTC
+
+Seen live (390 px theme screenshots + cart in the owner's Chrome):
+- /pages/start and home: hero shows the real fitted filter (no rain shower); footer Help menu has Shipping,
+  Returns & refunds, Contact. Old open items are closed.
+- Abandoned-checkout email: English and Active since 2026-12-13 (checked in the editor then).
+- Product page first screen: only title + price above the fold, no line saying what it is. Gallery had no picture
+  of the filter in a real shower.
+- Cart (1 filter): refill offer "Add a spare cartridge? $24.99" shows and works; total right. Cart note said
+  "Taxes and shipping calculated at checkout" although US shipping is free. (Shop Pay installments line showed
+  "20,00 $": the browser's French locale, not a store setting.) Test cart cleared.
+Done:
+- LIVE (product media): AI illustration from the real product photo (filter on an arm in a tiled shower) added as
+  gallery image 2, alt text says it is AI-made; real photo stays first for Google.
+- Committed dba0fda9, awaiting the owner's tap: one-line explainer under the product price; cart note now
+  "Free US shipping. Taxes calculated at checkout." Before/after: project files
+  store-preview/cro-2026-12-13/before-night-product-mobile-top.png, after-night-product-mobile-top.png.
