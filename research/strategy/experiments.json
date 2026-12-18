@@ -1,5 +1,5 @@
 {
-  "_note": "Kindwater experiment register. ICE = average of Impact, Confidence, Ease (1-10). status: proposed | approved | running | done | stopped. needs_approval = involves money, price, a new offer with obligations, or a live store change. Human view: docs/strategy/EXPERIMENTS.md",
+  "_note": "Kindwater experiment register. ICE = average of Impact, Confidence, Ease (1-10). status: proposed | approved | running | done | stopped. needs_approval = involves money, price, a new offer with obligations, or a live store change. result = what real data showed at the last Friday re-score (rescored). Human view: docs/strategy/EXPERIMENTS.md",
   "experiments": [
     {
       "id": "E01",
@@ -12,8 +12,10 @@
       "ease": 9,
       "owner_step": "Allow the revert task / tap the price card",
       "needs_approval": true,
-      "status": "proposed",
-      "evidence": "docs/strategy/KINDWATER_STRATEGY.md#numbers"
+      "status": "done",
+      "evidence": "docs/strategy/KINDWATER_STRATEGY.md#numbers",
+      "result": "Prices reset to the list-cost floor sheet 2026-12-13 3:17 PM ET (owner tap). Read back 2026-12-18: 39.99/69.99/74.99/24.99/38.99, all at or above the list-cost floor in docs/OPERATING_POLICIES.md s2. Orders below floor: 0 (0 orders in total). Today's supplier cost is still unread (PR 32), so prices stay on the list-cost sheet. Source: Shopify Admin API + ShopifyQL read 2026-12-18 18:25 UTC.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E02",
@@ -23,11 +25,13 @@
       "target": "first real photos live within 3 days of arrival",
       "impact": 9,
       "confidence": 8,
-      "ease": 7,
+      "ease": 5,
       "owner_step": "pay about $17-19 on AliExpress",
       "needs_approval": true,
       "status": "proposed",
-      "evidence": "memory supplier.md; CUSTOMER_LANGUAGE.md section 2"
+      "evidence": "memory supplier.md; CUSTOMER_LANGUAGE.md section 2",
+      "result": "Not started: owner has not placed the sample order; supplier sale ended 2026-12-13, today's sample price unknown (AliExpress unreadable from the cloud, PR 32). Ease lowered 7 -> 5.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E03",
@@ -37,11 +41,13 @@
       "target": "+20% vs current, min 200 sessions per arm",
       "impact": 6,
       "confidence": 4,
-      "ease": 7,
+      "ease": 2,
       "owner_step": "theme publish tap",
       "needs_approval": true,
       "status": "proposed",
-      "evidence": "hypothesis"
+      "evidence": "hypothesis",
+      "result": "Not startable: target needs 200 sessions per arm; the store had 15 human sessions in the 7 days to 2026-12-18, ours included (Shopify Admin API + ShopifyQL read 2026-12-18 18:25 UTC). Ease lowered 7 -> 2 until outside traffic exists.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E04",
@@ -55,7 +61,9 @@
       "owner_step": "post from phone",
       "needs_approval": false,
       "status": "proposed",
-      "evidence": "hypothesis"
+      "evidence": "hypothesis",
+      "result": "Not measurable yet: metric needs TikTok analytics (BQ-004, owner's Chrome off). Store side: 1 session with utm_source=tiktok since 2026-12-11, origin unknown; 0 with a tiktok referrer (Shopify Admin API + ShopifyQL read 2026-12-18 18:25 UTC).",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E05",
@@ -68,8 +76,10 @@
       "ease": 8,
       "owner_step": "theme publish tap",
       "needs_approval": true,
-      "status": "proposed",
-      "evidence": "CUSTOMER_LANGUAGE.md sections 2-3"
+      "status": "running",
+      "evidence": "CUSTOMER_LANGUAGE.md sections 2-3",
+      "result": "Live as content edits under policy s4 (no theme publish needed): Common questions on the filter page since 2026-12-13, 'how can I tell' answer 12-16, guide links 12-17. Readout: too early. Human sessions since 2026-12-14: 2 (1 direct, 1 Google), 0 add-to-carts; no before/after comparison is possible at this volume (Shopify Admin API + ShopifyQL read 2026-12-18 18:25 UTC). Keep running; judge with readout() once there are 200 visitors.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E06",
@@ -78,12 +88,14 @@
       "metric": "average order value; share of orders with 3+ cartridges",
       "target": "AOV +15%",
       "impact": 6,
-      "confidence": 5,
+      "confidence": 3,
       "ease": 7,
       "owner_step": "approve new offers and prices",
       "needs_approval": true,
       "status": "proposed",
-      "evidence": "offer table, only if supplier sale price continues"
+      "evidence": "offer table, only if supplier sale price continues",
+      "result": "On hold: only clears the floor at the supplier's sale cost, which has not been verified since 2026-12-13 (PR 32). Confidence lowered 5 -> 3.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E07",
@@ -97,7 +109,9 @@
       "owner_step": "Chrome open for AliExpress reading",
       "needs_approval": false,
       "status": "proposed",
-      "evidence": "PR 20 found none on 2026-12-12"
+      "evidence": "PR 20 found none on 2026-12-12",
+      "result": "No change: research/2026-12-12-supplier-alternatives.md and research/US_SUPPLIER_SEARCH.md (project files) found no verified source; AliExpress and CJ are unreadable from the cloud. Needs the owner's Chrome.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E08",
@@ -111,7 +125,9 @@
       "owner_step": "none until first orders",
       "needs_approval": false,
       "status": "proposed",
-      "evidence": "competitors push refill subscriptions (PR 17)"
+      "evidence": "competitors push refill subscriptions (PR 17)",
+      "result": "Not startable: 0 orders, so nobody to remind.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E09",
@@ -124,8 +140,10 @@
       "ease": 8,
       "owner_step": "owner decides commission (owner setting)",
       "needs_approval": true,
-      "status": "proposed",
-      "evidence": "offer table, list-cost creator case"
+      "status": "done",
+      "evidence": "offer table, list-cost creator case",
+      "result": "Check done 2026-12-14 (PR 32): at worst-case list cost ($25.15 filter, $12.25 refill) a 10% commission breaks the $8/15% floor, so commission and creator outreach are on hold. Safe only if today's supplier price is read at filter <= $22.33 and refill <= $10.47. Hypothesis confirmed by the offer maths, not by orders.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E10",
@@ -139,7 +157,9 @@
       "owner_step": "owner decision",
       "needs_approval": true,
       "status": "proposed",
-      "evidence": "KINDWATER_STRATEGY.md verdict"
+      "evidence": "KINDWATER_STRATEGY.md verdict",
+      "result": "Day 6 of 21 since opening 2026-12-12: 0 orders; 1 outside human session (Google search, 2026-12-17, landed on /products/shower-filter, no add-to-cart); supplier cost still at list (Shopify Admin API + ShopifyQL read 2026-12-18 18:25 UTC). Decision date unchanged: 2027-01-03, owner's call.",
+      "rescored": "2026-12-18"
     },
     {
       "id": "E11",
@@ -152,9 +172,11 @@
       "ease": 8,
       "owner_step": "owner approved $30 cap (2026-12-12 8:19 PM ET, 'Ok make strategy' after card); pays and taps Promote in the TikTok app",
       "needs_approval": true,
-      "status": "approved",
+      "status": "stopped",
       "evidence": "owner card; plan in docs/strategy/PAID_TEST_TIKTOK.md",
-      "link": "https://wnejeq-hg.myshopify.com/products/shower-filter?utm_source=tiktok&utm_medium=paid&utm_campaign=promote-test-1"
+      "link": "https://wnejeq-hg.myshopify.com/products/shower-filter?utm_source=tiktok&utm_medium=paid&utm_campaign=promote-test-1",
+      "result": "No evidence it ran: 0 sessions with utm_campaign=promote-test-1 since 2026-12-11 (Shopify Admin API + ShopifyQL read 2026-12-18 18:25 UTC); TikTok results unread (owner's Chrome off). The owner's $30 approval covered 2026-12-14 to 12-16 only (docs/OPERATING_POLICIES.md s1), so it has lapsed. Running it later needs a new owner OK.",
+      "rescored": "2026-12-18"
     }
   ]
 }
