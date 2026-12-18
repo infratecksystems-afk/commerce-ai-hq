@@ -41,3 +41,13 @@ def test_experiment_register_valid_and_ranked():
     assert len(rows) >= 10
     assert rows == sorted(rows, key=lambda e: -e["ice"])
     assert validate({"id": "X", "impact": 11}) != []
+
+
+def test_closed_or_running_experiments_state_a_result():
+    """Friday re-score rule: an experiment that is running, done or stopped says what real data showed."""
+    from commerce_hq.experiments import ranked
+
+    for e in ranked():
+        if e["status"] in {"running", "done", "stopped"}:
+            assert e.get("result"), f"{e['id']} is {e['status']} without a result"
+            assert e.get("rescored"), f"{e['id']} has no re-score date"

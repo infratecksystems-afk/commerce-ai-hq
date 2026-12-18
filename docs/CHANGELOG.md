@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased (2026-12-18) Friday experiment re-score
+- `research/strategy/experiments.json`: every experiment re-scored against the store's real numbers (new `result` and `rescored` fields). E01 and E09 done, E11 stopped (approval window Dec 14-16 lapsed, no sign it ran), E05 running ("too early"), E02/E03/E06 scored down. Human view: `docs/strategy/EXPERIMENTS.md`.
+- `tests/test_offers.py`: a running, done or stopped experiment must state a result and a re-score date.
+- Store (live, policy s4, no code): new guide `/blogs/guides/do-shower-filters-work` and one link to it from the filter page's "How can I tell if it's doing anything?" answer. No new claims; sources are the ones already used in the other guides.
+
 ## Unreleased (2026-12-13) Integration of open PRs 11, 13-24
 - One branch merges PRs 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 into main.
 - `store/costs.json`: PR 13 (sale-price costs, verified) and PR 16 (list-price costs, estimate) clashed; kept PR 16 list prices ($25.15 filter / $12.25 cartridge) because the supplier sale ends 2026-12-13 23:59 ET and the live safe prices were set for list cost. The PR 13 entry below is superseded on this point.
