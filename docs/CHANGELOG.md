@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased (2026-12-25) Friday experiment re-score
+- `research/strategy/experiments.json`: all 11 experiments re-scored against the 2026-12-25 store read. Nothing closed. E04 ease 8 to 4, E10 confidence 7 to 8. Human view: `docs/strategy/EXPERIMENTS.md`.
+- Docs mirrored from the project folder: `docs/ops/EXEC_MEETING_2026-12-20.md`, `docs/STORE_LAUNCH_PLAYBOOK.md` (lessons from live operation).
+- Store (live, policy s4, no code): one FAQ answer added to each of the renters guide and the how-to-choose guide, linking to the gift guide, which had no inbound links.
+
 ## Unreleased (2026-12-18) Friday experiment re-score
 - `research/strategy/experiments.json`: every experiment re-scored against the store's real numbers (new `result` and `rescored` fields). E01 and E09 done, E11 stopped (approval window Dec 14-16 lapsed, no sign it ran), E05 running ("too early"), E02/E03/E06 scored down. Human view: `docs/strategy/EXPERIMENTS.md`.
 - `tests/test_offers.py`: a running, done or stopped experiment must state a result and a re-score date.

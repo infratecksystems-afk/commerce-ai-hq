@@ -8,6 +8,31 @@ or changes the live store is `needs_approval` and does not start without the own
 Every experiment states: hypothesis, metric, target, the owner step it needs, and its evidence (or "hypothesis").
 Close each one with the result and a link to the data, then status `done` or `stopped`.
 
+## Re-score on 2026-12-25 (Friday, real data)
+
+Data: Shopify Admin API and ShopifyQL read 2026-12-25 18:24 UTC. 0 orders. Last 7 days: 7 sessions, all bot, 0 human.
+Since Dec 14: 2 human sessions (1 direct, 1 Google search on Dec 17), 0 human add-to-carts. Prices unchanged.
+
+```
+ 9.0  E01  Price follows supplier cost  (needs owner OK, done)
+ 8.3  E10  Stop-or-continue gate  (needs owner OK, proposed)
+ 7.3  E02  Order one sample  (needs owner OK, proposed)
+ 7.3  E09  Creator commission check  (needs owner OK, done)
+ 7.0  E05  Objection FAQ and fit block  (needs owner OK, running)
+ 6.0  E11  $30 TikTok Promote test  (needs owner OK, stopped)
+ 5.3  E06  Refill ladder (1 / 2 / 4) and Year set  (needs owner OK, proposed)
+ 5.3  E08  Refill reminder email  (no approval needed, proposed)
+ 5.0  E07  Faster delivery source  (no approval needed, proposed)
+ 4.7  E04  Renter angle in videos  (no approval needed, proposed)
+ 4.0  E03  Lead with 'keep your shower head'  (needs owner OK, proposed)
+```
+
+- Nothing closed this week: no experiment gathered enough data to finish.
+- Running: **E05**. Readout: too early (2 human sessions since Dec 14, none in the last 7 days, 0 human add-to-carts).
+- Re-scored: **E04** ease 8 to 4 (posting needs the owner's phone; owner silent since Dec 16; TikTok analytics unread).
+  **E10** confidence 7 to 8 (day 13 of 21: 0 orders, 1 outside visitor in total, supplier cost still at list).
+- Unchanged: E01, E09 done; E11 stopped; E02, E03, E06, E07, E08 wait on the owner, the supplier price or first orders.
+
 ## Re-score on 2026-12-18 (Friday, real data)
 
 Data: Shopify Admin API and ShopifyQL read 2026-12-18 18:25 UTC. 0 orders. Last 7 days: 65 sessions = 50 bot, 15 human

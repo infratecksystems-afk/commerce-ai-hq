@@ -2,6 +2,8 @@
 
 | Item | Status |
 |---|---|
+| Experiment register re-scored (2026-12-25): nothing closed; E05 still "too early"; E04 ease down, E10 confidence up | verified against Shopify reads 18:24 UTC; 87 tests pass |
+| Gift guide had no inbound links; now linked from the renters guide and the how-to-choose guide (2026-12-25) | verified by read-back; every guide now has 2+ inbound links |
 | Experiment register re-scored with real data (2026-12-18): E01, E09 done; E11 stopped; E05 running, readout "too early" | verified against Shopify reads 18:25 UTC; 87 tests pass |
 | Guide "Do shower filters really work?" live and linked from the filter page (2026-12-18) | verified by read-back; effect on search visits unknown |
 | Integration of open PRs 11, 13-24 into one branch (2026-12-13) | verified by tests (86 passed); waiting for owner merge tap |
