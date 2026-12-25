@@ -1,5 +1,9 @@
 # Test results
 
+2026-12-25 18:35 UTC (Friday experiment re-score): `python -m pytest -q tests` -> **87 passed**. Live reads via the Shopify connector 18:24 UTC: 0 orders; prices 39.99/69.99/74.99/24.99/38.99; last 7 days 7 sessions, all bot; since Dec 14 2 human sessions, 0 human add-to-carts; 0 sessions with utm_campaign=promote-test-1 since Dec 11. Live writes read back: articleUpdate x2 (`best-shower-filter-for-renters`, `how-to-choose-a-shower-filter`, both updatedAt 18:25:42 UTC), userErrors empty.
+
+2026-12-18 18:30 UTC (Friday experiment re-score): `python -m pytest -q tests` -> **87 passed** (1 new: experiments that are running, done or stopped state a result). Live reads via the Shopify connector 18:25 UTC: 0 orders; prices 39.99/69.99/74.99/24.99/38.99; last 7 days 65 sessions = 50 bot, 15 human; 0 sessions with utm_campaign=promote-test-1 since Dec 11. Live writes read back: articleCreate + articleUpdate (`do-shower-filters-work`, published, updatedAt 18:26:32 UTC), productUpdate (filter page link, updatedAt 18:26:33 UTC), userErrors empty.
+
 2026-12-13 19:50 UTC (integration of PRs 11, 13-24): `python -m pytest -q tests` -> **86 passed** in 1.1 s (after `pip install -r requirements.txt`). No live store calls.
 
 2026-12-12 (supplier confirmation): `python -m pytest -q tests` -> **61 passed** (pricing-guard test moved to the verified supplier costs:
