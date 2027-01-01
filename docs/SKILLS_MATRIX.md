@@ -20,7 +20,7 @@ method has actually been used on Kindwater.
 | 5 | Consumer behavior and purchasing psychology | Vendored `marketing-psychology`; Own `customer-voice-research` | written |
 | 6 | Direct-response copywriting | Vendored `copywriting`, `copy-editing` | used (store copy) |
 | 7 | Commercial product photography | Own `product-photography`; Vendored `image` | written; waits for the sample |
-| 8 | Professional video production | Own `product-photography` (video section); Vendored `video` | used (PR 19 videos) |
+| 8 | Professional video production | Own `product-photography` (video section), `ai-video-production` (generated clips, 2026-12-13); Vendored `video` | used (PR 19 videos); AI clip pipeline implemented, waits on a video tool |
 | 9 | Graphic design and creative direction | Own `product-photography`; Vendored `frontend-design`, `image`; Canva | used |
 | 10 | UX/UI design and usability testing | Own `ux-usability-audit`; Vendored `frontend-design` | written |
 | 11 | Technical and commercial SEO | Own `merchant-center-feed`; Vendored `seo-audit`, `schema`, `ai-seo` | used (guides, SEO titles) |

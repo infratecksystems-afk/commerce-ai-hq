@@ -7,7 +7,8 @@ OWN = {"shopify-product-listing", "store-launch-readiness", "ad-creative-pack", 
        # skill library 2026-12-13 (docs/SKILLS_MATRIX.md)
        "ai-workforce-ops", "business-intelligence", "security-privacy-review", "growth-strategy",
        "customer-voice-research", "offer-economics", "ux-usability-audit", "product-photography",
-       "merchant-center-feed", "creator-affiliate", "retention-lifecycle", "supplier-fulfillment-qc"}
+       "merchant-center-feed", "creator-affiliate", "retention-lifecycle", "supplier-fulfillment-qc",
+       "ai-video-production"}
 # Every skill we write must carry these sections (owner directive 2026-12-13, section 1).
 REQUIRED_SECTIONS = ("## Purpose", "## Methodology", "## Approved tools", "## Procedure", "## Sources",
                      "## Quality checklist", "## KPIs", "## Limitations")

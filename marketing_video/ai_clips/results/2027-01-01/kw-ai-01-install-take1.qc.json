@@ -1,0 +1,42 @@
+{
+  "clip": "kw-ai-01-install-take1.mp4",
+  "shot": "install",
+  "asset_id": "KWV-012",
+  "meta": {
+    "width": 1080,
+    "height": 1920,
+    "seconds": 10.14,
+    "fps": 30.0,
+    "codec": "h264",
+    "has_audio": true
+  },
+  "spec_problems": [],
+  "contact_sheet": "kw-ai-01-install-take1.sheet.jpg",
+  "visual_checks": [
+    "matte black cylindrical housing, about as tall as a standard round shower head is wide",
+    "two sections: a top cap and a lower body, both ringed with short raised vertical ribs",
+    "short black threaded male inlet on top, short threaded outlet at the bottom",
+    "no text, logo or label on the housing",
+    "inside: one white cylindrical cartridge with a perforated white top (only visible when opened)",
+    "installed between the shower arm and the customer's own shower head, never replacing the head",
+    "filter shape, colour and ribs match the reference in every frame",
+    "rotation direction is consistent (clockwise from the viewer) and the filter never passes through the arm",
+    "hands have five fingers and keep their grip; no object appears or vanishes",
+    "the arm stays fixed to the wall; nothing bends"
+  ],
+  "never_show": [
+    "a second filter",
+    "a filtered shower head or handheld wand instead of the inline filter",
+    "chrome or transparent housing",
+    "text, captions, logos or watermarks",
+    "faces",
+    "coloured or dirty water, before/after comparisons",
+    "test drops or test strips"
+  ],
+  "status": "reject",
+  "reviewer_notes": "Reviewed 2027-01-01. Rejected: (1) in the first second the filter is drawn far too large (bottle-sized) with a smooth body, then changes size and shape once it reaches the arm (object morphs); (2) in the second half the shower head carries a second small ribbed black cylinder on its neck, which reads as a second filter; (3) the twisting is not readable, the hands mostly hold the filter still. Hands themselves were natural, no text or faces. Canva H3 Max video VAHfZ4YPgbI.",
+  "ai_generated": true,
+  "simulated": 1,
+  "tool": "Canva create-video, engine h3max, guide generic, 768p, reference asset MAHdpGYJfzg",
+  "generated_at": "2027-01-01"
+}
