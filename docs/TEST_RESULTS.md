@@ -1,5 +1,7 @@
 # Test results
 
+2027-01-01 15:30 UTC (first AI clips): `python -m pytest -q tests` -> **90 passed** (no code changed). Live: Canva create-video (h3max) accepted 3 requests and refused the 4th with quota_exceeded (resets 2027-02-01 UTC). `qc.py finish` + `check` ran on all 3 real clips: spec problems none (1080x1920, 30 fps, 10.14 s, H.264). Visual review: KWV-013 take 2 pass; KWV-013 take 1 and KWV-012 take 1 reject (notes in `marketing_video/ai_clips/results/2027-01-01/`).
+
 2026-12-13 21:00 UTC (AI video workflow): `python -m pytest -q tests` -> **90 passed**. New: tests/test_ai_clips.py (shot rules, spec checker, finish+check on an ffmpeg test clip). Live: Canva create-video (h3max) refused with quota_exceeded; Figma Weave not linked; Zapier Google AI Studio has 0 connections.
 
 2026-12-13 19:50 UTC (integration of PRs 11, 13-24): `python -m pytest -q tests` -> **86 passed** in 1.1 s (after `pip install -r requirements.txt`). No live store calls.

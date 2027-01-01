@@ -1,8 +1,8 @@
 # AI video production workflow (Kindwater)
 
-Status: **implemented-untested**. The pipeline (shot specs, finishing, quality gate, tests) is built. No clip has
-been generated yet: on 2026-12-13 no free tool we have could make video (table below). The three requested clips
-wait on the owner's yes to one paid month of a tool. Skill: `.claude/skills/ai-video-production/SKILL.md`.
+Status: **partial**. The pipeline ran on real clips on 2027-01-01 (Canva H3 Max, $0): 1 of 3 requested clips
+passed the gate (KWV-013 shower running), install was rejected and cartridge was not generated because Canva's
+monthly AI limit ran out after 3 clips (see "Canva run 2027-01-01"). Owner chose no spend on 2026-12-13. Skill: `.claude/skills/ai-video-production/SKILL.md`.
 
 ## Steps
 
@@ -38,7 +38,7 @@ delivered, however good the rest looks. Every AI clip carries TikTok's AI label 
 
 | Tool | How we reach it | Can it make our clips today? | Cost |
 |---|---|---|---|
-| Canva create-video (H3 Max, Seedance) | Canva connector | No: "monthly AI limit" refused a real request 20:45 UTC; resets Jan 1 2027 | in plan |
+| Canva create-video (H3 Max, Seedance) | Canva connector | Yes, 3 H3 Max clips a month on the owner's plan (used 2027-01-01; refused again until 2027-02-01) | in plan |
 | Figma Weave (Kling 3, Seedance 2.5, Minimax H3, Veo) | Figma connector `weave_*` | No: account not linked to Weave, and the Free plan (150 credits) has no video models (weave.figma.com/pricing) | Starter $24/month monthly or $17/month billed $202/year; 1,500 credits ≈ 122 Kling 3 or 115 Seedance 2.5 clips; commercial licence |
 | Google Veo via Zapier "Gemini generate video" | Zapier connector | No: no Google AI Studio connection; Veo has no free API tier | per second, paid API |
 | Kling (kling.ai) | owner's browser | Free credits exist (66, daily vs monthly unclear in sources) but free output is watermarked and not cleared for commercial use per third-party reviews | paid plans, not checked on kling.ai (page redirects) |
@@ -61,6 +61,29 @@ Chrome (own tab group) with JS calls to the Gradio HTTP API (`/gradio_api/upload
 - Quota (huggingface.co/docs/hub/spaces-zerogpu): 2 GPU minutes a day without an account, 5 with a free account,
   reset 24 h after first use. About 3 runs used up the no-account allowance.
 - Start frame for `running`: `marketing_video/ai_clips/frames/running-start.jpg` (passes the must-match look check).
+
+## Canva run 2027-01-01 (H3 Max, free monthly limit)
+
+Canva `create-video`, engine `h3max`, guide `generic`, 768p (768x1344, 24 fps, with sound), 10 s, 9:16, product
+reference = Canva asset `MAHdpGYJfzg` (kindwater-fitted-sand.jpg). No start frame step: H3 Max draws from the
+reference photo and the written plan. Cartridge reference uploaded as asset `MAHfZ-G8A1w` (kindwater-filter-sand.jpg).
+
+| Clip | Take | Result | Why |
+|---|---|---|---|
+| KWV-013 running | 1 (3 beats) | reject | water trickling off the filter body, a hose and handheld-style head appear in the last beat, label with text-like marks on a bottle |
+| KWV-013 running | 2 (one unbroken shot) | **pass** | one filter, right shape, water only from the head, bare tile |
+| KWV-012 install | 1 (2 beats) | reject | filter drawn bottle-sized in the first second then changes shape; a second small ribbed cylinder on the shower head neck |
+| KWV-014 cartridge | none | blocked | 4th request refused: `quota_exceeded`, resets 2027-02-01 UTC |
+
+What we learned (use on the next run):
+- The free limit is **3 clips a month**. Plan for 3 requests, not 2 takes per shot. Order by value.
+- One unbroken shot with one slow camera move keeps the product and room stable. Every extra beat re-draws the
+  scene (new plumbing, new props). Prefer one shot, one action.
+- Do not ask for droplets on the housing: they turn into streams that read as a leak. Ask for a dry housing.
+- Leave bottles and shelves out; any bottle gets a label.
+- Install: start with the filter already touching the arm thread and only show the twist; do the shower head in a
+  separate clip. Say the shower head has a short plain neck.
+- Next free run (from 2027-02-01): install (twist only), cartridge, then one spare.
 
 ## Real footage alternative
 

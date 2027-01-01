@@ -1,0 +1,42 @@
+{
+  "clip": "kw-ai-02-running-take1.mp4",
+  "shot": "running",
+  "asset_id": "KWV-013",
+  "meta": {
+    "width": 1080,
+    "height": 1920,
+    "seconds": 10.14,
+    "fps": 30.0,
+    "codec": "h264",
+    "has_audio": true
+  },
+  "spec_problems": [],
+  "contact_sheet": "kw-ai-02-running-take1.sheet.jpg",
+  "visual_checks": [
+    "matte black cylindrical housing, about as tall as a standard round shower head is wide",
+    "two sections: a top cap and a lower body, both ringed with short raised vertical ribs",
+    "short black threaded male inlet on top, short threaded outlet at the bottom",
+    "no text, logo or label on the housing",
+    "inside: one white cylindrical cartridge with a perforated white top (only visible when opened)",
+    "installed between the shower arm and the customer's own shower head, never replacing the head",
+    "exactly one filter between arm and head the whole clip",
+    "water comes only out of the shower head, never out of the filter body",
+    "spray direction and volume stay steady; water falls at real speed",
+    "no text on bottles or walls"
+  ],
+  "never_show": [
+    "a second filter",
+    "a filtered shower head or handheld wand instead of the inline filter",
+    "chrome or transparent housing",
+    "text, captions, logos or watermarks",
+    "faces",
+    "coloured or dirty water, before/after comparisons",
+    "test drops or test strips"
+  ],
+  "status": "reject",
+  "reviewer_notes": "Reviewed 2027-01-01. Rejected: (1) thin streams of water run off the underside of the filter body onto the shower head, reads as a leak; (2) a black hose runs from the shower arm down to the tub valve and in the last 3 seconds the head sits on that hose like a handheld shower (plumbing changes between beats); (3) the bottle on the ledge carries a dark label with text-like marks; (4) spray barely visible in the first 3 seconds. Canva H3 Max video VAHfZyxzI18.",
+  "ai_generated": true,
+  "simulated": 1,
+  "tool": "Canva create-video, engine h3max, guide generic, 768p, reference asset MAHdpGYJfzg",
+  "generated_at": "2027-01-01"
+}
